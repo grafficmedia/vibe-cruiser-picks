@@ -1,11 +1,11 @@
 # VibeCruiser Picks [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-Playable vibe-coded games, toys and generative art, picked from the 13189 live projects
+Playable vibe-coded games, toys and generative art, picked from the 13432 live projects
 on [VibeCruiser](https://vibecruiser.com/?ref=picks). Every one runs in your browser from its creator's own site, with
 nothing to install. Each entry links to its page on VibeCruiser and to its source on GitHub.
 
 The list is regenerated from the VibeCruiser database every night, so it only lists projects
-that are live right now. Last updated 2026-12-25. Or skip the list and
+that are live right now. Last updated 2026-12-26. Or skip the list and
 [start cruising](https://vibecruiser.com/cruise?ref=picks): one project fills the screen, press next for another.
 
 ## Play
@@ -30,7 +30,7 @@ the slug in your project's VibeCruiser URL, `vibecruiser.com/v/<slug>`):
 
 ## Today's vibe
 
-**[snakeia](https://vibecruiser.com/v/claudneysessa--snakeia?ref=picks)** — Play live · Português · Project notebook Most browser AI demos consume a pretrained model. This one does the opposite\: it trains a network… · [source](https://github.com/claudneysessa/snakeia)
+**[kaze no oka](https://vibecruiser.com/v/freeheart--kaze-no-oka?ref=picks)** — 一个完全由代码“长”出来的 3D 山坡村落 缓坡、河流、树、小村，以及一整片被风吹过的草地。所有画面、贴图、树枝、树叶、树皮纹理和声音，都由代码在运行时生成。 🌐 在线体验 · GitHub 源码 · 15 秒视频 1080 × 1920 · 30 FPS · 3 个镜头，5… · [source](https://github.com/freeheart/kaze-no-oka)
 
 A new one every day at [vibecruiser.com/today](https://vibecruiser.com/today?ref=picks).
 
@@ -181,15 +181,15 @@ Claude Code is Anthropic's coding agent: it runs in your terminal or editor, rea
 - [metal assault game claude fable](https://vibecruiser.com/v/andreazero--metal-assault-game-claude-fable?ref=picks) - A \*Metal Slug\*-style clone built entirely with HTML5 Canvas + vanilla JavaScript. No dependencies, no build step, no external assets… · [source](https://github.com/AndreaZero/metal-assault-game-claude-fable) ⭐ 1
 - [Sonar Maze Profiq Contest](https://vibecruiser.com/v/endurovojta173--sonar-maze-profiq-contest?ref=picks) - This project was created for Summer Coding Challenge 2026. Prompt was optimalized using Gemini 3.1 Pro in antigravity IDE. At first i… · [source](https://github.com/endurovojta173/Sonar_Maze_Profiq_Contest)
 - [sangeet nights](https://vibecruiser.com/v/kashafs98--sangeet-nights?ref=picks) - A browser-based 3D Bollywood party game — pick a character, wander a neon sangeet, and finish five tasks before the music runs out. A tiny… · [source](https://github.com/KashafS98/sangeet-nights)
+- [hollowreach showcase](https://vibecruiser.com/v/ergintemur1-maker--hollowreach-showcase?ref=picks) - An isometric action dungeon crawler that runs in the browser\: pick a class, fight through floating islands, beat the boss, come back with… · [source](https://github.com/ergintemur1-maker/hollowreach-showcase)
+- [nine lives home](https://vibecruiser.com/v/starknightt--nine-lives-home?ref=picks) - A family moves house. The cat is asleep in the last cardboard box, and the box falls off the truck. A small round orange cat crosses a… · [source](https://github.com/StarKnightt/nine-lives-home) ⭐ 2
+- [88 keys](https://vibecruiser.com/v/ephe-ai--88-keys?ref=picks) - You are a finger. The world is a piano with 88 keys, and each octave is an age of the Earth\: fire, water, giants, humans, machines, the… · [source](https://github.com/ephe-ai/88-keys)
 - [88 keys](https://vibecruiser.com/v/devolopereph--88-keys?ref=picks) - You are a finger. The world is a piano with 88 keys, and each octave is an age of the Earth\: fire, water, giants, humans, machines, the… · [source](https://github.com/devolopereph/88-keys)
 - [mountain king](https://vibecruiser.com/v/starknightt--mountain-king?ref=picks) - A sword fight against a mountain, in a browser tab. A green valley in the morning, grass and flowers in the wind, and a hill in the middle… · [source](https://github.com/StarKnightt/mountain-king)
 - [low sun](https://vibecruiser.com/v/tanveer-rajpurohit--low-sun?ref=picks) - A jet game set inside oil paintings, played in your browser. Four places, each at one hour of the day, seen through a 1990s flight-sim… · [source](https://github.com/Tanveer-rajpurohit/low-sun) ⭐ 1
 - [cost snake](https://vibecruiser.com/v/vv8446931264-max--cost-snake?ref=picks) - Snake, but the snake is your cloud bill, and every item on the board teaches a real way companies save money on cloud and AI. The game… · [source](https://github.com/vv8446931264-max/cost-snake)
-- [ClaudeGate3](https://vibecruiser.com/v/ruirodrigues-lab--claudegate3?ref=picks) - A browser-based, third-person action-RPG built from scratch in vanilla JavaScript and three.js — no build step, no framework, no Node. A… · [source](https://github.com/RuiRodrigues-lab/ClaudeGate3)
-- [black ice](https://vibecruiser.com/v/flxrnc--black-ice?ref=picks) - The aurora has a tail. Follow it. Wipe the snow off your goggles. The fox sits by a snowball. It is a head for the snowman down the road… · [source](https://github.com/flxrnc/black-ice)
-- [zhelezo os](https://vibecruiser.com/v/rom1ko315--zhelezo-os?ref=picks) - A retro operating system that lives in your browser. A power button, POST, BIOS Setup, a desktop with windows, 27 programs, five websites… · [source](https://github.com/Rom1ko315/zhelezo-os)
 
-[See all 471 on VibeCruiser →](https://vibecruiser.com/t/claude-code?ref=picks)
+[See all 484 on VibeCruiser →](https://vibecruiser.com/t/claude-code?ref=picks)
 
 ### Games built with Lovable
 
@@ -203,15 +203,15 @@ Lovable is an AI app builder: you describe what you want in chat and it writes a
 - [basicfootball](https://vibecruiser.com/v/cheapsnack--basicfootball?ref=picks) - A 3D arcade football (soccer) game\: 11 v 11 matches, penalty shootouts, free-kick practice and online 1 v 1, built with React Three Fiber… · [source](https://github.com/cheapsnack/basicfootball) ⭐ 1
 - [river manatee dash](https://vibecruiser.com/v/jayrosen-design--river-manatee-dash?ref=picks) - A 3D Florida-springs arcade game. Swim a manatee through rope channels, feast on floating food, and time your dash past motor boats. Built… · [source](https://github.com/jayrosen-design/river-manatee-dash)
 - [Be my valentine](https://vibecruiser.com/v/r0mb0--be-my-valentine?ref=picks) - An interactive and cute Valentine's Day web proposal! Features a dynamic cloud-painting canvas background and a mischievous "No" button… · [source](https://github.com/R0mb0/Be_my_valentine)
+- [vibe code rescue guide](https://vibecruiser.com/v/shortsevolve--vibe-code-rescue-guide?ref=picks) - A practical troubleshooting checklist for AI-built web apps built with Lovable, Bolt.new, Cursor, v0, Replit or Claude Code that are stuck… · [source](https://github.com/shortsevolve/vibe-code-rescue-guide)
 - [doctor md](https://vibecruiser.com/v/maja-md--doctor-md?ref=picks) - Doctor.md — Diagnose the Mystery Case Patients can lie. Symptoms don't. Doctor.md is a \*Dr House\*-inspired diagnosis guessing game that… · [source](https://github.com/maja-md/doctor-md)
 - [cosmic code mates](https://vibecruiser.com/v/dimitrijeglibic--cosmic-code-mates?ref=picks) - Discover your dev twin through mutual GitHub stars — personalized, AI-powered social feed for developers. Cosmic Code Mates is a… · [source](https://github.com/DimitrijeGlibic/cosmic-code-mates) ⭐ 1
 - [flash fighter](https://vibecruiser.com/v/vermasaur--flash-fighter?ref=picks) - Vibe coded a 2000s flash inspired stick figure fighting game · [source](https://github.com/Vermasaur/flash-fighter)
 - [mangosgarden](https://vibecruiser.com/v/ikonomovad--mangosgarden?ref=picks) - A tiny daily bird-feeding game for phones. Once a day the player puts out one of four snacks. A wild bird visits, Mango the parrot reacts… · [source](https://github.com/ikonomovad/mangosgarden)
 - [Color Memory Challenge](https://vibecruiser.com/v/satishpaskanti8-oss--color-memory-challenge?ref=picks) - A fun and interactive 50-level Color Memory Challenge game designed to test and improve your memory, concentration, and color recognition… · [source](https://github.com/satishpaskanti8-oss/Color-Memory-Challenge)
 - [arcade progress](https://vibecruiser.com/v/alvesmariadefatima--arcade-progress?ref=picks) - Sistema desenvolvido com Lovable para acompanhamento e cálculo de pontuação dos participantes da jornada Google Arcade Facilitadores Brasil… · [source](https://github.com/alvesmariadefatima/arcade-progress) ⭐ 2
-- [Osks Office Adventure Game](https://vibecruiser.com/v/oskinb--osks-office-adventure-game?ref=picks) - A tiny pixel adventure about ambition, curiosity, and a frontend developer who turned her job application into a game. I’m Ósk, a frontend… · [source](https://github.com/OskinB/Osks-Office-Adventure-Game)
 
-[See all 218 on VibeCruiser →](https://vibecruiser.com/t/lovable?ref=picks)
+[See all 220 on VibeCruiser →](https://vibecruiser.com/t/lovable?ref=picks)
 
 ### Games built with ChatGPT
 
@@ -227,13 +227,13 @@ Games and toys whose makers say ChatGPT wrote the code, or OpenAI's Codex: a per
 - [fruit blade](https://vibecruiser.com/v/asv3nd3r--fruit-blade?ref=picks) - I started with a rainy night on a mountain road in Gunma, Japan. Then I wondered what would happen if a watermelon jumped out of the… · [source](https://github.com/asv3nd3r/fruit-blade) ⭐ 1
 - [simple isaac made in html by gpt5](https://vibecruiser.com/v/qianliexian--simple-isaac-made-in-html-by-gpt5?ref=picks) - 斜视 2.5D 地面投影，默认 1.12 倍战术近景镜头，随角色平滑移动；可切换全景或全屏，画面内始终显示生命、资源与主动/卡牌状态。生物按碰撞半径统一躯干宽度，低矮石块在遮住角色时半透明，碰撞仍使用统一的地面坐标。 障碍改为 20 单位小砖，每组最多两块，组间预留 56… · [source](https://github.com/QianLieXian/simple-isaac-made-in-html-by-gpt5)
 - [museum treasures](https://vibecruiser.com/v/katherine6741--museum-treasures?ref=picks) - Museum Treasures is a browser-based 3D museum maze game designed for the June 2026 IBL project at St. Stephen's College Preparatory School… · [source](https://github.com/katherine6741/museum-treasures)
+- [brain ilim](https://vibecruiser.com/v/adawo-kai--brain-ilim?ref=picks) - Мозг из моих чатов с ИИ. Листаешь, и камера влетает внутрь. three.js · свои шейдеры · настоящие данные 55 968 точек, и каждая настоящая. 55… · [source](https://github.com/adawo-kai/brain-ilim)
 - [powder line](https://vibecruiser.com/v/signalshinobi--powder-line?ref=picks) - A downhill snowboard game in the browser. No Blender, no game engine, zero asset files. Every mountain, tree, rock, the avalanche and the… · [source](https://github.com/SignalShinobi/powder-line)
 - [mechaThreejs](https://vibecruiser.com/v/naxoxhide--mechathreejs?ref=picks) - Play from the prologue · Chapter 01 — The Walkway A mechanic wakes up in the rubble of an abandoned factory. A familiar voice on her MANTIS… · [source](https://github.com/naxoxhide/mechaThreejs)
 - [Sustain](https://vibecruiser.com/v/someone-in-texas--sustain?ref=picks) - Play Sustain in your browser The game is public on ChatGPT Sites. No sign-in or download required. Bellweather, Colorado. Summer of 1997… · [source](https://github.com/someone-in-texas/Sustain)
 - [find the usb](https://vibecruiser.com/v/nuromirzak--find-the-usb?ref=picks) - Вы закончили репетицию. Ноутбук остался на столе, а флешка с презентацией уехала в коробке курьера. Известно только, какой кофе заказала… · [source](https://github.com/nuromirzak/find-the-usb)
-- [aitankarena](https://vibecruiser.com/v/iseekto--aitankarena?ref=picks) - Pick your AI tank and battle GPT, Claude, DeepSeek, Gemini and Grok bots in a ricochet maze. One hit, one kill — last tank standing wins… · [source](https://github.com/iseekTo/aitankarena)
 
-[See all 76 on VibeCruiser →](https://vibecruiser.com/t/chatgpt?ref=picks)
+[See all 78 on VibeCruiser →](https://vibecruiser.com/t/chatgpt?ref=picks)
 
 ### Games built with Gemini
 
@@ -244,6 +244,7 @@ Games, toys and simulations built with Google's Gemini, in Google AI Studio, Gem
 - [Rock Paper Scissor simulator](https://vibecruiser.com/v/fistofhit--rock-paper-scissor-simulator?ref=picks) - A 2D entity-based Rock-Paper-Scissor simulator done entirely by vibe-coding. Using Gemini 2.5 and Manus. In this game, rocks, papers, and… · [source](https://github.com/FistOfHit/Rock-Paper-Scissor-simulator) ⭐ 2
 - [Elastic Potential Pathfinding](https://vibecruiser.com/v/sighthough--elastic-potential-pathfinding?ref=picks) - A continuous physics-based alternative to traditional grid-search algorithms. Co-authored by sighthough and Googles Gemini. CLICK HERE TO… · [source](https://github.com/sighthough/Elastic-Potential-Pathfinding)
 - [rayleigh criterion simulator](https://vibecruiser.com/v/amine-technology--rayleigh-criterion-simulator?ref=picks) - Interactive physics simulator (French UI) demonstrating the Rayleigh Criterion. Adjust wavelength (λ) and aperture diameter (D) to… · [source](https://github.com/amine-technology/rayleigh-criterion-simulator)
+- [super nintendo](https://vibecruiser.com/v/liwang2013--super-nintendo?ref=picks) - A visual LLM benchmark. Six models got the same brief\: build a playable 3D platform-game theme park with Three.js, in one HTML file, with… · [source](https://github.com/liwang2013/super-nintendo)
 - [code foundry](https://vibecruiser.com/v/w60b--code-foundry?ref=picks) - An AFK / Idle AI Studio Simulator — build, ship, and scale software with 1,152+ AI models. 1,152+ Unique AI Models\: 24 model families… · [source](https://github.com/w60b/code-foundry)
 - [gemini helium lighthouse](https://vibecruiser.com/v/haihe2026--gemini-helium-lighthouse?ref=picks) - A lighthouse keeper switches on the lamp for a single boat in the bay. The water catches the last light. A flock of birds crosses the… · [source](https://github.com/Haihe2026/gemini-helium-lighthouse)
 - [super mango whimsy](https://vibecruiser.com/v/jonathanperis--super-mango-whimsy?ref=picks) - A playable Pixar/storybook-inspired 3D miniature clay diorama platformer (Sunpetal Meadow), handcrafted with Three.js WebGL2, Rapier3D… · [source](https://github.com/jonathanperis/super-mango-whimsy)
@@ -253,9 +254,8 @@ Games, toys and simulations built with Google's Gemini, in Google AI Studio, Gem
 - [nidu oyun salonu](https://vibecruiser.com/v/saskininteki--nidu-oyun-salonu?ref=picks) - Play now\: nidu.nilduru.com.tr · works on desktop, phones and tablets · installable as an app (PWA) A family arcade with four original VRoid… · [source](https://github.com/saskininteki/nidu-oyun-salonu)
 - [shan hai scroll 3d](https://vibecruiser.com/v/tbpfs--shan-hai-scroll-3d?ref=picks) - Looks like a museum Song-Dynasty splash-ink scroll — until you drag the mouse and fly 360° across a 380m × 400m living Shan Hai Jing world… · [source](https://github.com/tbpfs/shan-hai-scroll-3d)
 - [styx](https://vibecruiser.com/v/iago-swi--styx?ref=picks) - A modern territory-capture arcade game inspired by Styx and Qix, built in three versions to compare what different AI assistants produce… · [source](https://github.com/iago-swi/styx) ⭐ 1
-- [outlaws](https://vibecruiser.com/v/iago-swi--outlaws?ref=picks) - Two browser games inspired by LucasArts’ 1997 Western Outlaws, built to compare what different AI assistants produce from the same brief… · [source](https://github.com/iago-swi/outlaws) ⭐ 1
 
-[See all 73 on VibeCruiser →](https://vibecruiser.com/t/gemini?ref=picks)
+[See all 74 on VibeCruiser →](https://vibecruiser.com/t/gemini?ref=picks)
 
 ## 2048 games
 
@@ -277,7 +277,7 @@ Games, toys and simulations built with Google's Gemini, in Google AI Studio, Gem
 - [canvas ui 2048](https://vibecruiser.com/v/shardol002--canvas-ui-2048?ref=picks) - An open source library of creative, framework-agnostic components drawn on canvas. Fluid simulations, shader effects, and 3D scenes that… · [source](https://github.com/ShardOL002/canvas-ui-2048)
 - [fuse](https://vibecruiser.com/v/rahulatrkm--fuse?ref=picks) - Slide. Fuse. Master. Fuse is a beautiful, addictive take on the most-loved casual puzzle of all time\: slide the tiles, merge equal numbers… · [source](https://github.com/rahulatrkm/fuse)
 
-[See all 68 on VibeCruiser →](https://vibecruiser.com/t/2048?ref=picks)
+[See all 69 on VibeCruiser →](https://vibecruiser.com/t/2048?ref=picks)
 
 ## Creative coding demos
 
@@ -299,7 +299,7 @@ Creative coding is writing software to make something you look at or play with, 
 - [Magic Mouse Movements](https://vibecruiser.com/v/abexiong--magic-mouse-movements?ref=picks) - Complete, accessible cursor effect kits for product stories, portfolios, data reveals, guided navigation, and experimental websites. Try… · [source](https://github.com/abexiong/Magic-Mouse-Movements) ⭐ 2
 - [sublevel studio](https://vibecruiser.com/v/mengto--sublevel-studio?ref=picks) - A single-file Three.js studio concept built around an interactive Kyoto lobby, playable objects, and an editorial portfolio. View the live… · [source](https://github.com/MengTo/sublevel-studio) ⭐ 7
 
-[See all 1868 on VibeCruiser →](https://vibecruiser.com/t/creative-coding?ref=picks)
+[See all 1914 on VibeCruiser →](https://vibecruiser.com/t/creative-coding?ref=picks)
 
 ## Generative art
 
@@ -314,14 +314,14 @@ Generative art is art made by a system: you write the rules, the code rolls the 
 - [candoodle](https://vibecruiser.com/v/wshxbqq--candoodle?ref=picks) - AI 图形游乐场：把名字、句子和几笔线条，变成会动的图形。 人生 K 线：说出一个人名或贴一段生平，模型把关键节点排成 K 线，再用 Canvas 播放人物海报、集合竞价、生涯行情和全景收尾。… · [source](https://github.com/wshxbqq/candoodle)
 - [shoreline](https://vibecruiser.com/v/jackhp--shoreline?ref=picks) - A surf beach you can walk along, in one 83 KB HTML file. Real-time procedural graphics in raw WebGPU and WGSL, with synthesised sound\: no… · [source](https://github.com/JackHP/shoreline)
 - [sticker alphabet](https://vibecruiser.com/v/skeku--sticker-alphabet?ref=picks) - Type a word, get it spelled out in fruit stickers. Download it as a PNG or share it. Inspired by this photo by \@rare\_jpg. Made by \@Skeku… · [source](https://github.com/Skeku/sticker-alphabet)
-- [sevendays](https://vibecruiser.com/v/4hmed-n--sevendays?ref=picks) - Collection of 13 three.js scenes exploring creative coding techniques. · [source](https://github.com/4hmed-n/sevendays)
-- [wet paper](https://vibecruiser.com/v/justinraver--wet-paper?ref=picks) - Real wet paint, simulated. It paints by itself, or hands you the brush. site/sim.js\: the water film, the pigment that floats in it, the… · [source](https://github.com/JustinRaver/wet-paper)
-- [horn ok please](https://vibecruiser.com/v/tringytrongy--horn-ok-please?ref=picks) - Write your own words on the back of a painted Indian truck, and take the picture. There are six to start from\: the original, and one each… · [source](https://github.com/TringyTrongy/horn-ok-please)
-- [lotus flame](https://vibecruiser.com/v/dougbristor--lotus-flame?ref=picks) - The Lotus nebula preset in full bloom (t = 1), as rendered by this page. Not retouched. A 4-D fractal flame you can watch bloom, in one… · [source](https://github.com/dougbristor/lotus_flame) ⭐ 1
-- [hjb](https://vibecruiser.com/v/awergyhsdgs--hjb?ref=picks) - 拆开礼盒，长出一棵极光圣诞树。 礼盒开场：极光、雪山与冰湖之前，一只系着金色缎带的圣诞礼盒轻轻浮动；右上角「直接看树」可以跳过开场。 拆开礼物：盒盖飞起、光爆一闪，星尘先散成一团星云，再旋转汇聚成树形。… · [source](https://github.com/awergyhsdgs/hjb)
-- [Tulip heart](https://vibecruiser.com/v/hadipashaw--tulip-heart?ref=picks) - A fully self-contained, single-file interactive scene\: three blooming tulips, a wilting flower, a bud, leaves, and stems built out of… · [source](https://github.com/hadipashaw/Tulip-heart)
+- [holoflux gesture engine](https://vibecruiser.com/v/ossamamehmood--holoflux-gesture-engine?ref=picks) - A Sonic &amp; Gesture-Controlled Holographic Core HoloFlux is a next-generation web experiment that creates a tangible digital interface. It… · [source](https://github.com/ossamamehmood/holoflux-gesture-engine) ⭐ 9
+- [slimelight](https://vibecruiser.com/v/elevchyt--slimelight?ref=picks) - A million slime mold cells, simulated live on your graphics card. Every cell follows three rules\: smell the trail ahead, turn towards the… · [source](https://github.com/elevchyt/slimelight)
+- [pocket worlds](https://vibecruiser.com/v/lana-20--pocket-worlds?ref=picks) - Ten nine-second sci-fi shorts about tiny heroes in very big places. Every frame is drawn in code and every sound is synthesized. There are… · [source](https://github.com/lana-20/pocket-worlds)
+- [orangestar kaisei pv](https://vibecruiser.com/v/somevincentzyumaths--orangestar-kaisei-pv?ref=picks) - 试着在 02\:29 按下「走进这里」。歌词和谱面退去，风铃接过初音的旋律。抬头能看见吊灯后面的铁架和陶盆。穿过拱洞，沿蓝顶长阶一直下到海边。想听刚才那句，按右上角「回到 MV」，歌曲就从离开的那一秒接着唱。 公开页默认播放合成回听。点「选取本地原曲」，选择约 4 分 24… · [source](https://github.com/SomeVincentZyuMaths/orangestar-kaisei-pv) ⭐ 1
+- [living world](https://vibecruiser.com/v/temurbek2310--living-world?ref=picks) - An endless world made only of dots of light. Dawn, day, dusk and night. A storm, a fire, the stars, a black hole, and rebirth. Watch the… · [source](https://github.com/temurbek2310/living-world)
+- [spotify poster generator](https://vibecruiser.com/v/kuldeep-psd--spotify-poster-generator?ref=picks) - Turn a song into a poster. Pick a track, and how loud, fast, acoustic or danceable it is decides what gets drawn. Search 114,000 track… · [source](https://github.com/Kuldeep-psd/spotify-poster-generator)
 
-[See all 1217 on VibeCruiser →](https://vibecruiser.com/t/generative-art?ref=picks)
+[See all 1236 on VibeCruiser →](https://vibecruiser.com/t/generative-art?ref=picks)
 
 ## JavaScript games
 
@@ -343,7 +343,7 @@ JavaScript is the language every browser speaks, so it is the engine under nearl
 - [Fawiwe F1](https://vibecruiser.com/v/miluchinopro--fawiwe-f1?ref=picks) - Juego de Fórmula 1 gratis que se juega en el navegador, en español. Sos ingeniero, jefe de equipo o piloto en cualquier temporada de 1950 a… · [source](https://github.com/Miluchinopro/Fawiwe-F1)
 - [game box](https://vibecruiser.com/v/akm771--game-box?ref=picks) - HTML5 小游戏合集：贪吃蛇 / 2048 / 打砖块 / 俄罗斯方块，浏览器打开即玩 · [source](https://github.com/AKM771/game-box)
 
-[See all 5264 on VibeCruiser →](https://vibecruiser.com/t/javascript?ref=picks)
+[See all 5352 on VibeCruiser →](https://vibecruiser.com/t/javascript?ref=picks)
 
 ## Three.js demos
 
@@ -363,9 +363,9 @@ Three.js is the library behind most 3D you see in a browser: it wraps WebGL so a
 - [yako](https://vibecruiser.com/v/peterpanonweed--yako?ref=picks) - A single-page cinematic WebGL experience\: a five-chapter night descent through Rokujō Ward, a rain-lit megacity that only exists at… · [source](https://github.com/peterpanonweed/yako)
 - [more semolina](https://vibecruiser.com/v/morrisonj--more-semolina?ref=picks) - A browser game about the one thing every home pizza maker gets wrong\: not enough semolina on the peel. Dust the peel. Hold and drag to… · [source](https://github.com/morrisonj/more-semolina)
 - [sublevel studio](https://vibecruiser.com/v/mengto--sublevel-studio?ref=picks) - A single-file Three.js studio concept built around an interactive Kyoto lobby, playable objects, and an editorial portfolio. View the live… · [source](https://github.com/MengTo/sublevel-studio) ⭐ 7
-- [juicejar](https://vibecruiser.com/v/juicejar--juicejar?ref=picks) - Free effects for games, websites and videos. See each one before you pick it. Then copy it or hand it to your AI. Play with all the effects… · [source](https://github.com/juicejar/juicejar)
+- [merry christmas](https://vibecruiser.com/v/hnit3107--merry-christmas?ref=picks) - An interactive 3D Christmas tree rendered with Three.js / WebGL and controlled in real time using webcam hand gestures via MediaPipe. Morph… · [source](https://github.com/hnit3107/merry-christmas)
 
-[See all 2704 on VibeCruiser →](https://vibecruiser.com/t/threejs?ref=picks)
+[See all 2796 on VibeCruiser →](https://vibecruiser.com/t/threejs?ref=picks)
 
 ## Canvas demos
 
@@ -387,7 +387,7 @@ The HTML canvas is a blank rectangle of pixels a page can draw on directly, fram
 - [just a little light](https://vibecruiser.com/v/theonlin0725--just-a-little-light?ref=picks) - 拖动一点光，点亮所有水晶，并连续保持 3 秒。 这是一个作品集仓库，不只是一个游戏 Demo。 比代码更想展示的，是我在几次迭代里做过的判断：为什么把通关条件改成 3 秒、为什么皮肤只能靠看广告解锁、为什么「60 关都能过」依然不够。 你只有一盏灯，也只有一个动作：拖动它。… · [source](https://github.com/theonlin0725/just-a-little-light)
 - [Game AIstar](https://vibecruiser.com/v/lee-unhn--game-aistar?ref=picks) - 全班一起用 AI 蓋出來的原創怪獸收集 RPG。走進草叢遇到星靈，對戰、用星晶收服、組隊變強。 打開 GitHub Desktop，按 File → Clone repository，選 Lee-unhn/Game\_AIstar。… · [source](https://github.com/Lee-unhn/Game_AIstar)
 
-[See all 2683 on VibeCruiser →](https://vibecruiser.com/t/canvas?ref=picks)
+[See all 2729 on VibeCruiser →](https://vibecruiser.com/t/canvas?ref=picks)
 
 ## WebGL demos
 
@@ -406,10 +406,10 @@ WebGL lets a web page talk straight to your graphics card, which is how a browse
 - [Magic Mouse Movements](https://vibecruiser.com/v/abexiong--magic-mouse-movements?ref=picks) - Complete, accessible cursor effect kits for product stories, portfolios, data reveals, guided navigation, and experimental websites. Try… · [source](https://github.com/abexiong/Magic-Mouse-Movements) ⭐ 2
 - [sublevel studio](https://vibecruiser.com/v/mengto--sublevel-studio?ref=picks) - A single-file Three.js studio concept built around an interactive Kyoto lobby, playable objects, and an editorial portfolio. View the live… · [source](https://github.com/MengTo/sublevel-studio) ⭐ 7
 - [crt screen](https://vibecruiser.com/v/geocodecrafter--crt-screen?ref=picks) - Wrap anything in a CRT. Aperture grille, scanlines, vignette, mains flicker — and the content underneath stays live. That selection being… · [source](https://github.com/GeoCodeCrafter/crt-screen)
-- [alpine descent](https://vibecruiser.com/v/parik36--alpine-descent?ref=picks) - ▶ Play it in your browser (desktop with a keyboard or gamepad; a decent GPU helps) This game was 100% vibe coded. One prompt went into… · [source](https://github.com/parik36/alpine-descent)
-- [beyond the blue](https://vibecruiser.com/v/quasarforge-boy--beyond-the-blue?ref=picks) - 向着更远的地方 · 单文件 WebGL 2 海上列车交互场景 A single-file WebGL 2 ocean train scene &amp; cinematic short 满血高码率母带（1080p 60fps，25 Mbps，137 MB）：前往 GitHub… · [source](https://github.com/QuasarForge-boy/beyond-the-blue)
+- [merry christmas](https://vibecruiser.com/v/hnit3107--merry-christmas?ref=picks) - An interactive 3D Christmas tree rendered with Three.js / WebGL and controlled in real time using webcam hand gestures via MediaPipe. Morph… · [source](https://github.com/hnit3107/merry-christmas)
+- [winter orbit](https://vibecruiser.com/v/alex999-ce--winter-orbit?ref=picks) - 来自代码的浪漫 · 零基础 Vibe Coding 开源项目 一棵运行在浏览器里的 61,000 粒子 3D 极光圣诞树，内置 MediaPipe 21 关键点实时手势追踪 与 鼠标 / 触屏交互。 下载解压后直接把整个文件夹丢给 Codex（或任意… · [source](https://github.com/alex999-ce/winter-orbit) ⭐ 1
 
-[See all 2316 on VibeCruiser →](https://vibecruiser.com/t/webgl?ref=picks)
+[See all 2402 on VibeCruiser →](https://vibecruiser.com/t/webgl?ref=picks)
 
 ## TypeScript games
 
@@ -431,7 +431,7 @@ TypeScript is JavaScript with types bolted on, compiled down before it reaches y
 - [candoodle](https://vibecruiser.com/v/wshxbqq--candoodle?ref=picks) - AI 图形游乐场：把名字、句子和几笔线条，变成会动的图形。 人生 K 线：说出一个人名或贴一段生平，模型把关键节点排成 K 线，再用 Canvas 播放人物海报、集合竞价、生涯行情和全景收尾。… · [source](https://github.com/wshxbqq/candoodle)
 - [ashen deep](https://vibecruiser.com/v/mpphelps--ashen-deep?ref=picks) - A dark-fantasy action RPG you can play in your terminal or in your browser. It has an open world to explore, four dungeons, a hub town full… · [source](https://github.com/mpphelps/ashen-deep) ⭐ 1
 
-[See all 1167 on VibeCruiser →](https://vibecruiser.com/t/typescript?ref=picks)
+[See all 1187 on VibeCruiser →](https://vibecruiser.com/t/typescript?ref=picks)
 
 ## GLSL demos
 
@@ -442,18 +442,18 @@ GLSL is the little language that runs on your graphics card, once per pixel, eve
 - [crt screen](https://vibecruiser.com/v/geocodecrafter--crt-screen?ref=picks) - Wrap anything in a CRT. Aperture grille, scanlines, vignette, mains flicker — and the content underneath stays live. That selection being… · [source](https://github.com/GeoCodeCrafter/crt-screen)
 - [demo gpt 6.3 astra akane](https://vibecruiser.com/v/vdustr--demo-gpt-6-3-astra-akane?ref=picks) - A butterfly crosses the garden. Akane follows it with her eyes, turns her head, then lets it settle on her glove. Watch the reflected light… · [source](https://github.com/VdustR/demo-gpt-6.3-astra-akane)
 - [celadon](https://vibecruiser.com/v/winchxyz--celadon?ref=picks) - A 3D pottery game with nothing in it but code. Throw a pot on a wheel, dry it, trim a foot, glaze it, fire it — and then find out what the… · [source](https://github.com/winchxyz/celadon)
-- [hush bear](https://vibecruiser.com/v/vaidikv--hush-bear?ref=picks) - A cozy browser game about a small mouse, a sleeping bear and a quilt full of holes. Play it in your browser Bear sleeps all winter long… · [source](https://github.com/VaidikV/hush-bear)
-- [karp](https://vibecruiser.com/v/nonahex-4--karp?ref=picks) - Gra przeglądarkowa o karpiu, który ma cztery dni, żeby dostać imię, zanim zrobią z niego obiad. Widok z dna wanny. Domownicy nachylają się… · [source](https://github.com/Nonahex-4/karp)
-- [material](https://vibecruiser.com/v/jahbaz556--material?ref=picks) - A four minute music video that your own graphics card computes while you watch. One motion-captured dancer keeps changing material\: human… · [source](https://github.com/jahbaz556/material)
-- [light the tree](https://vibecruiser.com/v/thekirankumarv--light-the-tree?ref=picks) - An interactive 3D Christmas card that runs in the browser. Light the tree, open the gifts, throw a snowball at the snowman, then send the… · [source](https://github.com/thekirankumarv/light-the-tree)
-- [lotus flame](https://vibecruiser.com/v/dougbristor--lotus-flame?ref=picks) - The Lotus nebula preset in full bloom (t = 1), as rendered by this page. Not retouched. A 4-D fractal flame you can watch bloom, in one… · [source](https://github.com/dougbristor/lotus_flame) ⭐ 1
-- [christmas tree](https://vibecruiser.com/v/aioneuw--christmas-tree?ref=picks) - 单文件 WebGL2 3D 粒子圣诞树 · 零外部依赖 · 实时合成《平安夜》 A single-file WebGL2 particle Christmas tree with synthesized Silent Night. 点击画面中央的 3D… · [source](https://github.com/aioneuw/christmas-tree)
-- [inferno](https://vibecruiser.com/v/bybardia--inferno?ref=picks) - A 98-second descent through the nine circles of Dante's Hell, drawn live in the browser with Three.js and finished like an old oil… · [source](https://github.com/bybardia/inferno)
-- [hjb](https://vibecruiser.com/v/awergyhsdgs--hjb?ref=picks) - 拆开礼盒，长出一棵极光圣诞树。 礼盒开场：极光、雪山与冰湖之前，一只系着金色缎带的圣诞礼盒轻轻浮动；右上角「直接看树」可以跳过开场。 拆开礼物：盒盖飞起、光爆一闪，星尘先散成一团星云，再旋转汇聚成树形。… · [source](https://github.com/awergyhsdgs/hjb)
-- [Tulip heart](https://vibecruiser.com/v/hadipashaw--tulip-heart?ref=picks) - A fully self-contained, single-file interactive scene\: three blooming tulips, a wilting flower, a bud, leaves, and stems built out of… · [source](https://github.com/hadipashaw/Tulip-heart)
-- [threejs snail](https://vibecruiser.com/v/slaughtersnail--threejs-snail?ref=picks) - One mesh, drawn as a distance field in the fragment shader. No model file, no textures. The shell is a right-handed screw with 4.5 whorls… · [source](https://github.com/Slaughtersnail/threejs-snail)
+- [chroma 600k](https://vibecruiser.com/v/guoyunfeifeifei--chroma-600k?ref=picks) - 六十万颗粒，一次绘制，七种形态：星漩、心搏、蝶翼、花绽、潮汐、螺旋、字形。粒子在 GPU 上实时呼吸与运动；每次切换形态，都会先汇入一座旋转的「粒子漩涡」星环，再重组为下一种形态。 首次打开会看到约 5–8 秒的启动页：逐张生成 7 张形态数据纹理并写入 GPU，计数器从 0… · [source](https://github.com/guoyunfeifeifei/chroma-600k)
+- [stone](https://vibecruiser.com/v/adawo-kai--stone?ref=picks) - Камень старше Земли. Разбей его и посмотри, из чего сделан ты. Разбить камень · English version Три удара, и из серого камня льётся жидкий… · [source](https://github.com/adawo-kai/stone)
+- [orangestar kaisei pv](https://vibecruiser.com/v/somevincentzyumaths--orangestar-kaisei-pv?ref=picks) - 试着在 02\:29 按下「走进这里」。歌词和谱面退去，风铃接过初音的旋律。抬头能看见吊灯后面的铁架和陶盆。穿过拱洞，沿蓝顶长阶一直下到海边。想听刚才那句，按右上角「回到 MV」，歌曲就从离开的那一秒接着唱。 公开页默认播放合成回听。点「选取本地原曲」，选择约 4 分 24… · [source](https://github.com/SomeVincentZyuMaths/orangestar-kaisei-pv) ⭐ 1
+- [solstice sanctuary](https://vibecruiser.com/v/yashamitp--solstice-sanctuary?ref=picks) - A stylized 3D diorama light-and-shadow action-puzzle adventure built with Three.js, TypeScript, custom GLSL shaders, and a procedural Web… · [source](https://github.com/yashamitp/solstice-sanctuary)
+- [Mercurio Interact](https://vibecruiser.com/v/g-leao--mercurio-interact?ref=picks) - Uma experiência digital sobre matéria, movimento e interação. Cinco experimentos em uma única página, guiados pelo scroll. Mercúrio é um… · [source](https://github.com/G-Leao/Mercurio-Interact)
+- [overprint](https://vibecruiser.com/v/juanjoseholguin--overprint?ref=picks) - A 3D superhero adventure that looks like a printed comic. Every power is a way of drawing\: change the style and the whole city changes with… · [source](https://github.com/juanjoseholguin/overprint)
+- [PaperPeaks](https://vibecruiser.com/v/clamperouge--paperpeaks?ref=picks) - 没有雪崩追在身后，没有倒计时，没有检查点，也没有「Game Over」。 只有一片被月光和折纸雪原铺开的无限群山，和雪板切过粉雪时留下的两道长弧。 直接在浏览器 / 微信里试玩 ｜ 仓库：clamperouge/PaperPeaks（Public · 默认分支 main）… · [source](https://github.com/clamperouge/PaperPeaks)
+- [splat tidepool](https://vibecruiser.com/v/zouyichen2002-droid--splat-tidepool?ref=picks) - 一整条能走的像素海岸。潮水会自己涨落；退下去以后，沿着岸边走，蹲下来伸手碰一碰：海葵缩成一团，沙钱从沙里站起来，石柱敲得出旋律，桥头的蟹笼可以拉上来看看里面有什么。看到的事会写进手记，一共 42 条。 五个地方连在一起，可以一直走过去，也可以点屏幕上方的地名直接到。… · [source](https://github.com/zouyichen2002-droid/splat-tidepool)
+- [peppermoth](https://vibecruiser.com/v/clean09--peppermoth?ref=picks) - Turn pictures, videos and pure math into dithered, halftoned and ASCII art. Peppermoth is a free studio that runs in your browser on the… · [source](https://github.com/clean09/peppermoth) ⭐ 1
+- [breakout 3d webgl](https://vibecruiser.com/v/fadhlillah2--breakout-3d-webgl?ref=picks) - A 3D brick breaker rendered by a small hand-written WebGL2 pipeline. No engine, no framework, no runtime dependencies — plain ES modules… · [source](https://github.com/fadhlillah2/breakout-3d-webgl)
 
-[See all 468 on VibeCruiser →](https://vibecruiser.com/t/glsl?ref=picks)
+[See all 481 on VibeCruiser →](https://vibecruiser.com/t/glsl?ref=picks)
 
 ## Procedural generation games
 
@@ -475,7 +475,7 @@ Procedural generation means the code builds the world instead of a designer plac
 - [celadon](https://vibecruiser.com/v/winchxyz--celadon?ref=picks) - A 3D pottery game with nothing in it but code. Throw a pot on a wheel, dry it, trim a foot, glaze it, fire it — and then find out what the… · [source](https://github.com/winchxyz/celadon)
 - [ImADragon onepromptcode game](https://vibecruiser.com/v/jaydemks--imadragon-onepromptcode-game?ref=picks) - A fully procedural Spyro-style 3D platformer in Three.js — built from a single prompt. ▶ Play it in your browser · Read the prompt · Module… · [source](https://github.com/jaydemks/ImADragon_onepromptcode_game)
 
-[See all 631 on VibeCruiser →](https://vibecruiser.com/t/procedural-generation?ref=picks)
+[See all 645 on VibeCruiser →](https://vibecruiser.com/t/procedural-generation?ref=picks)
 
 ## 3D demos
 
@@ -486,18 +486,18 @@ Full 3D, running in a browser tab: worlds you can orbit, fly through or drive ar
 - [Git World](https://vibecruiser.com/v/ashusriwastav07--git-world?ref=picks) - A 3D Minecraft-style city where every GitHub developer becomes a building. The more you code, the taller your building grows. Explore… · [source](https://github.com/AshuSriwastav07/Git-World) ⭐ 2
 - [surveyors cabin](https://vibecruiser.com/v/fxrcred--surveyors-cabin?ref=picks) - A log cabin in a northern forest that you can walk into, in your browser. The owner left one day and never came back. The stove is still… · [source](https://github.com/FxrcRed/surveyors-cabin)
 - [v gallery](https://vibecruiser.com/v/lexbayart--v-gallery?ref=picks) - A 3D corridor of colored cards bent into a V — you scroll through it, hover brings a card to the front, and a click drops a new card into… · [source](https://github.com/lexbayart/v-gallery)
+- [rubiks cube mobile v2](https://vibecruiser.com/v/musel67--rubiks-cube-mobile-v2?ref=picks) - Un cube interactif à explorer seul ou à deux. Un navigateur récent suffit pour jouer, même sans connexion. L’interface et les consignes… · [source](https://github.com/Musel67/rubiks-cube-mobile-v2)
+- [nitr campus ride](https://vibecruiser.com/v/candiedoutlaw763--nitr-campus-ride?ref=picks) - A 3D model of the NIT Rourkela campus that runs in a browser. Walk around, borrow a cycle, or ride. It is an unofficial fan project and is… · [source](https://github.com/CandiedOutlaw763/nitr-campus-ride)
+- [automatic watch](https://vibecruiser.com/v/m-jawa-d--automatic-watch?ref=picks) - A mechanical watch in 3D that runs in the browser and keeps real time. It has 116 separate parts, all modelled in code. You can wind it… · [source](https://github.com/m-Jawa-d/automatic-watch)
+- [trottinette freestyle](https://vibecruiser.com/v/yoannservices--trottinette-freestyle?ref=picks) - Ancien nom \: Trottinette Freestyle. Skatepark 3D \: whips, barspins, flips et grinds en trottinette freestyle. Skatepark en béton… · [source](https://github.com/yoannservices/trottinette-freestyle)
+- [simulateur rallye](https://vibecruiser.com/v/yoannservices--simulateur-rallye?ref=picks) - Ancien nom \: Rally Masters (les clés de sauvegarde gardent l'ancien nom). Jeu de rallye 3D en Three.js r186 (import map, aucun… · [source](https://github.com/yoannservices/simulateur-rallye)
+- [voiture volante](https://vibecruiser.com/v/yoannservices--voiture-volante?ref=picks) - Ancien nom \: Tesla Roadster (renommé en passe 2 de la DA, 2026-12-02). Simulateur de supercar électrique en 3D dans le navigateur \: ville… · [source](https://github.com/yoannservices/voiture-volante)
+- [simulateur f1](https://vibecruiser.com/v/yoannservices--simulateur-f1?ref=picks) - (ancien nom \: Apex GP, renommé le 2026-12-02) Simulation de Formule 1 dans le navigateur \: course complète contre 19 pilotes IA, avec… · [source](https://github.com/yoannservices/simulateur-f1)
+- [ile vehicules](https://vibecruiser.com/v/yoannservices--ile-vehicules?ref=picks) - Lancer \: depuis public/web/, npx --yes http-server . -p 5180 -c-1 -o, puis (configuration site de public/web/.claude/launch.json). (ancien… · [source](https://github.com/yoannservices/ile-vehicules)
 - [secteur entrainement](https://vibecruiser.com/v/yoannservices--secteur-entrainement?ref=picks) - FPS solo d'entraînement, en 3D dans le navigateur. Un centre de tir en béton et acier \: un stand de 120 m, deux halls de combat, une tour… · [source](https://github.com/yoannservices/secteur-entrainement)
 - [sevendays](https://vibecruiser.com/v/4hmed-n--sevendays?ref=picks) - Collection of 13 three.js scenes exploring creative coding techniques. · [source](https://github.com/4hmed-n/sevendays)
-- [planet explorer](https://vibecruiser.com/v/steven-huang--planet-explorer?ref=picks) - 面向儿童的沉浸式 3D 地球、太阳系与动物科普游戏。通过交互式星图进入地球、地貌和动物栖息地，观察生物、听普通话故事、答题收集星星。无需登录，进度由浏览器本地保存。 以下为最终版游戏在浏览器中的实际渲染画面；手机截图使用移动端尺寸模拟。点击图片可查看原图。… · [source](https://github.com/Steven-Huang/planet-explorer)
-- [light the tree](https://vibecruiser.com/v/thekirankumarv--light-the-tree?ref=picks) - An interactive 3D Christmas card that runs in the browser. Light the tree, open the gifts, throw a snowball at the snowman, then send the… · [source](https://github.com/thekirankumarv/light-the-tree)
-- [Subway Zombie killer](https://vibecruiser.com/v/ranjeetrocky--subway-zombie-killer?ref=picks) - A stylized first-person subway survival shooter built with Three.js and Vite. Hold the platform, drop the dead, board the last train out… · [source](https://github.com/ranjeetrocky/Subway-Zombie-killer)
-- [human body 3d](https://vibecruiser.com/v/gulzattazibaeva-hash--human-body-3d?ref=picks) - Look inside a human body in 3D, right in your browser. Peel back the layers, play detective with a dog named Pulse, then watch him… · [source](https://github.com/gulzattazibaeva-hash/human-body-3d)
-- [UMDSimulator](https://vibecruiser.com/v/inika-t--umdsimulator?ref=picks) - An unofficial, walkable 3D University of Maryland, College Park, in the browser. The campus is 1\:1, built from OpenStreetMap buildings and… · [source](https://github.com/Inika-T/UMDSimulator)
-- [blood apogee](https://vibecruiser.com/v/onenoted--blood-apogee?ref=picks) - A 3D mountain flight game for the browser\: fly a small twin-fan aircraft through generated mountains and deliver the mail, in wind, snow… · [source](https://github.com/OneNoted/blood-apogee) ⭐ 1
-- [United City Live](https://vibecruiser.com/v/mdanikhasan-me--united-city-live?ref=picks) - A 1\:1 anime style 3D world of United City and the UIU campus in Dhaka, playable right in your browser. United City Live recreates the UIU… · [source](https://github.com/mdanikhasan-me/United-City-Live)
-- [golden goat](https://vibecruiser.com/v/cb2206--golden-goat?ref=picks) - 🎨 Game designed by Leonidas (10 years old). A 3D goat simulator for the browser. There are two versions, and you can play both. Pick a… · [source](https://github.com/cb2206/golden-goat)
 
-[See all 427 on VibeCruiser →](https://vibecruiser.com/t/3d?ref=picks)
+[See all 439 on VibeCruiser →](https://vibecruiser.com/t/3d?ref=picks)
 
 ## React games
 
@@ -512,12 +512,12 @@ React is the most common way to build a web interface, and a lot of AI coding to
 - [fib](https://vibecruiser.com/v/kareemal1--fib?ref=picks) - Thousands of dominoes stand up and tell a small lie. Push the first one and they lie down and tell the truth. Somebody ate Aunt Dot's pie… · [source](https://github.com/KareemAl1/fib)
 - [chroma field lab](https://vibecruiser.com/v/codeaustral-oss--chroma-field-lab?ref=picks) - A Three.js flow-field particle lab for painting animated chromatic vector fields in the browser. Chroma Field Lab uses a lightweight… · [source](https://github.com/codeaustral-oss/chroma-field-lab)
 - [her garden](https://vibecruiser.com/v/sumitgole011--her-garden?ref=picks) - "She loves flowers… so I coded her a garden that never wilts." A 20-second 3D reel made entirely with code (React + Three.js)\: the camera… · [source](https://github.com/sumitgole011/her-garden)
-- [cessna simulator](https://vibecruiser.com/v/dailyjuniordev--cessna-simulator?ref=picks) - Requires Bun 1.5 or newer (brew install oven-sh/bun/bun). sim must not import render or ui. That is what keeps the physics testable without… · [source](https://github.com/dailyjuniordev/cessna-simulator)
 - [interactive site](https://vibecruiser.com/v/yogikarena7-maker--interactive-site?ref=picks) - An interactive concept showcase for a spatial design studio, pairing Next.js App Router editorial typography with a real-time Three.js /… · [source](https://github.com/yogikarena7-maker/interactive-site) ⭐ 1
 - [Codeplay ad](https://vibecruiser.com/v/specialseede--codeplay-ad?ref=picks) - A deterministic 15-second vertical ad for CodePlay — built with Remotion 4, React 18, and TypeScript, with a fully procedural, mastered… · [source](https://github.com/Specialseede/Codeplay-ad)
 - [serve and escape](https://vibecruiser.com/v/nkosearas--serve-and-escape?ref=picks) - A free arcade game about a day in the life of a California process server. Ride through downtown Los Angeles, Venice and Hollywood, serve… · [source](https://github.com/nkosearas/serve-and-escape)
 - [squishygame](https://vibecruiser.com/v/zhengmengkaizmk--squishygame?ref=picks) - The free online 3D squishy toy game. No app. No install. No account. …and 7 more waiting inside the blind boxes 👀 SquishyGame is a free… · [source](https://github.com/zhengmengkaiZMK/squishygame)
 - [overcontrol](https://vibecruiser.com/v/ccraster--overcontrol?ref=picks) - 城市调度 AI「OMNI」注销了你的手工操作权限。单指滑动带队闯关，选门升级，夺回属于每个人的自主选择权。 立即在线游玩 · 完整设计规范 · 更多作品 (craster.top) 实机战斗演示 · 单指滑步齐射 → 射红门转蓝 +2 归队 → 3D 赛璐璐走廊冲锋 单手… · [source](https://github.com/CCraster/overcontrol)
+- [mahjong solitaire clone](https://vibecruiser.com/v/bbisht01--mahjong-solitaire-clone?ref=picks) - A tile-matching puzzle game for phone and desktop, built with Next.js, React and TypeScript. Tap free tiles into a four-slot tray. Matching… · [source](https://github.com/Bbisht01/mahjong-solitaire-clone)
 
 [See all 312 on VibeCruiser →](https://vibecruiser.com/t/react?ref=picks)
 
@@ -527,21 +527,21 @@ A shader is a tiny program that runs on the graphics card for every pixel on scr
 
 - [wave arena studio](https://vibecruiser.com/v/yoo-yipeee--wave-arena-studio?ref=picks) - \*\*Give it a song. It reads the whole track, decides what that song is, and performs it as a body of water.\*\* There is also ENTER DEMO — an… · [source](https://github.com/Yoo-yipeee/wave-arena-studio)
 - [crt screen](https://vibecruiser.com/v/geocodecrafter--crt-screen?ref=picks) - Wrap anything in a CRT. Aperture grille, scanlines, vignette, mains flicker — and the content underneath stays live. That selection being… · [source](https://github.com/GeoCodeCrafter/crt-screen)
+- [88 keys](https://vibecruiser.com/v/ephe-ai--88-keys?ref=picks) - You are a finger. The world is a piano with 88 keys, and each octave is an age of the Earth\: fire, water, giants, humans, machines, the… · [source](https://github.com/ephe-ai/88-keys)
 - [88 keys](https://vibecruiser.com/v/devolopereph--88-keys?ref=picks) - You are a finger. The world is a piano with 88 keys, and each octave is an age of the Earth\: fire, water, giants, humans, machines, the… · [source](https://github.com/devolopereph/88-keys)
 - [gamedevdex 3d shaders glossary](https://vibecruiser.com/v/mikaku9944--gamedevdex-3d-shaders-glossary?ref=picks) - A curated, link-by-link index of GameDevDex, an interactive visual glossary of game-development terms. Every term has a live, tunable demo… · [source](https://github.com/mikaku9944/gamedevdex-3d-shaders-glossary)
 - [shoreline](https://vibecruiser.com/v/jackhp--shoreline?ref=picks) - A surf beach you can walk along, in one 83 KB HTML file. Real-time procedural graphics in raw WebGPU and WGSL, with synthesised sound\: no… · [source](https://github.com/JackHP/shoreline)
 - [rain on glass](https://vibecruiser.com/v/hixly--rain-on-glass?ref=picks) - An interactive rainy window at night. Wipe the fogged glass with your hand, watch the city come into focus, and wait for it to steam back… · [source](https://github.com/Hixly/rain-on-glass)
-- [sevendays](https://vibecruiser.com/v/4hmed-n--sevendays?ref=picks) - Collection of 13 three.js scenes exploring creative coding techniques. · [source](https://github.com/4hmed-n/sevendays)
-- [hush bear](https://vibecruiser.com/v/vaidikv--hush-bear?ref=picks) - A cozy browser game about a small mouse, a sleeping bear and a quilt full of holes. Play it in your browser Bear sleeps all winter long… · [source](https://github.com/VaidikV/hush-bear)
-- [karp](https://vibecruiser.com/v/nonahex-4--karp?ref=picks) - Gra przeglądarkowa o karpiu, który ma cztery dni, żeby dostać imię, zanim zrobią z niego obiad. Widok z dna wanny. Domownicy nachylają się… · [source](https://github.com/Nonahex-4/karp)
-- [threejs snail](https://vibecruiser.com/v/slaughtersnail--threejs-snail?ref=picks) - One mesh, drawn as a distance field in the fragment shader. No model file, no textures. The shell is a right-handed screw with 4.5 whorls… · [source](https://github.com/Slaughtersnail/threejs-snail)
-- [sixth station sea train](https://vibecruiser.com/v/catyan0930712-maker--sixth-station-sea-train?ref=picks) - An interactive, real-time WebGL 2 sea-train journey inspired by classic anime ocean-railway scenes — featuring a fully walkable two-car… · [source](https://github.com/catyan0930712-maker/sixth-station-sea-train)
-- [threejs neon river](https://vibecruiser.com/v/iamtechartist--threejs-neon-river?ref=picks) - A boatman poles his skiff down a black river at night, between two banks of bare trees veined with light\: cyan on the left, magenta on the… · [source](https://github.com/iamtechartist/threejs-neon-river)
-- [cyanotype renderer](https://vibecruiser.com/v/yuhwanjun--cyanotype-renderer?ref=picks) - Prints a three.js scene, photo or video as a cyanotype negative, in real time (WebGL 2). It is not a blue colour filter\: it computes… · [source](https://github.com/yuhwanjun/cyanotype-renderer)
-- [aalam mir](https://vibecruiser.com/v/adawo-kai--aalam-mir?ref=picks) - Введите строку кода, и появится солнце, горы, город, галактика. В конце звёзды сложатся в ваше имя. WebGL2 · чистый JavaScript · без… · [source](https://github.com/adawo-kai/aalam-mir)
-- [threejs stained glass animals](https://vibecruiser.com/v/iamtechartist--threejs-stained-glass-animals?ref=picks) - A ruined cathedral at sunset, its floor under water. The rose window breaks into panes, the panes fly together into a stag, and the stag… · [source](https://github.com/iamtechartist/threejs-stained-glass-animals)
+- [physics simulation benchmark lab](https://vibecruiser.com/v/kumi0708--physics-simulation-benchmark-lab?ref=picks) - 剛体、破壊、水、煙、布の13シーンを、2D表現だけで動かすブラウザー向けの物理デモです。物理エンジンもレンダラーも自作で、ライブラリ、画像素材、ビルド手順はありません。 WebGL2が動くPCかスマートフォンで開いてください。インストールは不要です。 目次：13のシーン ・… · [source](https://github.com/kumi0708/physics-simulation-benchmark-lab)
+- [volume shader BM](https://vibecruiser.com/v/akif-ozkan--volume-shader-bm?ref=picks) - Single HTML file — zero dependencies, instant startup, works offline. Distance-estimator sphere tracing — faster and sharper than… · [source](https://github.com/akif-ozkan/volume-shader-BM) ⭐ 1
+- [whorl](https://vibecruiser.com/v/britonbaker--whorl?ref=picks) - A realism layer for hands in Three.js\: fingerprints, creases, skin and palm color on any character, lifelike or cartoon. One call. No… · [source](https://github.com/britonbaker/whorl)
+- [Holographic Card](https://vibecruiser.com/v/raymondbuilt--holographic-card?ref=picks) - Zero-build WebGL studio for turning split artwork into interactive 2.5D holographic parallax cards—built for trading cards (TCG), Tarot… · [source](https://github.com/Raymondbuilt/Holographic-Card)
+- [stone](https://vibecruiser.com/v/adawo-kai--stone?ref=picks) - Камень старше Земли. Разбей его и посмотри, из чего сделан ты. Разбить камень · English version Три удара, и из серого камня льётся жидкий… · [source](https://github.com/adawo-kai/stone)
+- [Mercurio Interact](https://vibecruiser.com/v/g-leao--mercurio-interact?ref=picks) - Uma experiência digital sobre matéria, movimento e interação. Cinco experimentos em uma única página, guiados pelo scroll. Mercúrio é um… · [source](https://github.com/G-Leao/Mercurio-Interact)
+- [brain ilim](https://vibecruiser.com/v/adawo-kai--brain-ilim?ref=picks) - Мозг из моих чатов с ИИ. Листаешь, и камера влетает внутрь. three.js · свои шейдеры · настоящие данные 55 968 точек, и каждая настоящая. 55… · [source](https://github.com/adawo-kai/brain-ilim)
+- [threejs ho ho hell](https://vibecruiser.com/v/iamtechartist--threejs-ho-ho-hell?ref=picks) - A 3D action game that runs in the browser. A bad-tempered Santa drops down one last chimney, and the chimney runs through Hell. He fights… · [source](https://github.com/iamtechartist/threejs-ho-ho-hell)
 
-[See all 396 on VibeCruiser →](https://vibecruiser.com/t/shaders?ref=picks)
+[See all 403 on VibeCruiser →](https://vibecruiser.com/t/shaders?ref=picks)
 
 ## HTML games
 
@@ -558,12 +558,12 @@ Some of the best stops on the road are the plainest: an HTML page, a script tag 
 - [neon clash](https://vibecruiser.com/v/maxtech1234--neon-clash?ref=picks) - A comprehensive 2D fighting game and sandbox application built entirely with web technologies. This project showcases advanced browser… · [source](https://github.com/MAXTECH1234/neon-clash) ⭐ 1
 - [Rock Paper Scissor simulator](https://vibecruiser.com/v/fistofhit--rock-paper-scissor-simulator?ref=picks) - A 2D entity-based Rock-Paper-Scissor simulator done entirely by vibe-coding. Using Gemini 2.5 and Manus. In this game, rocks, papers, and… · [source](https://github.com/FistOfHit/Rock-Paper-Scissor-simulator) ⭐ 2
 - [bcs](https://vibecruiser.com/v/iuriguilherme--bcs?ref=picks) - A hierarchical life simulation from atoms to social organisms. This is a browser-based interactive simulation where particles follow… · [source](https://github.com/iuriguilherme/bcs)
+- [Mercurio Interact](https://vibecruiser.com/v/g-leao--mercurio-interact?ref=picks) - Uma experiência digital sobre matéria, movimento e interação. Cinco experimentos em uma única página, guiados pelo scroll. Mercúrio é um… · [source](https://github.com/G-Leao/Mercurio-Interact)
 - [snake game](https://vibecruiser.com/v/atharva2565-glitch--snake-game?ref=picks) - A polished browser snake game in vanilla JavaScript (canvas) — levels that speed up, time-limited golden bonus food, a persistent… · [source](https://github.com/Atharva2565-glitch/snake-game)
 - [fluid paint](https://vibecruiser.com/v/rnsnwk-afk--fluid-paint?ref=picks) - Краски текут и смешиваются за пальцем, как настоящие. Три режима. «Свет» горит на тёмном, «Краска» мешается на бумаге, «Мрамор» повторяет… · [source](https://github.com/rnsnwk-afk/fluid-paint)
 - [tetris game](https://vibecruiser.com/v/rnsnwk-afk--tetris-game?ref=picks) - Тетрис с тенью фигуры, запасом и плавными анимациями. Палец\: тап крутит фигуру, движение вбок двигает, рывок вниз бросает. Клавиатура… · [source](https://github.com/rnsnwk-afk/tetris-game)
-- [snake game](https://vibecruiser.com/v/rnsnwk-afk--snake-game?ref=picks) - Змейка в браузере с плавным движением и золотыми яблоками. Управление свайпом, стрелками или WASD, пауза на пробел. Золотое яблоко даёт 5… · [source](https://github.com/rnsnwk-afk/snake-game)
 
-[See all 659 on VibeCruiser →](https://vibecruiser.com/t/html?ref=picks)
+[See all 662 on VibeCruiser →](https://vibecruiser.com/t/html?ref=picks)
 
 ## Vibe-coded games
 
@@ -572,6 +572,8 @@ Vibe coding is building software by describing what you want to an AI and steeri
 - [GameOfLife](https://vibecruiser.com/v/re-marked--gameoflife?ref=picks) - I made this game 2 years ago when I was 11 y.o with ChatGPT. My first ever vibe coded app \:) · [source](https://github.com/re-marked/GameOfLife)
 - [focus tube](https://vibecruiser.com/v/mradifhassan--focus-tube?ref=picks) - As students, we all know how easy it is to lose focus. We log onto YouTube with the best intentions—to attend an online class or finish a… · [source](https://github.com/mradifhassan/focus-tube)
 - [filter fabjs](https://vibecruiser.com/v/anthonychimming--filter-fabjs?ref=picks) - Create custom image filters directly in your browser with mathematical expressions, real-time previews, WebGPU acceleration, and Filter… · [source](https://github.com/anthonychimming/filter-fabjs) ⭐ 1
+- [merry christmas](https://vibecruiser.com/v/hnit3107--merry-christmas?ref=picks) - An interactive 3D Christmas tree rendered with Three.js / WebGL and controlled in real time using webcam hand gestures via MediaPipe. Morph… · [source](https://github.com/hnit3107/merry-christmas)
+- [winter orbit](https://vibecruiser.com/v/alex999-ce--winter-orbit?ref=picks) - 来自代码的浪漫 · 零基础 Vibe Coding 开源项目 一棵运行在浏览器里的 61,000 粒子 3D 极光圣诞树，内置 MediaPipe 21 关键点实时手势追踪 与 鼠标 / 触屏交互。 下载解压后直接把整个文件夹丢给 Codex（或任意… · [source](https://github.com/alex999-ce/winter-orbit) ⭐ 1
 - [juicejar](https://vibecruiser.com/v/juicejar--juicejar?ref=picks) - Free effects for games, websites and videos. See each one before you pick it. Then copy it or hand it to your AI. Play with all the effects… · [source](https://github.com/juicejar/juicejar)
 - [alpine descent](https://vibecruiser.com/v/parik36--alpine-descent?ref=picks) - ▶ Play it in your browser (desktop with a keyboard or gamepad; a decent GPU helps) This game was 100% vibe coded. One prompt went into… · [source](https://github.com/parik36/alpine-descent)
 - [pg tycoon](https://vibecruiser.com/v/rajarshichakraborti--pg-tycoon?ref=picks) - Play the hosted game · Read the build story You have the keys to Full Comforts PG in Tavarekere, Bengaluru. Twenty-one people already live… · [source](https://github.com/rajarshichakraborti/pg-tycoon)
@@ -582,16 +584,16 @@ Vibe coding is building software by describing what you want to an AI and steeri
 - [snake 3d](https://vibecruiser.com/v/ridwantamami--snake-3d?ref=picks) - Game Snake 3D berbasis Three.js dengan karakter ular hijau-kuning sesuai gambar referensi. Kontrol arah mengikuti kamera\: W / panah atas… · [source](https://github.com/ridwantamami/snake-3d)
 - [iron flower night](https://vibecruiser.com/v/candy-985--iron-flower-night?ref=picks) - 在线即点即玩： 抖音 AI 创变者计划「头号玩家」代表作 · 视觉与技术表现方向（同源物理引擎已落地抖音信息流兴趣卡） 将国家级非物质文化遗产「打铁花」（1600°C 铁水凌空击打化作满天星雨）重构为浏览器零门槛、零外部依赖的单文件 HTML5 实时物理光影游戏。 · [source](https://github.com/Candy-985/iron-flower-night)
 - [forest action rpg](https://vibecruiser.com/v/jaden1217--forest-action-rpg?ref=picks) - 브라우저에서 바로 하는 도트 액션 RPG. 그림·효과음·음악을 모두 코드로 만들었다 — 이미지·소리 파일이 하나도 없다. 설치 없이 PC 브라우저에서 (크롬·엣지 권장) · 키보드 + 마우스 · 진행은 브라우저에 5초마다 자동 저장 2026년 9월… · [source](https://github.com/jaden1217/forest-action-rpg)
-- [Water Ring Toss WT86](https://vibecruiser.com/v/juezhang044-ctrl--water-ring-toss-wt86?ref=picks) - A little piece of childhood, rebuilt for the digital world. Remember those little water-filled ring toss toys from your childhood? WT-86… · [source](https://github.com/juezhang044-ctrl/Water-Ring-Toss-WT86)
-- [MineClone](https://vibecruiser.com/v/jimmy7610--mineclone?ref=picks) - A browser-based, Minecraft-inspired blocky survival sandbox — mine, build, explore and survive, solo or with friends. ▶ Play in your… · [source](https://github.com/Jimmy7610/MineClone)
 
-[See all 200 on VibeCruiser →](https://vibecruiser.com/t/vibe-coding?ref=picks)
+[See all 208 on VibeCruiser →](https://vibecruiser.com/t/vibe-coding?ref=picks)
 
 ## Animation
 
 Things that move: motion studies, looping animations, physics that wobbles and type that refuses to sit still.
 
 - [nijimi](https://vibecruiser.com/v/mosaddiqdev--nijimi?ref=picks) - Walk through a watercolor that paints itself. nijimi (滲み) · Japanese · the bleed of ink or color into wet paper An endless ink-and-wash… · [source](https://github.com/mosaddiqdev/nijimi)
+- [pocket worlds](https://vibecruiser.com/v/lana-20--pocket-worlds?ref=picks) - Ten nine-second sci-fi shorts about tiny heroes in very big places. Every frame is drawn in code and every sound is synthesized. There are… · [source](https://github.com/lana-20/pocket-worlds)
+- [living world](https://vibecruiser.com/v/temurbek2310--living-world?ref=picks) - An endless world made only of dots of light. Dawn, day, dusk and night. A storm, a fire, the stars, a black hole, and rebirth. Watch the… · [source](https://github.com/temurbek2310/living-world)
 - [sevendays](https://vibecruiser.com/v/4hmed-n--sevendays?ref=picks) - Collection of 13 three.js scenes exploring creative coding techniques. · [source](https://github.com/4hmed-n/sevendays)
 - [inferno](https://vibecruiser.com/v/bybardia--inferno?ref=picks) - A 98-second descent through the nine circles of Dante's Hell, drawn live in the browser with Three.js and finished like an old oil… · [source](https://github.com/bybardia/inferno)
 - [hjb](https://vibecruiser.com/v/awergyhsdgs--hjb?ref=picks) - 拆开礼盒，长出一棵极光圣诞树。 礼盒开场：极光、雪山与冰湖之前，一只系着金色缎带的圣诞礼盒轻轻浮动；右上角「直接看树」可以跳过开场。 拆开礼物：盒盖飞起、光爆一闪，星尘先散成一团星云，再旋转汇聚成树形。… · [source](https://github.com/awergyhsdgs/hjb)
@@ -604,10 +606,8 @@ Things that move: motion studies, looping animations, physics that wobbles and t
 - [motion atlas](https://vibecruiser.com/v/liuujiaxing-cmd--motion-atlas?ref=picks) - 为一段讲解找画面时，可以先比较构图和运动方式，再选颜色与时间点。这里有 12 种平面与电影风格、10 种像素风格。所有画面都由 Canvas 2D 绘制，无需下载模型、视频或字体。 读取 catalog.json 的 styles，根据中英文名称、用途、动效和配色选择 id。… · [source](https://github.com/liuujiaxing-cmd/motion-atlas)
 - [animspec](https://vibecruiser.com/v/animspec--animspec?ref=picks) - Deterministic, declarative animation. An AnimSpec (JSON) plus a SignalFrame (audio, data or text reduced to numbers) renders to a frame… · [source](https://github.com/Animspec/animspec)
 - [whale particle animation](https://vibecruiser.com/v/aitzibercanalcerqueira-glitch--whale-particle-animation?ref=picks) - An interactive animated whale shark created with HTML, JavaScript and HTML5 Canvas. This project features a whale shark brought to life… · [source](https://github.com/aitzibercanalcerqueira-glitch/whale-particle-animation)
-- [shadow garden](https://vibecruiser.com/v/omkarshirole--shadow-garden?ref=picks) - Type words and watch flowers grow through the letters. One HTML file, no build step, no dependencies. Turn your words into a looping… · [source](https://github.com/omkarshirole/shadow-garden)
-- [muse 2 orbit garden](https://vibecruiser.com/v/haihe2026--muse-2-orbit-garden?ref=picks) - Watch the ten-second film with sound · 中文 · Shot prompts The smallest passenger on flight 07 is waiting for sunrise. Follow the round… · [source](https://github.com/Haihe2026/muse-2-orbit-garden)
 
-[See all 220 on VibeCruiser →](https://vibecruiser.com/t/animation?ref=picks)
+[See all 223 on VibeCruiser →](https://vibecruiser.com/t/animation?ref=picks)
 
 ## Vite games
 
@@ -618,23 +618,25 @@ Vite is the build tool a lot of modern web projects start from, and a favorite o
 - [ImADragon onepromptcode game](https://vibecruiser.com/v/jaydemks--imadragon-onepromptcode-game?ref=picks) - A fully procedural Spyro-style 3D platformer in Three.js — built from a single prompt. ▶ Play it in your browser · Read the prompt · Module… · [source](https://github.com/jaydemks/ImADragon_onepromptcode_game)
 - [HorseLegend](https://vibecruiser.com/v/xiubia--horselegend?ref=picks) - 一款融合 AI 动态内容生成的 3D 赛马养成游戏，基于 Three.js + TypeScript + Vite 构建 🤖 AI 实时生成关卡 — Gemini/DeepSeek 在线生成跑酷赛道（ASCII → 3D）. 🏇 AI 控制对手 — GeminiRacer… · [source](https://github.com/xiubia/HorseLegend)
 - [slime escape](https://vibecruiser.com/v/alxdos--slime-escape?ref=picks) - Escape the slime nightmare\: survive the waves while the darkness closes in, use the short breaks when it pulls back, and defeat the one who… · [source](https://github.com/alxdos/slime-escape) ⭐ 1
+- [rickshaw rumble](https://vibecruiser.com/v/slazyverse--rickshaw-rumble?ref=picks) - Race auto rickshaws across India. Steal your rivals' passengers on the way. A 3D racing game that opens in a browser tab. No download, no… · [source](https://github.com/slazyverse/rickshaw-rumble)
+- [roche limit](https://vibecruiser.com/v/lukecele--roche-limit?ref=picks) - Fast-paced HTML5 galactic asteroid survival arcade game built with PixiJS 8, Rapier2D (WASM), GSAP, and TypeScript + Vite. Absorb smaller… · [source](https://github.com/Lukecele/roche-limit)
+- [zero rift](https://vibecruiser.com/v/1276399796zzj-byte--zero-rift?ref=picks) - 原创 3D 坦克英雄射击游戏 —— 6 辆原创暴走战车、4v4 核心争夺、5 波生存防线、三技能 + 能量暴走、本地成长存档、全程序化原创音乐与音效。 · [source](https://github.com/1276399796zzj-byte/zero-rift)
+- [spot world](https://vibecruiser.com/v/gitguy268--spot-world?ref=picks) - One 3D home for the games of Spot, my black labrador. You walk him from room to room, and each room opens a game. What you win anywhere… · [source](https://github.com/Gitguy268/spot-world)
+- [my granpa was satoshi](https://vibecruiser.com/v/wolfyxbt--my-granpa-was-satoshi?ref=picks) - My Grandpa Was Satoshi, and I Found the Cold Wallet With His 1,000,000 Bitcoin 爷爷去世一段时间后，我发现了他的房子，也发现了他的秘密：原来他就是中本聪。屋里有一个冷钱包，存着 100… · [source](https://github.com/wolfyxbt/my-granpa-was-satoshi)
+- [PaperPeaks](https://vibecruiser.com/v/clamperouge--paperpeaks?ref=picks) - 没有雪崩追在身后，没有倒计时，没有检查点，也没有「Game Over」。 只有一片被月光和折纸雪原铺开的无限群山，和雪板切过粉雪时留下的两道长弧。 直接在浏览器 / 微信里试玩 ｜ 仓库：clamperouge/PaperPeaks（Public · 默认分支 main）… · [source](https://github.com/clamperouge/PaperPeaks)
+- [breach point](https://vibecruiser.com/v/t1048--breach-point?ref=picks) - SWAT 4 テイストのブラウザ完結型 3D CQB タクティカル FPS「BREACH POINT」（Babylon.js + TypeScript + Vite）。 ▶ インストール不要・ブラウザですぐ遊ぶ ドア脇にスタックした分隊。1… · [source](https://github.com/t1048/breach-point)
 - [son dolmus](https://vibecruiser.com/v/omerbberk--son-dolmus?ref=picks) - Oyna\: · tarayıcıda açılır, indirme ve üyelik yok Gece son seferin şoförüsün. İnsanları al, insan olmayanı alma. Aldıysan dikiz aynasından… · [source](https://github.com/omerbberk/son-dolmus)
 - [slovobeg](https://vibecruiser.com/v/whiterabbit74--slovobeg?ref=picks) - A 3D runner that teaches kids English words. A Russian word appears at the top, gates with English words come up the road, and you run… · [source](https://github.com/whiterabbit74/slovobeg)
 - [Mythborne](https://vibecruiser.com/v/seiya058904--mythborne?ref=picks) - 《洪荒神话 · 封神录》 — V2 Flagship Edition 32 deities. 24 four-tier treasures. 44 pixel battle props. Zero runtime frameworks. A pixel-art tactical… · [source](https://github.com/seiya058904/Mythborne) ⭐ 1
-- [santa egg city](https://vibecruiser.com/v/davidyen1124--santa-egg-city?ref=picks) - ▶ Throw an egg\: davidyen1124.github.io/santa-egg-city (sound on, mouth closed) Every winter, 板橋 in New Taipei turns into 耶誕城, Christmas… · [source](https://github.com/davidyen1124/santa-egg-city) ⭐ 1
-- [space survivors](https://vibecruiser.com/v/hight1337--space-survivors?ref=picks) - A space survivors-like that runs in the browser. Fly a ship, fight off the swarm, collect scrap and spend it on a station that helps you… · [source](https://github.com/hight1337/space-survivors)
-- [Birthday 3D Experience](https://vibecruiser.com/v/shaurya1234578-oss--birthday-3d-experience?ref=picks) - An interactive 3D birthday website built with Three.js and Vite\: a scroll-driven journey from a secret code, past the Moon and through… · [source](https://github.com/shaurya1234578-oss/Birthday-3D-Experience)
-- [creative web lab](https://vibecruiser.com/v/zthagyamin--creative-web-lab?ref=picks) - Curated showcase of four interactive 3D, scroll-motion, and editorial web studies built with Three.js, Vite, and vanilla ESM. · [source](https://github.com/zthagyamin/creative-web-lab)
-- [bento blocks](https://vibecruiser.com/v/zy201007--bento-blocks?ref=picks) - 删除做不到的"雕刻关"：U 形水母、章鱼三格等要求从食材中间半截下刀的关卡全部移除。自由刀只能从空白处起刀并整条切穿食材（求解器新增 cleanCut + drawableCut 双重校验，确认每一刀在真实指针操作下都画得出来）。 删掉重复 /… · [source](https://github.com/ZY201007/bento-blocks)
-- [prime time tennis](https://vibecruiser.com/v/swagatamsarkar--prime-time-tennis?ref=picks) - A TV-broadcast-style tennis game on the Prime Time engine. Everything (venues, skylines, players, sound) is generated in code. Hitting\: tap… · [source](https://github.com/SwagatamSarkar/prime-time-tennis)
-- [Neon Slice Game](https://vibecruiser.com/v/gowtham-gangster--neon-slice-game?ref=picks) - Real-Time Finger-Tracking Arcade Game — Built for Web &amp; Android Sweep your fingertip or open hand to slice cyber-orbs, pinch to magnetize &amp;… · [source](https://github.com/Gowtham-gangster/Neon-Slice-Game)
 
-[See all 597 on VibeCruiser →](https://vibecruiser.com/t/vite?ref=picks)
+[See all 605 on VibeCruiser →](https://vibecruiser.com/t/vite?ref=picks)
 
 ## Data visualization
 
 Data you can poke at: charts that move, maps that zoom, systems you can watch unfold.
 
+- [brain ilim](https://vibecruiser.com/v/adawo-kai--brain-ilim?ref=picks) - Мозг из моих чатов с ИИ. Листаешь, и камера влетает внутрь. three.js · свои шейдеры · настоящие данные 55 968 точек, и каждая настоящая. 55… · [source](https://github.com/adawo-kai/brain-ilim)
+- [rubin night explorer](https://vibecruiser.com/v/aastikrajan--rubin-night-explorer?ref=picks) - What changed in the sky, tonight. A rotating celestial sphere of 189 real transient alerts from the Zwicky Transient Facility (ZTF)… · [source](https://github.com/AastikRajan/rubin-night-explorer)
 - [knit my year](https://vibecruiser.com/v/vishalhabib99--knit-my-year?ref=picks) - Your GitHub year, knitted into a scarf. Type a GitHub username and the scarf knits itself\: one block of stitches per day, one column of… · [source](https://github.com/vishalhabib99/knit-my-year)
 - [TextAnalyzer](https://vibecruiser.com/v/d9911--textanalyzer?ref=picks) - English · Русский · Español Counts words, characters and sentences as you type and draws the rhythm of the text. The letters behind the… · [source](https://github.com/d9911/TextAnalyzer)
 - [year in glass](https://vibecruiser.com/v/shazi1212--year-in-glass?ref=picks) - One glass marble for every GitHub contribution of the last year, poured day by day into a case with one compartment per week. Then you pull… · [source](https://github.com/Shazi1212/year-in-glass)
@@ -648,10 +650,8 @@ Data you can poke at: charts that move, maps that zoom, systems you can watch un
 - [torus loom](https://vibecruiser.com/v/asklingshu--torus-loom?ref=picks) - A zero-dependency, deterministic 60fps Canvas 2D motion visualization engine for corpus cleaning, deduplication, OCR repair, and structured… · [source](https://github.com/AskLingShu/torus-loom)
 - [vnciv](https://vibecruiser.com/v/zintaen--vnciv?ref=picks) - Built by CyberSkill, a software studio in Ho Chi Minh City (web apps, mobile apps, internal systems). Live at atlasvn.online. A living… · [source](https://github.com/zintaen/vnciv)
 - [overgrowth](https://vibecruiser.com/v/ayushbharadva--overgrowth?ref=picks) - Feed it a GitHub username. It grows a living tree out of years of commits, languages, stars and abandoned side projects. A contribution… · [source](https://github.com/ayushbharadva/overgrowth)
-- [the archive](https://vibecruiser.com/v/mazen-alhassan--the-archive?ref=picks) - The Archive turns GitHub into a place you can walk through. Every account is a filing cabinet standing in a dark, endless hall. Open one… · [source](https://github.com/Mazen-Alhassan/the-archive) ⭐ 1
-- [repo cinema](https://vibecruiser.com/v/egberr--repo-cinema?ref=picks) - Every repository deserves a trailer. Paste a GitHub repository. Watch 51 seconds of its story\: a city built from its code, real commits… · [source](https://github.com/EGberr/repo-cinema)
 
-[See all 120 on VibeCruiser →](https://vibecruiser.com/t/data-visualization?ref=picks)
+[See all 122 on VibeCruiser →](https://vibecruiser.com/t/data-visualization?ref=picks)
 
 ## Generative art toolkit demos
 
@@ -695,7 +695,7 @@ Games, plain and simple: arcade twitchers, puzzles, idle clickers and the odd th
 - [sydney harbour drive](https://vibecruiser.com/v/wakeupjeff-ai--sydney-harbour-drive?ref=picks) - 一个在浏览器里玩的 3D 小游戏：从歌剧院边上出发，开上海港大桥，再钻进夜里的市区。躲开路障，也躲开翻垃圾桶的白鹮（悉尼人叫它 bin chicken，「垃圾桶鸡」）。 画面里的东西，车、桥、歌剧院、树、那只鸟，都是代码现场画出来的，没有用任何图片或模型文件。代码是 AI… · [source](https://github.com/WakeUpJeff-AI/sydney-harbour-drive)
 - [snake 3d](https://vibecruiser.com/v/ridwantamami--snake-3d?ref=picks) - Game Snake 3D berbasis Three.js dengan karakter ular hijau-kuning sesuai gambar referensi. Kontrol arah mengikuti kamera\: W / panah atas… · [source](https://github.com/ridwantamami/snake-3d)
 
-[See all 4037 on VibeCruiser →](https://vibecruiser.com/t/game?ref=picks)
+[See all 4101 on VibeCruiser →](https://vibecruiser.com/t/game?ref=picks)
 
 ## GitHub Pages games
 
@@ -703,21 +703,21 @@ GitHub Pages turns a repository into a website for free, which makes it the defa
 
 - [crystal mist](https://vibecruiser.com/v/r3111453--crystal-mist?ref=picks) - 免費網頁 RPG・復古像素風・怪物收集與養成 《晶霧旅程》是小樹苗工作室開發的怪物收集冒險 RPG。從晨露村出發，培育自己的夥伴、探索城鎮與遺跡、挑戰各地強者，慢慢完成屬於自己的冒險圖鑑。 免安裝，在支援 JavaScript 的瀏覽器開啟即可遊玩。電腦與手機皆有操作介面。… · [source](https://github.com/r3111453/crystal-mist)
 - [veoures](https://vibecruiser.com/v/thelouismahdi--veoures?ref=picks) - An unfamiliar life drifting alone in the dark. Watch long enough and it changes\: limbs unfurl, skin contracts, new branches grow and old… · [source](https://github.com/TheLouisMahdi/veoures)
+- [merry christmas](https://vibecruiser.com/v/hnit3107--merry-christmas?ref=picks) - An interactive 3D Christmas tree rendered with Three.js / WebGL and controlled in real time using webcam hand gestures via MediaPipe. Morph… · [source](https://github.com/hnit3107/merry-christmas)
 - [MineClone](https://vibecruiser.com/v/jimmy7610--mineclone?ref=picks) - A browser-based, Minecraft-inspired blocky survival sandbox — mine, build, explore and survive, solo or with friends. ▶ Play in your… · [source](https://github.com/Jimmy7610/MineClone)
 - [clone wars](https://vibecruiser.com/v/whynobro--clone-wars?ref=picks) - Getting Over it Flap is a one-screen browser game in the style of Flappy Bird, inspired by the "Getting Over It" climbing vibe. You steer a… · [source](https://github.com/whynobro/clone-wars)
 - [demo gpt 6.3 astra akane](https://vibecruiser.com/v/vdustr--demo-gpt-6-3-astra-akane?ref=picks) - A butterfly crosses the garden. Akane follows it with her eyes, turns her head, then lets it settle on her glove. Watch the reflected light… · [source](https://github.com/VdustR/demo-gpt-6.3-astra-akane)
 - [fruit blade](https://vibecruiser.com/v/asv3nd3r--fruit-blade?ref=picks) - I started with a rainy night on a mountain road in Gunma, Japan. Then I wondered what would happen if a watermelon jumped out of the… · [source](https://github.com/asv3nd3r/fruit-blade) ⭐ 1
 - [zhelezo os](https://vibecruiser.com/v/rom1ko315--zhelezo-os?ref=picks) - A retro operating system that lives in your browser. A power button, POST, BIOS Setup, a desktop with windows, 27 programs, five websites… · [source](https://github.com/Rom1ko315/zhelezo-os)
 - [bcs](https://vibecruiser.com/v/iuriguilherme--bcs?ref=picks) - A hierarchical life simulation from atoms to social organisms. This is a browser-based interactive simulation where particles follow… · [source](https://github.com/iuriguilherme/bcs)
-- [Mythborne](https://vibecruiser.com/v/seiya058904--mythborne?ref=picks) - 《洪荒神话 · 封神录》 — V2 Flagship Edition 32 deities. 24 four-tier treasures. 44 pixel battle props. Zero runtime frameworks. A pixel-art tactical… · [source](https://github.com/seiya058904/Mythborne) ⭐ 1
-- [bite point](https://vibecruiser.com/v/doggie3--bite-point?ref=picks) - 一个用 Three.js 做的 3D 车内第一视角手动挡起步小游戏。夜里坐进驾驶座，透过挡风玻璃看夜间起步训练场，练手动挡起步；每换一台车，排量、缸数、扭矩、怠速、熄火线，以及半联动区的位置、宽窄和咬合脚感都会重新随机。 离合：A 踩下、D 抬起；松手后保持当前位置。按住 空格… · [source](https://github.com/Doggie3/bite-point)
-- [Christmas Miracle](https://vibecruiser.com/v/bruce666-ppp--christmas-miracle?ref=picks) - Open your Christmas gift → A snowy night, a ribbon coming loose and a star waiting for the first notes of Jingle Bells. A small interactive… · [source](https://github.com/Bruce666-ppp/Christmas-Miracle)
-- [snowed under](https://vibecruiser.com/v/emirhanolgn--snowed-under?ref=picks) - ❄️ A cozy 2D snow-shoveling browser game. Clear the snow before the box collapses! · [source](https://github.com/EmirhanOlgn/snowed-under)
-- [Birthday 3D Experience](https://vibecruiser.com/v/shaurya1234578-oss--birthday-3d-experience?ref=picks) - An interactive 3D birthday website built with Three.js and Vite\: a scroll-driven journey from a secret code, past the Moon and through… · [source](https://github.com/shaurya1234578-oss/Birthday-3D-Experience)
-- [Hero Kai pythonia quest](https://vibecruiser.com/v/avescheong--hero-kai-pythonia-quest?ref=picks) - A 100% non-violent, compassion-first 2D pixel/chibi arcade platformer for young learners set in Pythonia — 11 bigger 3-Act worlds blending… · [source](https://github.com/avescheong/Hero_Kai_pythonia_quest)
-- [last fry](https://vibecruiser.com/v/wind127--last-fry?ref=picks) - The gull named “You Have It” snatched the fry with 0.1 seconds left. What if you'd saved one more dash? Waiting for dinner? Give four… · [source](https://github.com/wind127/last-fry) ⭐ 1
+- [chroma 600k](https://vibecruiser.com/v/guoyunfeifeifei--chroma-600k?ref=picks) - 六十万颗粒，一次绘制，七种形态：星漩、心搏、蝶翼、花绽、潮汐、螺旋、字形。粒子在 GPU 上实时呼吸与运动；每次切换形态，都会先汇入一座旋转的「粒子漩涡」星环，再重组为下一种形态。 首次打开会看到约 5–8 秒的启动页：逐张生成 7 张形态数据纹理并写入 GPU，计数器从 0… · [source](https://github.com/guoyunfeifeifei/chroma-600k)
+- [little prince unique rose](https://vibecruiser.com/v/sjshsisn--little-prince-unique-rose?ref=picks) - 《小王子》主题的浏览器互动作品：27 章 · 中英双语台词双语字幕。电脑和手机都能直接在浏览器里玩，无需安装。 手机支持横竖屏；左侧摇杆控制移动，右侧拖动转动视角。建议开声音，从沙漠的「箱子里的羊」开始试听。 从自由漫游进入… · [source](https://github.com/sjshsisn/little-prince-unique-rose)
+- [reality angel](https://vibecruiser.com/v/oybek2009-chess--reality-angel?ref=picks) - An experimental optical and acoustic workstation for the browser. Launch the laboratory ↗ · REALITY · ANGEL R/A translates pixels and… · [source](https://github.com/oybek2009-chess/reality-angel)
+- [apexlane](https://vibecruiser.com/v/cgupta21--apexlane?ref=picks) - Browser-based 3D highway racing built with Three.js. Race AI rivals, chase personal bests, or share a room code for head-to-head play. Each… · [source](https://github.com/cgupta21/apexlane) ⭐ 1
+- [honeybee pov](https://vibecruiser.com/v/guoyunfeifeifei--honeybee-pov?ref=picks) - A first-person Three.js flight through the compound eyes of a worker honeybee. honeybee-pov is a real-time, fully procedural first-person… · [source](https://github.com/guoyunfeifeifei/honeybee-pov)
+- [xingjin baiqiang](https://vibecruiser.com/v/sssss007--xingjin-baiqiang?ref=picks) - 一束由星屑凝成的 3D 粒子花束，一个可以直接打开、也可以直接分享的互动网页。现已加入 2027 丁未羊年 · 四象星岁仪典：四束花，四位羊年守护星灵，四套各自独立的仪典风格。 中轴星环：星盘、青藤、玫瑰窗、六出冰晶四套星环各自环抱花束，全部以花束为圆心。… · [source](https://github.com/sssss007/xingjin-baiqiang)
 
-[See all 827 on VibeCruiser →](https://vibecruiser.com/t/github-pages?ref=picks)
+[See all 849 on VibeCruiser →](https://vibecruiser.com/t/github-pages?ref=picks)
 
 ## Interactive demos
 
@@ -729,22 +729,23 @@ Projects that want you to touch them: drag, click, type, tilt, make noise.
 - [surveyors cabin](https://vibecruiser.com/v/fxrcred--surveyors-cabin?ref=picks) - A log cabin in a northern forest that you can walk into, in your browser. The owner left one day and never came back. The stove is still… · [source](https://github.com/FxrcRed/surveyors-cabin)
 - [Jardim de Vidro](https://vibecruiser.com/v/meskitadev--jardim-de-vidro?ref=picks) - Uma página web interativa e aconchegante\: um jardim ilustrado com um aquário redondo de vidro no centro. O visitante planta flores com um… · [source](https://github.com/MeskitaDev/Jardim-de-Vidro)
 - [rain on glass](https://vibecruiser.com/v/hixly--rain-on-glass?ref=picks) - An interactive rainy window at night. Wipe the fogged glass with your hand, watch the city come into focus, and wait for it to steam back… · [source](https://github.com/Hixly/rain-on-glass)
+- [stone](https://vibecruiser.com/v/adawo-kai--stone?ref=picks) - Камень старше Земли. Разбей его и посмотри, из чего сделан ты. Разбить камень · English version Три удара, и из серого камня льётся жидкий… · [source](https://github.com/adawo-kai/stone)
+- [brain ilim](https://vibecruiser.com/v/adawo-kai--brain-ilim?ref=picks) - Мозг из моих чатов с ИИ. Листаешь, и камера влетает внутрь. three.js · свои шейдеры · настоящие данные 55 968 точек, и каждая настоящая. 55… · [source](https://github.com/adawo-kai/brain-ilim)
+- [automatic watch](https://vibecruiser.com/v/m-jawa-d--automatic-watch?ref=picks) - A mechanical watch in 3D that runs in the browser and keeps real time. It has 116 separate parts, all modelled in code. You can wind it… · [source](https://github.com/m-Jawa-d/automatic-watch)
+- [winter orbitals](https://vibecruiser.com/v/ximo0519--winter-orbitals?ref=picks) - 一座零外部依赖、可实时交互演奏的冬日星轨八音盒——融合 HTML5 Canvas 引力轨道模拟 与 纯 Web Audio API 钢片琴 / 八音盒合成器。 ✦ 星轨（Orbit）：点击或向后拖拽发射星火进入北极星引力场，拖拽时实时预览引力轨道；每当星火穿越共鸣环或掠过晶铃，便… · [source](https://github.com/Ximo0519/winter-orbitals)
 - [marry Christmas](https://vibecruiser.com/v/feather011--marry-christmas?ref=picks) - 一场藏在浏览器里的圣诞夜。戴上耳机，跟着白角鹿的铃声去找三颗星。 Follow the stag through the snow, find three lost stars, and bring them back to the tree. 靠近围着红围巾的白角鹿，按 E… · [source](https://github.com/feather011/marry-Christmas)
 - [light the tree](https://vibecruiser.com/v/thekirankumarv--light-the-tree?ref=picks) - An interactive 3D Christmas card that runs in the browser. Light the tree, open the gifts, throw a snowball at the snowman, then send the… · [source](https://github.com/thekirankumarv/light-the-tree)
 - [living ascii studio](https://vibecruiser.com/v/vaibhavgupta2008--living-ascii-studio?ref=picks) - No install. No build step. No Python required. Just drop a file and watch it come alive at 60 FPS. Concept showcase of Silver, Original… · [source](https://github.com/vaibhavgupta2008/living-ascii-studio)
 - [fib](https://vibecruiser.com/v/kareemal1--fib?ref=picks) - Thousands of dominoes stand up and tell a small lie. Push the first one and they lie down and tell the truth. Somebody ate Aunt Dot's pie… · [source](https://github.com/KareemAl1/fib)
 - [gesture nebula](https://vibecruiser.com/v/ywx456--gesture-nebula?ref=picks) - 用双手在浏览器中实时操控 4,200 颗 3D 发光粒子星云 无需安装任何软件，打开浏览器、允许摄像头权限，伸出手即可实时互动。 深空发光粒子星云：由 4,200 颗带 HSL 色彩微扰的粒子构成，结合 Three.js 加法混合（AdditiveBlending）与… · [source](https://github.com/ywx456/gesture-nebula-) ⭐ 3
-- [monsoon chowk](https://vibecruiser.com/v/mrigankad--monsoon-chowk?ref=picks) - An old bazaar lane in the rain, in one HTML file. Wait under the awning with a chai. When the rain stops, go up to the roof. There are no… · [source](https://github.com/mrigankad/monsoon-chowk) ⭐ 1
-- [snowline halt](https://vibecruiser.com/v/mrigankad--snowline-halt?ref=picks) - A mountain station with a train you can ride, in one HTML file. Call the train, take the window seat, and wipe the glass to see out. There… · [source](https://github.com/mrigankad/snowline-halt) ⭐ 1
-- [kittiwake light](https://vibecruiser.com/v/mrigankad--kittiwake-light?ref=picks) - A lighthouse on a sea cliff, in one HTML file. Walk up the path, sit in the boat, then climb to the lamp and call in a storm. There are no… · [source](https://github.com/mrigankad/kittiwake-light) ⭐ 1
-- [jed aurora Christmas Tree](https://vibecruiser.com/v/jedliuai--jed-aurora-christmas-tree?ref=picks) - 三条星河交汇，金色和冰蓝色的光带从星海中盘旋而上，松枝沿着光带一层层展开。18 秒后，镜头停在全景，树和星空继续旋转。拖动画面就能绕到树后，看看藏在枝梢的玻璃挂球。 轻触画面或移动鼠标即可唤出控制栏。点扬声器开启原创配乐《Starlit… · [source](https://github.com/jedliuai/jed-aurora-Christmas-Tree)
 
-[See all 250 on VibeCruiser →](https://vibecruiser.com/t/interactive?ref=picks)
+[See all 258 on VibeCruiser →](https://vibecruiser.com/t/interactive?ref=picks)
 
 ## p5.js demos
 
 p5.js is the friendly creative-coding library from the Processing family: a setup(), a draw() loop and you are making art.
 
+- [spotify poster generator](https://vibecruiser.com/v/kuldeep-psd--spotify-poster-generator?ref=picks) - Turn a song into a poster. Pick a track, and how loud, fast, acoustic or danceable it is decides what gets drawn. Search 114,000 track… · [source](https://github.com/Kuldeep-psd/spotify-poster-generator)
 - [VisualizeMNIST web](https://vibecruiser.com/v/okdalto--visualizemnist-web?ref=picks) - The browser version of VisualizeMNIST\: draw a digit and watch a small neural network respond in 3D, made with p5.js. Status\: finished in… · [source](https://github.com/okdalto/VisualizeMNIST_web) ⭐ 2
 - [newtons cradle](https://vibecruiser.com/v/adityakhannaa--newtons-cradle?ref=picks) - Newton's cradle simulation\: press the up arrow to swing the first bob. Matter.js constraints with p5.js rendering (2022). · [source](https://github.com/Adityakhannaa/newtons-cradle)
 - [Christmas Cat](https://vibecruiser.com/v/helenostin--christmas-cat?ref=picks) - A small pixel-art holiday animation made with p5.js. Just a cat sitting in a warm room next to a glowing Christmas tree while it snows… · [source](https://github.com/helenostin/Christmas-Cat-)
@@ -759,9 +760,8 @@ p5.js is the friendly creative-coding library from the Processing family: a setu
 - [CutTheRope](https://vibecruiser.com/v/compu-visual-unal20262--cuttherope?ref=picks) - Cut the Rope (2010) classic promotional artwork flanked by celebratory and pondering animations of Om Nom. Sourced and adapted for… · [source](https://github.com/Compu-Visual-UNAL20262/CutTheRope)
 - [pakistani truck art](https://vibecruiser.com/v/basmahmasood--pakistani-truck-art?ref=picks) - An interactive p5.js sketch that teaches the visual language of Pakistani truck art by letting you play with it. Pakistani trucks are… · [source](https://github.com/basmahmasood/pakistani-truck-art)
 - [super mario p5js](https://vibecruiser.com/v/ricardoyp--super-mario-p5js?ref=picks) - Juego de plataformas inspirado en Super Mario Bros, programado desde cero en JavaScript con p5.js. Tiene tres niveles, tres dificultades… · [source](https://github.com/ricardoyp/super-mario-p5js) ⭐ 1
-- [Generative Mood Studio](https://vibecruiser.com/v/jcamilogarciacano--generative-mood-studio?ref=picks) - Set a mood with four sliders and watch a generative painting follow it, with a matching ambient soundscape. Open it in the browser → Four… · [source](https://github.com/jcamilogarciacano/Generative-Mood-Studio)
 
-[See all 543 on VibeCruiser →](https://vibecruiser.com/t/p5js?ref=picks)
+[See all 544 on VibeCruiser →](https://vibecruiser.com/t/p5js?ref=picks)
 
 ## Interactive art
 
@@ -771,19 +771,19 @@ Art that only finishes when you show up: pieces that follow your cursor, answer 
 - [ink echo studio](https://vibecruiser.com/v/lagharimoosakhan-ops--ink-echo-studio?ref=picks) - Draw a line on the left. Watch a landscape take shape on the right. A browser sketchbook by Muhammad Moosa Laghari. Built with JavaScript… · [source](https://github.com/lagharimoosakhan-ops/ink-echo-studio)
 - [pamun ripple tank](https://vibecruiser.com/v/jeiel85--pamun-ripple-tank?ref=picks) - 물방울을 떨어뜨리면 물결이 퍼지고, 울림돌에 닿을 때마다 소리가 나요. 멀리 있는 돌일수록 늦게 울립니다. 거리가 박자, 높이가 음정입니다. \*\*▶ 바로 열기\: · English 설치 없이 링크 하나로 PC와 폰 브라우저에서 바로 됩니다. 만든… · [source](https://github.com/jeiel85/pamun-ripple-tank) ⭐ 1
 - [veoures](https://vibecruiser.com/v/thelouismahdi--veoures?ref=picks) - An unfamiliar life drifting alone in the dark. Watch long enough and it changes\: limbs unfurl, skin contracts, new branches grow and old… · [source](https://github.com/TheLouisMahdi/veoures)
+- [winter orbit](https://vibecruiser.com/v/alex999-ce--winter-orbit?ref=picks) - 来自代码的浪漫 · 零基础 Vibe Coding 开源项目 一棵运行在浏览器里的 61,000 粒子 3D 极光圣诞树，内置 MediaPipe 21 关键点实时手势追踪 与 鼠标 / 触屏交互。 下载解压后直接把整个文件夹丢给 Codex（或任意… · [source](https://github.com/alex999-ce/winter-orbit) ⭐ 1
 - [demo gpt 6.3 astra akane](https://vibecruiser.com/v/vdustr--demo-gpt-6-3-astra-akane?ref=picks) - A butterfly crosses the garden. Akane follows it with her eyes, turns her head, then lets it settle on her glove. Watch the reflected light… · [source](https://github.com/VdustR/demo-gpt-6.3-astra-akane)
+- [living world](https://vibecruiser.com/v/temurbek2310--living-world?ref=picks) - An endless world made only of dots of light. Dawn, day, dusk and night. A storm, a fire, the stars, a black hole, and rebirth. Watch the… · [source](https://github.com/temurbek2310/living-world)
+- [xingjin baiqiang](https://vibecruiser.com/v/sssss007--xingjin-baiqiang?ref=picks) - 一束由星屑凝成的 3D 粒子花束，一个可以直接打开、也可以直接分享的互动网页。现已加入 2027 丁未羊年 · 四象星岁仪典：四束花，四位羊年守护星灵，四套各自独立的仪典风格。 中轴星环：星盘、青藤、玫瑰窗、六出冰晶四套星环各自环抱花束，全部以花束为圆心。… · [source](https://github.com/sssss007/xingjin-baiqiang)
+- [neon stardust](https://vibecruiser.com/v/chenshiyi947-dotcom--neon-stardust?ref=picks) - 一款基于纯 HTML5 Canvas 与 Web Audio API 打造的零依赖、沉浸式交互粒子流体与万花筒光影画布。指尖轻触即可编织极光丝绸、绽放超新星，并伴随空灵水晶竖琴音色。 An interactive kaleidoscope fluid &amp; stardust… · [source](https://github.com/chenshiyi947-dotcom/neon-stardust)
 - [PixelFall](https://vibecruiser.com/v/kiraschima--pixelfall?ref=picks) - Scatter a photo with your cursor. Pull the pieces into your fist. Open your hand and watch them fly. Try PixelFall in your browser ↗ ·… · [source](https://github.com/Kiraschima/PixelFall)
 - [Christmas Miracle](https://vibecruiser.com/v/bruce666-ppp--christmas-miracle?ref=picks) - Open your Christmas gift → A snowy night, a ribbon coming loose and a star waiting for the first notes of Jingle Bells. A small interactive… · [source](https://github.com/Bruce666-ppp/Christmas-Miracle)
 - [flower](https://vibecruiser.com/v/muhammadfahrulazwar--flower?ref=picks) - Buket lili 3D interaktif yang mekar langsung di browser. Putar kamera untuk melihat serat kelopak, butiran embun, dan serbuk sari dari… · [source](https://github.com/muhammadfahrulazwar/flower)
 - [whirling wish](https://vibecruiser.com/v/sk8888nb--whirling-wish?ref=picks) - 把心愿折进羽毛，让星光替你抵达。 一个单文件、零构建的冬夜圣诞树互动网站：60,000 枚羽毛粒子组成的 3D 圣诞树、四套主题、许愿专属链接、二维码、1080×1440 祝福贺卡、Web Audio 八音盒与完整的降级方案。 改完 site.name… · [source](https://github.com/sk8888NB/whirling-wish)
 - [let me](https://vibecruiser.com/v/eddizege--let-me?ref=picks) - An interactive piece about fifty years of living with AI. Someone asked an AI what the next fifty years look like. It built a paper model… · [source](https://github.com/EddizEge/let-me)
 - [optimum 7000 word mascot](https://vibecruiser.com/v/mallickakash6371-coder--optimum-7000-word-mascot?ref=picks) - Explore a moving portrait made of 7,000 words. Pinch or scroll to zoom and move across the letters to leave a trail of stars. · [source](https://github.com/mallickakash6371-coder/optimum-7000-word-mascot)
-- [kimi k3 2 flash lunarium](https://vibecruiser.com/v/haihe2026--kimi-k3-2-flash-lunarium?ref=picks) - Three jellyfish keep time inside a brass porthole. Play all three bells to draw a constellation in the water. Choose Still tide to pause at… · [source](https://github.com/Haihe2026/kimi-k3-2-flash-lunarium)
-- [materia](https://vibecruiser.com/v/viniciuslgreco--materia?ref=picks) - Câmara de Incidência é uma exposição digital interativa. Uma fita procedural com abertura assimétrica atravessa quatro estudos de… · [source](https://github.com/ViniciusLGreco/materia)
-- [happyoyster 1 5 lotus tide](https://vibecruiser.com/v/haihe2026--happyoyster-1-5-lotus-tide?ref=picks) - Watch the 10-second film with sound · Portrait print · 中文说明 Watch the red koi’s tail when the camera moves closer. The bend starts behind… · [source](https://github.com/Haihe2026/happyoyster-1-5-lotus-tide)
-- [stargazer lily bouquet](https://vibecruiser.com/v/nasafuriy--stargazer-lily-bouquet?ref=picks) - Explore the bouquet · Download the source A blue butterfly flies between pink stargazer lilies as the bouquet takes shape. The camera moves… · [source](https://github.com/nasafuriy/stargazer-lily-bouquet)
 
-[See all 269 on VibeCruiser →](https://vibecruiser.com/t/interactive-art?ref=picks)
+[See all 274 on VibeCruiser →](https://vibecruiser.com/t/interactive-art?ref=picks)
 
 ## Next.js games
 
@@ -811,6 +811,8 @@ Next.js is the React framework behind a lot of the modern web, and a default for
 
 3D visualization turns a thing you would normally read about into a thing you can turn over in your hands: a console pulled apart into its layers, a book laid out as a galaxy, a sofa you can recolor live.
 
+- [reality angel](https://vibecruiser.com/v/oybek2009-chess--reality-angel?ref=picks) - An experimental optical and acoustic workstation for the browser. Launch the laboratory ↗ · REALITY · ANGEL R/A translates pixels and… · [source](https://github.com/oybek2009-chess/reality-angel)
+- [automatic watch](https://vibecruiser.com/v/m-jawa-d--automatic-watch?ref=picks) - A mechanical watch in 3D that runs in the browser and keeps real time. It has 116 separate parts, all modelled in code. You can wind it… · [source](https://github.com/m-Jawa-d/automatic-watch)
 - [uwa ray bench](https://vibecruiser.com/v/huguryildiz--uwa-ray-bench?ref=picks) - Five LLMs, one physics prompt, one BELLHOP3D reference solver. Trace the rays. Refract through the profile. Bounce off the seabed. Score… · [source](https://github.com/huguryildiz/uwa-ray-bench)
 - [Bengaluru2077 G](https://vibecruiser.com/v/siddhubn--bengaluru2077-g?ref=picks) - Full Greater Bengaluru Metropolitan Coverage\: Two-tier real OpenStreetMap architecture — a city-wide macro layer (highways, Outer Ring… · [source](https://github.com/Siddhubn/Bengaluru2077-G)
 - [Sathupalli](https://vibecruiser.com/v/manoharvit--sathupalli?ref=picks) - Play Sathupalli in your browser Start at Sathupalli New Bus Stand in Khammam district, Telangana. The five-stop Bus Stand Walk takes you… · [source](https://github.com/ManoharVit/Sathupalli)
@@ -823,14 +825,17 @@ Next.js is the React framework behind a lot of the modern web, and a default for
 - [mind galaxy](https://vibecruiser.com/v/jeevan-0508--mind-galaxy?ref=picks) - The chapters of a book, rendered as a galaxy you fly through. An interactive 3D galaxy built with Three.js\: the 18 chapters of A… · [source](https://github.com/Jeevan-0508/mind-galaxy)
 - [threejs react soft configurator](https://vibecruiser.com/v/moizahmad418--threejs-react-soft-configurator?ref=picks) - A real-time, photorealistic 3D product configurator running entirely in the browser. Built with React 18, TypeScript, Three.js and GSAP… · [source](https://github.com/moizahmad418/threejs-react-soft-configurator)
 
-[See all 11 on VibeCruiser →](https://vibecruiser.com/t/3d-visualization?ref=picks)
+[See all 13 on VibeCruiser →](https://vibecruiser.com/t/3d-visualization?ref=picks)
 
 ## Interactive portfolio sites
 
 Personal sites that refuse to be a list of links: portfolios you walk around, fly through, scroll into particle fields or play like a game cartridge.
 
 - [sublevel studio](https://vibecruiser.com/v/mengto--sublevel-studio?ref=picks) - A single-file Three.js studio concept built around an interactive Kyoto lobby, playable objects, and an editorial portfolio. View the live… · [source](https://github.com/MengTo/sublevel-studio) ⭐ 7
+- [pip lost for words](https://vibecruiser.com/v/whattamenon--pip-lost-for-words?ref=picks) - Pip\: Lost for Words is an original turn-based word-battle game, vibe coded by Siddharth Menon with Claude and Gemini. You play as Pip, a… · [source](https://github.com/whattamenon/pip-lost-for-words)
 - [my portfolio](https://vibecruiser.com/v/gee-46--my-portfolio?ref=picks) - A cinematic scrollytelling developer portfolio built with Next.js, Canvas, and modern web animation techniques — designed to feel like a… · [source](https://github.com/gee-46/my-portfolio) ⭐ 10
+- [Portfolio](https://vibecruiser.com/v/c0d3k0ng--portfolio?ref=picks) - A portfolio that opens like a film. It stars a hooded hero I designed myself. This is the personal developer portfolio of Rajdeep Saha, a… · [source](https://github.com/C0D3K0NG/Portfolio)
+- [zhang.beer](https://vibecruiser.com/v/acheding--zhang-beer?ref=picks) - 一张会立起来、变成 3D 小岛的网页。 在线玩：\*\*\*\*（电脑和手机都可以） 打开时是一张普通的作品页。拉到最下面点「进入 AI 时代」，在输入框里点「发送」，这张网页会原地立起来，变成一座能走、能跳、能玩的岛。 岛上有六处作品，跟着箭头走，每处都有自己的玩法。… · [source](https://github.com/acheding/zhang.beer) ⭐ 1
 - [joakofernandez.github.io](https://vibecruiser.com/v/joakofernandez--joakofernandez-github-io?ref=picks) - Run right, bump the &lt;/&gt; blocks to open each project, climb the skills pyramid and reach the flag. Prefer a plain page? Press Classic view… · [source](https://github.com/JoakoFernandez/joakofernandez.github.io)
 - [portfolio](https://vibecruiser.com/v/iqbalmeerajohn--portfolio?ref=picks) - How it works\: each particle carries two target positions and colours (pA/pB, cA/cB). Scroll position picks the pair and a blend uT. Each… · [source](https://github.com/Iqbalmeerajohn/portfolio)
 - [prodhosh islands](https://vibecruiser.com/v/prodhosh--prodhosh-islands?ref=picks) - My portfolio is nine islands. You get a plane. Built with Claude Opus 5.6 · Just read it as a page The front door. It is Christmas on the… · [source](https://github.com/PRODHOSH/prodhosh-islands)
@@ -841,17 +846,15 @@ Personal sites that refuse to be a list of links: portfolios you walk around, fl
 - [dipanko storm run](https://vibecruiser.com/v/alpha231001002001--dipanko-storm-run?ref=picks) - A cinematic, playable 3D maritime navigation game built with WebGL 2 and JavaScript. Play Dipanko's Storm Run live Created by Dipanko… · [source](https://github.com/Alpha231001002001/dipanko-storm-run)
 - [kozmdev.com](https://vibecruiser.com/v/kozmx--kozmdev-com?ref=picks) - My game portfolio, built as a 3D arcade room. Walk up to the cabinet, flip through the games and play them right in the browser. Live… · [source](https://github.com/Kozmx/kozmdev.com)
 - [Sanchit Portfolio](https://vibecruiser.com/v/sanchitsharma217-arch--sanchit-portfolio?ref=picks) - Websites, interfaces and artwork, built to make people stop scrolling. 05 live sites · 05 disciplines · 24h reply Five sites, all live… · [source](https://github.com/sanchitsharma217-arch/Sanchit-Portfolio)
-- [axxnsh.github.io](https://vibecruiser.com/v/axxnsh--axxnsh-github-io?ref=picks) - Creative Code Reels — 9 live demos including Milky Way Galaxy Explorer, Hand Gesture VFX, BLOOM.exe, Cosmic Galaxy Portal, Her Garden &amp;… · [source](https://github.com/Axxnsh/axxnsh.github.io)
-- [Kirtan Portfolio](https://vibecruiser.com/v/kirtanugreja--kirtan-portfolio?ref=picks) - I am Kirtan Ugreja, a developer focused on building clean, interactive, and thoughtful web experiences. This portfolio is a snapshot of who… · [source](https://github.com/KirtanUgreja/Kirtan-Portfolio)
-- [c64 3d portfolio](https://vibecruiser.com/v/aybarsbarut--c64-3d-portfolio?ref=picks) - An interactive Commodore 64-inspired 3D portfolio for Fahri Aybars Barut, a Computer Engineer focused on real-time simulation, VR/XR… · [source](https://github.com/AybarsBarut/c64-3d-portfolio) ⭐ 1
 
-[See all 121 on VibeCruiser →](https://vibecruiser.com/t/portfolio?ref=picks)
+[See all 124 on VibeCruiser →](https://vibecruiser.com/t/portfolio?ref=picks)
 
 ## Computer vision demos
 
 Projects that watch back: wave your hands to play chords, pinch to fly out of the solar system, or turn your webcam feed into particles and pixel art.
 
 - [fog mirror](https://vibecruiser.com/v/maherkhan-builds--fog-mirror?ref=picks) - Blow on your screen to fog it up, then write on it — just like a steamy bathroom mirror, powered by your breath and your hands. Everyone… · [source](https://github.com/maherkhan-builds/fog-mirror)
+- [merry christmas](https://vibecruiser.com/v/hnit3107--merry-christmas?ref=picks) - An interactive 3D Christmas tree rendered with Three.js / WebGL and controlled in real time using webcam hand gestures via MediaPipe. Morph… · [source](https://github.com/hnit3107/merry-christmas)
 - [PixelFall](https://vibecruiser.com/v/kiraschima--pixelfall?ref=picks) - Scatter a photo with your cursor. Pull the pieces into your fist. Open your hand and watch them fly. Try PixelFall in your browser ↗ ·… · [source](https://github.com/Kiraschima/PixelFall)
 - [penhop](https://vibecruiser.com/v/jigar48--penhop?ref=picks) - Draw a level on paper. Then play it. Take a photo of your drawing and the face you drew becomes the hero of a jumping game. The AI runs on… · [source](https://github.com/jigar48/penhop)
 - [Neon Slice Game](https://vibecruiser.com/v/gowtham-gangster--neon-slice-game?ref=picks) - Real-Time Finger-Tracking Arcade Game — Built for Web &amp; Android Sweep your fingertip or open hand to slice cyber-orbs, pinch to magnetize &amp;… · [source](https://github.com/Gowtham-gangster/Neon-Slice-Game)
@@ -865,9 +868,8 @@ Projects that watch back: wave your hands to play chords, pinch to fly out of th
 - [FACADE dev](https://vibecruiser.com/v/robotwhitebread--facade-dev?ref=picks) - Generated video projected onto a physical object so the object changes. FACADE is a projection-mapping rig that runs in a browser tab. It… · [source](https://github.com/RobotWhiteBread/FACADE-dev)
 - [fsv](https://vibecruiser.com/v/airlee-dev--fsv?ref=picks) - A driving-perception simulator that runs in the browser. A car with eight cameras drives through a virtual town, and its surroundings are… · [source](https://github.com/airlee-dev/fsv) ⭐ 2
 - [AetherCast](https://vibecruiser.com/v/unnamedpeople-chin--aethercast?ref=picks) - Real-Time Hand-Tracking Sandbox &amp; Particle Physics Engine Interactive gesture-driven visual spellcasting powered by MediaPipe Hands, HTML5… · [source](https://github.com/UnnamedPeople-Chin/AetherCast)
-- [ar hockey](https://vibecruiser.com/v/microclub-usthb--ar-hockey?ref=picks) - A two-player air hockey game for one webcam\: each player moves a hand in front of the camera, and MediaPipe Hands tracks it as the paddle… · [source](https://github.com/MicroClub-USTHB/ar-hockey) ⭐ 2
 
-[See all 71 on VibeCruiser →](https://vibecruiser.com/t/computer-vision?ref=picks)
+[See all 73 on VibeCruiser →](https://vibecruiser.com/t/computer-vision?ref=picks)
 
 ## Image processing demos
 
@@ -875,6 +877,8 @@ Bring a photo and break it beautifully: glitch it, halftone it, paint it stroke 
 
 - [filter fabjs](https://vibecruiser.com/v/anthonychimming--filter-fabjs?ref=picks) - Create custom image filters directly in your browser with mathematical expressions, real-time previews, WebGPU acceleration, and Filter… · [source](https://github.com/anthonychimming/filter-fabjs) ⭐ 1
 - [voronoi delaunay art](https://vibecruiser.com/v/anthonychimming--voronoi-delaunay-art?ref=picks) - Voronoi &amp; Delaunay Art is an interactive generative art tool that transforms images into geometric compositions built from Voronoi cells… · [source](https://github.com/anthonychimming/voronoi-delaunay-art) ⭐ 1
+- [reality angel](https://vibecruiser.com/v/oybek2009-chess--reality-angel?ref=picks) - An experimental optical and acoustic workstation for the browser. Launch the laboratory ↗ · REALITY · ANGEL R/A translates pixels and… · [source](https://github.com/oybek2009-chess/reality-angel)
+- [peppermoth](https://vibecruiser.com/v/clean09--peppermoth?ref=picks) - Turn pictures, videos and pure math into dithered, halftoned and ASCII art. Peppermoth is a free studio that runs in your browser on the… · [source](https://github.com/clean09/peppermoth) ⭐ 1
 - [Traceborn](https://vibecruiser.com/v/arupb4531--traceborn?ref=picks) - Watch the first sparks outline a lion’s mane, then bring the whole portrait into view. Use your own photo or video frame to make a reveal… · [source](https://github.com/arupb4531/Traceborn)
 - [BinaryPortraitStudio](https://vibecruiser.com/v/ramelano--binaryportraitstudio?ref=picks) - An interactive, single-file HTML5 Canvas application that transforms any photo into an animated 0 and 1 binary particle portrait. Instant… · [source](https://github.com/ramelano/BinaryPortraitStudio)
 - [Pixel Morph](https://vibecruiser.com/v/toodlesmrpoodle--pixel-morph?ref=picks) - A browser app that rebuilds one image out of another image's pixels. Every pixel of the source picture flies to a new spot until, together… · [source](https://github.com/ToodlesMrPoodle/Pixel-Morph)
@@ -886,10 +890,8 @@ Bring a photo and break it beautifully: glitch it, halftone it, paint it stroke 
 - [painterly](https://vibecruiser.com/v/davemaynard--painterly?ref=picks) - painterly (adjective)\: of a painting or its style, characterized by visible brushwork and the rendering of form through color and tone… · [source](https://github.com/davemaynard/painterly)
 - [math painting](https://vibecruiser.com/v/yurikada--math-painting?ref=picks) - 複素平面の写像を使い、画像を変形してPNGへ書き出すCanvasアプリです。画像を選び、写像・回転・ズームを変えて結果を比較できます。 ブラウザで試す — インストール・ビルド不要。読み込んだ画像はブラウザ内で処理します。 Escher-like browser image… · [source](https://github.com/Yurikada/math-painting)
 - [ASCII DOVE](https://vibecruiser.com/v/dozer3530--ascii-dove?ref=picks) - Turn images, video and your webcam into glyph art — in the browser, on your machine, nothing uploaded. Export it as a PNG, or as .txt… · [source](https://github.com/Dozer3530/ASCII_DOVE)
-- [stringweave](https://vibecruiser.com/v/cristianrubioa--stringweave?ref=picks) - Turns any image into string art. Upload a photo, pick pins and strokes, and watch the drawing build itself — one straight line at a time… · [source](https://github.com/cristianrubioa/stringweave)
-- [morningswimmer](https://vibecruiser.com/v/yoonneeeee--morningswimmer?ref=picks) - 일상과 업무에서 겪는 작은 불편을 줄이기 위해 AI와 함께 만든 웹 도구 모음입니다. 설치 없이 브라우저에서 바로 쓸 수 있습니다. 종이에 쓴 서명이나 찍은 도장을 사진으로 찍으면, 배경을 지우고 투명 PNG로 만들어 줍니다… · [source](https://github.com/yoonneeeee/morningswimmer)
 
-[See all 44 on VibeCruiser →](https://vibecruiser.com/t/image-processing?ref=picks)
+[See all 46 on VibeCruiser →](https://vibecruiser.com/t/image-processing?ref=picks)
 
 ## Scrollytelling
 
@@ -931,9 +933,9 @@ Sound you can play with: synths in a browser tab, drum machines, generative musi
 - [shoreline](https://vibecruiser.com/v/jackhp--shoreline?ref=picks) - A surf beach you can walk along, in one 83 KB HTML file. Real-time procedural graphics in raw WebGPU and WGSL, with synthesised sound\: no… · [source](https://github.com/JackHP/shoreline)
 - [nova lancer](https://vibecruiser.com/v/tanuu5--nova-lancer?ref=picks) - Claude Code × Claude Opus 5.5（MAX） で、依頼 1 回・約 1 時間 40 分で作りました（トークン使用量は制作についてに記載）。 スターフォックス系の 3D レールシューティングを、ブラウザ向けにゼロから作ったオリジナル作品です。… · [source](https://github.com/tanuu5/nova-lancer) ⭐ 7
 - [casadegema](https://vibecruiser.com/v/deepujain--casadegema?ref=picks) - A little garden of hidden gems. Casa de Gemas is a tiny interactive watercolor world made as a Happy Daughter's Day gift\: a whitewashed… · [source](https://github.com/deepujain/casadegema)
-- [marry Christmas](https://vibecruiser.com/v/feather011--marry-christmas?ref=picks) - 一场藏在浏览器里的圣诞夜。戴上耳机，跟着白角鹿的铃声去找三颗星。 Follow the stag through the snow, find three lost stars, and bring them back to the tree. 靠近围着红围巾的白角鹿，按 E… · [source](https://github.com/feather011/marry-Christmas)
+- [Voxel Audio](https://vibecruiser.com/v/garebear99--voxel-audio?ref=picks) - Open the live tool\: — no server, no account, no uploads. Your audio and images stay on your machine. The no-server build is usable now… · [source](https://github.com/GareBear99/Voxel_Audio) ⭐ 3
 
-[See all 725 on VibeCruiser →](https://vibecruiser.com/t/web-audio?ref=picks)
+[See all 745 on VibeCruiser →](https://vibecruiser.com/t/web-audio?ref=picks)
 
 ## Free online games
 
@@ -955,7 +957,7 @@ Games built to be played right where you are reading this: no store, no download
 - [alpine descent](https://vibecruiser.com/v/parik36--alpine-descent?ref=picks) - ▶ Play it in your browser (desktop with a keyboard or gamepad; a decent GPU helps) This game was 100% vibe coded. One prompt went into… · [source](https://github.com/parik36/alpine-descent)
 - [pg tycoon](https://vibecruiser.com/v/rajarshichakraborti--pg-tycoon?ref=picks) - Play the hosted game · Read the build story You have the keys to Full Comforts PG in Tavarekere, Bengaluru. Twenty-one people already live… · [source](https://github.com/rajarshichakraborti/pg-tycoon)
 
-[See all 4845 on VibeCruiser →](https://vibecruiser.com/t/browser-game?ref=picks)
+[See all 4981 on VibeCruiser →](https://vibecruiser.com/t/browser-game?ref=picks)
 
 ## AI assisted games
 
@@ -963,6 +965,7 @@ AI-coded projects: games, toys and experiments their makers built with an AI mod
 
 - [2025 adhoc blooming garden](https://vibecruiser.com/v/in0ho1no--2025-adhoc-blooming-garden?ref=picks) - 植物の成長をテーマにした2048風パズルゲーム このゲームは100% AIによって作成されました。 作成方法\: Vibe Coding（自然言語での対話的プログラミング）… · [source](https://github.com/in0ho1no/2025-adhoc-blooming-garden)
 - [hideaway](https://vibecruiser.com/v/homie-wu--hideaway?ref=picks) - Build a disguise with the voxel editor and play hide-and-seek with local bots in a two-story house and garden. Hiders can reshape their… · [source](https://github.com/Homie-Wu/hideaway) ⭐ 1
+- [nine lives home](https://vibecruiser.com/v/starknightt--nine-lives-home?ref=picks) - A family moves house. The cat is asleep in the last cardboard box, and the box falls off the truck. A small round orange cat crosses a… · [source](https://github.com/StarKnightt/nine-lives-home) ⭐ 2
 - [mountain king](https://vibecruiser.com/v/starknightt--mountain-king?ref=picks) - A sword fight against a mountain, in a browser tab. A green valley in the morning, grass and flowers in the wind, and a hill in the middle… · [source](https://github.com/StarKnightt/mountain-king)
 - [zhelezo os](https://vibecruiser.com/v/rom1ko315--zhelezo-os?ref=picks) - A retro operating system that lives in your browser. A power button, POST, BIOS Setup, a desktop with windows, 27 programs, five websites… · [source](https://github.com/Rom1ko315/zhelezo-os)
 - [web ai experiments](https://vibecruiser.com/v/guillhermm--web-ai-experiments?ref=picks) - A collection of interactive web experiments built with AI assistance, in plain HTML, CSS, and JavaScript. Each experiment explores an idea… · [source](https://github.com/Guillhermm/web-ai-experiments) ⭐ 1
@@ -972,12 +975,11 @@ AI-coded projects: games, toys and experiments their makers built with an AI mod
 - [szopka](https://vibecruiser.com/v/agata-c--szopka?ref=picks) - A Kraków folk-art tradition, built in code. An interactive 3D szopka krakowska floating in space\: foil-bright towers, a dragon in his cave… · [source](https://github.com/agata-c/szopka)
 - [sticker alphabet](https://vibecruiser.com/v/skeku--sticker-alphabet?ref=picks) - Type a word, get it spelled out in fruit stickers. Download it as a PNG or share it. Inspired by this photo by \@rare\_jpg. Made by \@Skeku… · [source](https://github.com/Skeku/sticker-alphabet)
 - [ImADragon onepromptcode game](https://vibecruiser.com/v/jaydemks--imadragon-onepromptcode-game?ref=picks) - A fully procedural Spyro-style 3D platformer in Three.js — built from a single prompt. ▶ Play it in your browser · Read the prompt · Module… · [source](https://github.com/jaydemks/ImADragon_onepromptcode_game)
+- [super nintendo](https://vibecruiser.com/v/liwang2013--super-nintendo?ref=picks) - A visual LLM benchmark. Six models got the same brief\: build a playable 3D platform-game theme park with Three.js, in one HTML file, with… · [source](https://github.com/liwang2013/super-nintendo)
+- [light](https://vibecruiser.com/v/iammfk--light?ref=picks) - «نور» یک بازی معمایی تک‌نفره است. روی تخته‌ای ۸×۸، چراغ‌ها را روی ریل جابه‌جا کنید تا سایهٔ دیوارها تغییر کند و راهی برای رساندن ربات به… · [source](https://github.com/IamMFK/light)
 - [ikar](https://vibecruiser.com/v/nikb12e--ikar?ref=picks) - A flight simulator over the whole Earth that runs in a browser tab. Free, no install, no account. Type in any place on Earth and take off… · [source](https://github.com/nikb12e/ikar)
-- [rapier pinball](https://vibecruiser.com/v/emilyduet--rapier-pinball?ref=picks) - A 3D night-market pinball toy for phone and desktop, built with Rapier (physics), Tone.js (sound) and three.js by Claude Opus 5.6, plus a… · [source](https://github.com/emilyduet/rapier-pinball)
-- [neon pixel city](https://vibecruiser.com/v/s20n01--neon-pixel-city?ref=picks) - A small neon city in the rain that runs in your browser. You are a courier, it is night, and six places are still open. The buildings… · [source](https://github.com/S20N01/neon_pixel_city) ⭐ 1
-- [powder line](https://vibecruiser.com/v/signalshinobi--powder-line?ref=picks) - A downhill snowboard game in the browser. No Blender, no game engine, zero asset files. Every mountain, tree, rock, the avalanche and the… · [source](https://github.com/SignalShinobi/powder-line)
 
-[See all 135 on VibeCruiser →](https://vibecruiser.com/t/ai-assisted?ref=picks)
+[See all 137 on VibeCruiser →](https://vibecruiser.com/t/ai-assisted?ref=picks)
 
 ## Particle demos
 
@@ -985,21 +987,21 @@ Thousands of tiny points with simple rules, moving together until they look like
 
 - [morphogen](https://vibecruiser.com/v/artem1bar--morphogen?ref=picks) - A studio of generative and artificial-life systems, in one page. Seedable. Tunable. Shareable. No build step, no dependencies, no network… · [source](https://github.com/Artem1bar/morphogen)
 - [WebGL Particle Sim](https://vibecruiser.com/v/xerogravitas--webgl-particle-sim?ref=picks) - (Mostly) vibe-coded interactive particle sim · [source](https://github.com/XeroGravitas/WebGL-Particle-Sim)
+- [chroma 600k](https://vibecruiser.com/v/guoyunfeifeifei--chroma-600k?ref=picks) - 六十万颗粒，一次绘制，七种形态：星漩、心搏、蝶翼、花绽、潮汐、螺旋、字形。粒子在 GPU 上实时呼吸与运动；每次切换形态，都会先汇入一座旋转的「粒子漩涡」星环，再重组为下一种形态。 首次打开会看到约 5–8 秒的启动页：逐张生成 7 张形态数据纹理并写入 GPU，计数器从 0… · [source](https://github.com/guoyunfeifeifei/chroma-600k)
+- [living world](https://vibecruiser.com/v/temurbek2310--living-world?ref=picks) - An endless world made only of dots of light. Dawn, day, dusk and night. A storm, a fire, the stars, a black hole, and rebirth. Watch the… · [source](https://github.com/temurbek2310/living-world)
+- [brain ilim](https://vibecruiser.com/v/adawo-kai--brain-ilim?ref=picks) - Мозг из моих чатов с ИИ. Листаешь, и камера влетает внутрь. three.js · свои шейдеры · настоящие данные 55 968 точек, и каждая настоящая. 55… · [source](https://github.com/adawo-kai/brain-ilim)
+- [creative particle studio](https://vibecruiser.com/v/propirate99--creative-particle-studio?ref=picks) - A collection of procedural 3D scenes, multilingual typography, particle portraits and cinematic reels. Explore the gallery or run each… · [source](https://github.com/propirate99/creative-particle-studio)
+- [neon stardust](https://vibecruiser.com/v/chenshiyi947-dotcom--neon-stardust?ref=picks) - 一款基于纯 HTML5 Canvas 与 Web Audio API 打造的零依赖、沉浸式交互粒子流体与万花筒光影画布。指尖轻触即可编织极光丝绸、绽放超新星，并伴随空灵水晶竖琴音色。 An interactive kaleidoscope fluid &amp; stardust… · [source](https://github.com/chenshiyi947-dotcom/neon-stardust)
+- [winter starlight trees](https://vibecruiser.com/v/bengdaibanafan--winter-starlight-trees?ref=picks) - 雪原上七棵树，加上三件存档，一共十件圣诞树作品。 全部纯前端，双击 start.bat 就能看。 works.html — 兼容作品集，不依赖主场景 3D，十件作品直链。 打开 直接挑作品，或 看主场景。 移除各页面里嵌入合集时打的补丁（清空作者署名、返回七景、Python… · [source](https://github.com/bengdaibanafan/winter-starlight-trees)
+- [particle interactions](https://vibecruiser.com/v/yid83136-design--particle-interactions?ref=picks) - 基于 Three.js + MediaPipe 的粒子特效与互动创意网页合集。 DeepSeek API Key 通过环境变量 DEEPSEEK\_API\_KEY 读取，仓库不包含任何密钥文件（.env 已被 .gitignore 排除）. · [source](https://github.com/yid83136-design/particle-interactions) ⭐ 1
 - [Snowwish](https://vibecruiser.com/v/yangzixuan666--snowwish?ref=picks) - 一颗心，一颗星。选一棵树，写下今年的圣诞祝福。 树长成后，左右拖动可以旋转视角。轻点树身，看星光拼出名字，再散成雪花。左侧逐行浮现的代码也是画面的一部分，会一起出现在导出的视频里。 点「写张圣诞贺卡」，填写署名、收件人和祝福。两个名字都可留空，祝福最多 120 个字符。… · [source](https://github.com/yangzixuan666/Snowwish)
 - [PixelFall](https://vibecruiser.com/v/kiraschima--pixelfall?ref=picks) - Scatter a photo with your cursor. Pull the pieces into your fist. Open your hand and watch them fly. Try PixelFall in your browser ↗ ·… · [source](https://github.com/Kiraschima/PixelFall)
 - [christmas tree](https://vibecruiser.com/v/aioneuw--christmas-tree?ref=picks) - 单文件 WebGL2 3D 粒子圣诞树 · 零外部依赖 · 实时合成《平安夜》 A single-file WebGL2 particle Christmas tree with synthesized Silent Night. 点击画面中央的 3D… · [source](https://github.com/aioneuw/christmas-tree)
 - [gesture nebula](https://vibecruiser.com/v/ywx456--gesture-nebula?ref=picks) - 用双手在浏览器中实时操控 4,200 颗 3D 发光粒子星云 无需安装任何软件，打开浏览器、允许摄像头权限，伸出手即可实时互动。 深空发光粒子星云：由 4,200 颗带 HSL 色彩微扰的粒子构成，结合 Three.js 加法混合（AdditiveBlending）与… · [source](https://github.com/ywx456/gesture-nebula-) ⭐ 3
 - [dustfall](https://vibecruiser.com/v/itsyouradi--dustfall?ref=picks) - A finger snap freezes one frame from your camera. Thousands of particles carry its colors away. Snap again halfway through and the… · [source](https://github.com/itsyouradi/dustfall)
 - [dotswarm](https://vibecruiser.com/v/brogrammersimpletons--dotswarm?ref=picks) - Text and drawings made of dots, moved by one function you write. You give it a word or a drawing. It fills the shape with dots and calls… · [source](https://github.com/BrogrammerSimpletons/dotswarm)
-- [chroma field lab](https://vibecruiser.com/v/codeaustral-oss--chroma-field-lab?ref=picks) - A Three.js flow-field particle lab for painting animated chromatic vector fields in the browser. Chroma Field Lab uses a lightweight… · [source](https://github.com/codeaustral-oss/chroma-field-lab)
-- [xmas tree lab](https://vibecruiser.com/v/lwxiaohh--xmas-tree-lab?ref=picks) - 从一颗雪晶，到 7,400 粒碎钻光带。 两次重写、数轮打磨的 Three.js 粒子圣诞树：在线拆解 + 可直接打开的完整成品 + 可复用源码。 在线拆解： 打开制作笔记 · 直接体验： 惊喜版 20s / 落雪版 12s GitHub 仓库：… · [source](https://github.com/lwxiaohh/xmas-tree-lab)
-- [jaya christmas tree](https://vibecruiser.com/v/xiaoyu593--jaya-christmas-tree?ref=picks) - 一棵可以送给朋友的互动圣诞树，只有一个网页文件，不需要安装任何东西。 先拆开一个雪花纸盒，长出一棵真实的圣诞树； 张开手掌，树变成蓝色粒子，一条光线从树底往上画出粒子树； 双手比心，粒子树变成粉色，上方浮出一句花体祝福。 树下藏着一个小彩蛋，找找看 🤫 🎁… · [source](https://github.com/xiaoyu593/jaya-christmas-tree)
-- [particle system](https://vibecruiser.com/v/bhavishyasingla1--particle-system?ref=picks) - Move 3,000 glowing particles with your bare hands. Your webcam tracks your hands and the particles react in 3D. No mouse, no controller… · [source](https://github.com/bhavishyasingla1/particle-system)
-- [aurora wish christmas tree](https://vibecruiser.com/v/hulinkang9527--aurora-wish-christmas-tree?ref=picks) - 一棵能装下你祝福的 3D 星河圣诞树。纯静态、零后端、零音频素材——打开网页，写下想说的话，生成专属链接 / 二维码 / 海报，直接发给朋友。 给朋友送祝福的圣诞小礼物：63,800 颗粒子在 WebGL… · [source](https://github.com/hulinkang9527/aurora-wish-christmas-tree)
-- [particle portrait](https://vibecruiser.com/v/gandipraneeth--particle-portrait?ref=picks) - Your name or photo, made of light. Particle Portrait turns a name — or any photo you choose — into thousands of glowing particles. Move… · [source](https://github.com/gandipraneeth/particle-portrait)
-- [whale particle animation](https://vibecruiser.com/v/aitzibercanalcerqueira-glitch--whale-particle-animation?ref=picks) - An interactive animated whale shark created with HTML, JavaScript and HTML5 Canvas. This project features a whale shark brought to life… · [source](https://github.com/aitzibercanalcerqueira-glitch/whale-particle-animation)
 
-[See all 271 on VibeCruiser →](https://vibecruiser.com/t/particles?ref=picks)
+[See all 278 on VibeCruiser →](https://vibecruiser.com/t/particles?ref=picks)
 
 ## Audio visualizer demos
 
@@ -1007,6 +1009,8 @@ Music you can watch: kaleidoscopes that pulse on the beat, fractal fly-throughs,
 
 - [silverface](https://vibecruiser.com/v/rupampoddar--silverface?ref=picks) - A 1970s stereo receiver that runs in a browser. Tune internet radio by dragging a pointer across a backlit FM dial, or drop in local audio… · [source](https://github.com/rupampoddar/silverface) ⭐ 2
 - [wave arena studio](https://vibecruiser.com/v/yoo-yipeee--wave-arena-studio?ref=picks) - \*\*Give it a song. It reads the whole track, decides what that song is, and performs it as a body of water.\*\* There is also ENTER DEMO — an… · [source](https://github.com/Yoo-yipeee/wave-arena-studio)
+- [Voxel Audio](https://vibecruiser.com/v/garebear99--voxel-audio?ref=picks) - Open the live tool\: — no server, no account, no uploads. Your audio and images stay on your machine. The no-server build is usable now… · [source](https://github.com/GareBear99/Voxel_Audio) ⭐ 3
+- [reality angel](https://vibecruiser.com/v/oybek2009-chess--reality-angel?ref=picks) - An experimental optical and acoustic workstation for the browser. Launch the laboratory ↗ · REALITY · ANGEL R/A translates pixels and… · [source](https://github.com/oybek2009-chess/reality-angel)
 - [chastota](https://vibecruiser.com/v/wiftkey--chastota?ref=picks) - Браузерная студия Wiftkey превращает MP3 в музыкальное видео со звуком. Спектр показывает энергию частот, волна повторяет форму звукового… · [source](https://github.com/WiftKey/chastota)
 - [ripple player](https://vibecruiser.com/v/fatcorn753--ripple-player?ref=picks) - 手元の音楽ファイルを再生すると、中央の CD から曲に合わせて波紋が広がり、水面が揺れるプレーヤー。 water.js\: WebGL2 で高さ場の波動方程式を解き、コースティクス → 水面と CD → ブルームの順に多段で描く。遅い端末では自動で画質を下げる。… · [source](https://github.com/fatcorn753/ripple-player)
 - [pinpu](https://vibecruiser.com/v/chaccine--pinpu?ref=picks) - 纯静态、零依赖的浏览器音乐频谱可视化。原生 ES Modules + Canvas2D + WebGL，无构建步骤、无 CDN、无框架，直接用任意静态文件服务器打开即可。 五种视觉模式：环形频谱、镜像波形、粒子星系、律动封面环、3D 波形地形。… · [source](https://github.com/chaccine/pinpu)
@@ -1018,10 +1022,8 @@ Music you can watch: kaleidoscopes that pulse on the beat, fractal fly-throughs,
 - [shape of sound](https://vibecruiser.com/v/wilsonwen1971-byte--shape-of-sound?ref=picks) - 个人非商业使用免费；商业使用须事先取得作者书面许可。 Free for personal, non-commercial use. Commercial use requires the author's prior written permission… · [source](https://github.com/wilsonwen1971-byte/shape-of-sound)
 - [monolith opx](https://vibecruiser.com/v/lilzieusrye--monolith-opx?ref=picks) - ▶ Launch Live Demo · More Projects An obsessively tactile, Dieter Rams Braun × Teenage Engineering OP-1 inspired hardware synthesizer… · [source](https://github.com/lilzieusrye/monolith-opx)
 - [cymatics](https://vibecruiser.com/v/sahith25--cymatics?ref=picks) - A high-performance, real-time Chladni Cymatics &amp; Sound Geometry Sculptor built with Vite, WebGL (with HTML5 Canvas 2D fallback), Tailwind… · [source](https://github.com/sahith25/cymatics)
-- [argon gemini wallpaper](https://vibecruiser.com/v/wanli3300--argon-gemini-wallpaper?ref=picks) - 全幅自适应排版（告别黑边）：消除旧版 16\:9 锁定带来的上下/左右黑边，自动适配 2560×1440 (16\:9 2K)、3440×1440 (21\:9 带鱼屏) 与 32\:9 超宽屏，右侧靛蓝脊柱、左下 Swiss HUD 与 45° 构图刀锋随画幅动态对齐。… · [source](https://github.com/wanli3300/argon-gemini-wallpaper)
-- [STELLAR](https://vibecruiser.com/v/the3wildmonkeys--stellar?ref=picks) - ▶ Essayer en ligne \: the3wildmonkeys.github.io/STELLAR Sources \: caméra (2 caméras A/B), micro, fichier MP3/WAV/MP4 (glisser-déposer), son… · [source](https://github.com/the3wildmonkeys/STELLAR)
 
-[See all 214 on VibeCruiser →](https://vibecruiser.com/t/audio-visualizer?ref=picks)
+[See all 219 on VibeCruiser →](https://vibecruiser.com/t/audio-visualizer?ref=picks)
 
 ## Physics simulation
 
@@ -1037,13 +1039,13 @@ Worlds that obey rules: falling sand and lava, cloth you can drag and cut, jelly
 - [web ai experiments](https://vibecruiser.com/v/guillhermm--web-ai-experiments?ref=picks) - A collection of interactive web experiments built with AI assistance, in plain HTML, CSS, and JavaScript. Each experiment explores an idea… · [source](https://github.com/Guillhermm/web-ai-experiments) ⭐ 1
 - [Elastic Potential Pathfinding](https://vibecruiser.com/v/sighthough--elastic-potential-pathfinding?ref=picks) - A continuous physics-based alternative to traditional grid-search algorithms. Co-authored by sighthough and Googles Gemini. CLICK HERE TO… · [source](https://github.com/sighthough/Elastic-Potential-Pathfinding)
 - [celadon](https://vibecruiser.com/v/winchxyz--celadon?ref=picks) - A 3D pottery game with nothing in it but code. Throw a pot on a wheel, dry it, trim a foot, glaze it, fire it — and then find out what the… · [source](https://github.com/winchxyz/celadon)
-- [lattu](https://vibecruiser.com/v/tringytrongy--lattu?ref=picks) - Paint a wooden top half yellow and half blue. Pull the string. You won't get green. Paint three rings of twelve slices, or start from a… · [source](https://github.com/TringyTrongy/lattu)
-- [late swing](https://vibecruiser.com/v/tringytrongy--late-swing?ref=picks) - A swinging cricket ball seems to go straight and then jump. It doesn't. The air pushes it sideways about as hard at the start as at the… · [source](https://github.com/TringyTrongy/late-swing)
-- [dosc](https://vibecruiser.com/v/nonahex-4--dosc?ref=picks) - Gra przeglądarkowa w jednym pliku HTML. Ludzik chce wcisnąć Alt i F4, żeby zamknąć okno gry, a gracz mu w tym przeszkadza. Na koniec okno… · [source](https://github.com/Nonahex-4/dosc)
-- [write off](https://vibecruiser.com/v/urikatzz--write-off?ref=picks) - Free, in your browser, on a computer, phone or tablet. Nothing to install. You are Unit 7, a crash-test dummy who survived 412 tests. The… · [source](https://github.com/urikatzz/write-off)
-- [hum](https://vibecruiser.com/v/kareemal1--hum?ref=picks) - Three huge brass letters with sand on them, and a violin bow. Draw the bow along any edge\: the letter grips, gives and sings one of its own… · [source](https://github.com/KareemAl1/hum)
+- [physics simulation benchmark lab](https://vibecruiser.com/v/kumi0708--physics-simulation-benchmark-lab?ref=picks) - 剛体、破壊、水、煙、布の13シーンを、2D表現だけで動かすブラウザー向けの物理デモです。物理エンジンもレンダラーも自作で、ライブラリ、画像素材、ビルド手順はありません。 WebGL2が動くPCかスマートフォンで開いてください。インストールは不要です。 目次：13のシーン ・… · [source](https://github.com/kumi0708/physics-simulation-benchmark-lab)
+- [fresnel double mirror platform](https://vibecruiser.com/v/2026-stan--fresnel-double-mirror-platform?ref=picks) - AI 光学虚拟实验台 —— 基于浏览器的分波前干涉实验仿真与定量分析工具 一个纯前端、无需后端的物理光学交互平台，提供菲涅耳双面镜与杨氏双缝两套分波前干涉实验。用户可以在 3D 场景中调节光路，截取干涉图样，并用 FFT 反演波长，完成从仿真到定量测量的完整流程。… · [source](https://github.com/2026-Stan/fresnel-double-mirror-platform) ⭐ 1
+- [Physics Lab](https://vibecruiser.com/v/citromoseper--physics-lab?ref=picks) - Build mechanisms and watch them move, in the browser\: bars, wheels, gears, springs, dampers, ropes and motors, with graphs of anything they… · [source](https://github.com/CITROMOSEPER/Physics-Lab)
+- [third ball](https://vibecruiser.com/v/dvarakaki--third-ball?ref=picks) - A flat-style 2D table tennis game played entirely with the mouse, built on a real physics simulation. Mouse only. The athlete runs to the… · [source](https://github.com/dvarakaki/third-ball)
+- [firing order 3d](https://vibecruiser.com/v/arminkhaleghirod--firing-order-3d?ref=picks) - A 3D engine builder and tester that runs in your browser. Pick the parts, hear the engine they make, tune it, drive it, and find out what… · [source](https://github.com/arminkhaleghirod/firing-order-3d) ⭐ 1
 
-[See all 390 on VibeCruiser →](https://vibecruiser.com/t/physics-simulation?ref=picks)
+[See all 399 on VibeCruiser →](https://vibecruiser.com/t/physics-simulation?ref=picks)
 
 ## No-dependency games
 
@@ -1052,6 +1054,7 @@ Projects that ship with nothing but themselves: no frameworks, no npm install, n
 - [nijimi](https://vibecruiser.com/v/mosaddiqdev--nijimi?ref=picks) - Walk through a watercolor that paints itself. nijimi (滲み) · Japanese · the bleed of ink or color into wet paper An endless ink-and-wash… · [source](https://github.com/mosaddiqdev/nijimi)
 - [zhelezo os](https://vibecruiser.com/v/rom1ko315--zhelezo-os?ref=picks) - A retro operating system that lives in your browser. A power button, POST, BIOS Setup, a desktop with windows, 27 programs, five websites… · [source](https://github.com/Rom1ko315/zhelezo-os)
 - [v gallery](https://vibecruiser.com/v/lexbayart--v-gallery?ref=picks) - A 3D corridor of colored cards bent into a V — you scroll through it, hover brings a card to the front, and a click drops a new card into… · [source](https://github.com/lexbayart/v-gallery)
+- [swapfall](https://vibecruiser.com/v/johannesrabauer--swapfall?ref=picks) - A turn-based slapstick tactics game in which you are a hat. Whoever wears you does what you want, and everyone else aims at you. You have… · [source](https://github.com/JohannesRabauer/swapfall)
 - [dosc](https://vibecruiser.com/v/nonahex-4--dosc?ref=picks) - Gra przeglądarkowa w jednym pliku HTML. Ludzik chce wcisnąć Alt i F4, żeby zamknąć okno gry, a gracz mu w tym przeszkadza. Na koniec okno… · [source](https://github.com/Nonahex-4/dosc)
 - [xilou archive](https://vibecruiser.com/v/linyiheng031008-cpu--xilou-archive?ref=picks) - 一个高二女生走进西楼四楼，没有出来。 二十年后，这份年度维护工单交到了你手里。 一个伪装成中学校园官网的恐怖解谜。 27 条路由、18 个子页，全站链接可点，无死链。 7 个结局 + 结局图鉴；结案后才解锁 12 页卷宗 PDF. 2019 年封楼当晚的微信聊天记录（4… · [source](https://github.com/linyiheng031008-cpu/xilou-archive) ⭐ 1
 - [lantern brawl](https://vibecruiser.com/v/idontreallyknow-20--lantern-brawl?ref=picks) - A top-down arena brawl you can finish in 60 to 120 seconds, made for study breaks. It runs in the browser. Play with keyboard and mouse, or… · [source](https://github.com/idontreallyknow-20/lantern-brawl)
@@ -1063,9 +1066,8 @@ Projects that ship with nothing but themselves: no frameworks, no npm install, n
 - [voidlight](https://vibecruiser.com/v/ryanstarleo--voidlight?ref=picks) - A neon twin-stick arena survival shooter that runs entirely in your browser — one HTML file, no build step, no dependencies. 日本語… · [source](https://github.com/Ryanstarleo/voidlight) ⭐ 1
 - [Herbarium](https://vibecruiser.com/v/tangozozo--herbarium?ref=picks) - Procedural 3D botanical composition generator built with raw WebGL and custom GLSL shaders. Herbarium generates deterministic 3D floral… · [source](https://github.com/Tangozozo/Herbarium)
 - [Noor](https://vibecruiser.com/v/ajeet-iitk--noor?ref=picks) - ▶ Play it live → ajeet-iitk.github.io/Noor One page. Zero game engines. Zero build step. Zero audio files. Just math, light and a little… · [source](https://github.com/Ajeet-iitk/Noor)
-- [tetris](https://vibecruiser.com/v/enfren--tetris?ref=picks) - A classic Tetris built with vanilla HTML5 Canvas + JavaScript. No frameworks, no dependencies. All 7 standard tetrominoes with distinct… · [source](https://github.com/enfren/tetris)
 
-[See all 243 on VibeCruiser →](https://vibecruiser.com/t/no-dependencies?ref=picks)
+[See all 247 on VibeCruiser →](https://vibecruiser.com/t/no-dependencies?ref=picks)
 
 ## Vanilla JS games
 
@@ -1080,14 +1082,14 @@ Plain JavaScript, no framework: an endless runner, a chord machine, a satirical 
 - [web ai experiments](https://vibecruiser.com/v/guillhermm--web-ai-experiments?ref=picks) - A collection of interactive web experiments built with AI assistance, in plain HTML, CSS, and JavaScript. Each experiment explores an idea… · [source](https://github.com/Guillhermm/web-ai-experiments) ⭐ 1
 - [hatchabit](https://vibecruiser.com/v/fannno--hatchabit?ref=picks) - Hatchabit 是一款以電子寵物養成為核心的互動式 Web App。玩家會從神秘蛋中遇見自己的第一隻「小 Bit」，透過餵食、摸摸、戳戳、洗澡、睡眠與小遊戲陪伴牠成長，也可以收集不同種類的小 Bit、佈置房間、收藏紀念品，或在忙碌時請保母協助照顧。 本專案以 Vibe… · [source](https://github.com/Fannno/hatchabit)
 - [hoops88](https://vibecruiser.com/v/carlossardo--hoops88?ref=picks) - ▶ Play HOOPS '88 online No install, no build step, no dependencies. Just open it and shoot. Hold the shoot key to charge the power meter… · [source](https://github.com/CarlosSardo/hoops88) ⭐ 2
+- [skyline airline sim](https://vibecruiser.com/v/saricik--skyline-airline-sim?ref=picks) - A zero-build, browser-based airline management and operations simulator powered by real-world airport geography and aviation economics… · [source](https://github.com/Saricik/skyline-airline-sim) ⭐ 1
+- [cubicle survivors](https://vibecruiser.com/v/enr-beck--cubicle-survivors?ref=picks) - Ein Büro-Albtraum als Survivors-Spiel für den Browser. Halte von 9 bis 17 Uhr gegen lebende Aktenordner, E-Mails und Termine durch, dann… · [source](https://github.com/enr-beck/cubicle-survivors)
+- [ASCIIChristmasTree](https://vibecruiser.com/v/kilva--asciichristmastree?ref=picks) - Turn 2026 into a living ASCII Christmas tree. One HTML file. No install, no account, no image uploads. ▶ Live demo · 简体中文 Open the live… · [source](https://github.com/KIlVA/ASCIIChristmasTree)
 - [dosc](https://vibecruiser.com/v/nonahex-4--dosc?ref=picks) - Gra przeglądarkowa w jednym pliku HTML. Ludzik chce wcisnąć Alt i F4, żeby zamknąć okno gry, a gracz mu w tym przeszkadza. Na koniec okno… · [source](https://github.com/Nonahex-4/dosc)
 - [Flocon](https://vibecruiser.com/v/w3cdotorg--flocon?ref=picks) - No two snowflakes are alike. Type a name, and watch its own one grow. A Christmas 2026 present, imagined and written by Claude for Clément… · [source](https://github.com/w3cdotorg/Flocon)
 - [snake ethos game](https://vibecruiser.com/v/ikipardi--snake-ethos-game?ref=picks) - A small browser snake game built with HTML, CSS, and vanilla JavaScript. No build step and no dependencies\: open the page and play. Classic… · [source](https://github.com/ikipardi/snake-ethos-game)
-- [ping pong](https://vibecruiser.com/v/snaehath--ping-pong?ref=picks) - A neon-style ping pong game built with plain HTML, CSS and JavaScript on the Canvas API. No libraries, no build step. You play the left… · [source](https://github.com/Snaehath/ping-pong)
-- [xilou archive](https://vibecruiser.com/v/linyiheng031008-cpu--xilou-archive?ref=picks) - 一个高二女生走进西楼四楼，没有出来。 二十年后，这份年度维护工单交到了你手里。 一个伪装成中学校园官网的恐怖解谜。 27 条路由、18 个子页，全站链接可点，无死链。 7 个结局 + 结局图鉴；结案后才解锁 12 页卷宗 PDF. 2019 年封楼当晚的微信聊天记录（4… · [source](https://github.com/linyiheng031008-cpu/xilou-archive) ⭐ 1
-- [mech slasher](https://vibecruiser.com/v/mendokk007--mech-slasher?ref=picks) - ▶ Play MECH SLASHER in your browser — no install required. A fast-paced browser mech slasher\: carve through waves of hostiles, charge your… · [source](https://github.com/Mendokk007/mech-slasher) ⭐ 1
 
-[See all 420 on VibeCruiser →](https://vibecruiser.com/t/vanilla-js?ref=picks)
+[See all 427 on VibeCruiser →](https://vibecruiser.com/t/vanilla-js?ref=picks)
 
 ## Game development demos
 
@@ -1109,7 +1111,7 @@ Games and the things people build games with: a neon racing game, a snake drawn 
 - [wakaba](https://vibecruiser.com/v/heavyrain39--wakaba?ref=picks) - Live on! Wakaba game official website · [source](https://github.com/heavyrain39/wakaba)
 - [event horizon runner](https://vibecruiser.com/v/anuj52--event-horizon-runner?ref=picks) - Welcome to Event Horizon Runner! It's a fun survival game I put together using HTML5 Canvas with realistic physics. Built with a little… · [source](https://github.com/Anuj52/event-horizon-runner)
 
-[See all 1104 on VibeCruiser →](https://vibecruiser.com/t/game-development?ref=picks)
+[See all 1115 on VibeCruiser →](https://vibecruiser.com/t/game-development?ref=picks)
 
 ## Simulation
 
@@ -1121,17 +1123,17 @@ Small worlds running on rules: slime moulds growing transport networks, falling 
 - [observer](https://vibecruiser.com/v/zx8325--observer?ref=picks) - 看一颗星球从混沌演化到文明。 Watch a planet evolve from chaos to civilization. 一局约四分钟。星球从混沌开始，依次走过冷却、海洋、大陆、生态、文明，最后落进一份编年史和一个结局。… · [source](https://github.com/ZX8325/observer)
 - [bcs](https://vibecruiser.com/v/iuriguilherme--bcs?ref=picks) - A hierarchical life simulation from atoms to social organisms. This is a browser-based interactive simulation where particles follow… · [source](https://github.com/iuriguilherme/bcs)
 - [celadon](https://vibecruiser.com/v/winchxyz--celadon?ref=picks) - A 3D pottery game with nothing in it but code. Throw a pot on a wheel, dry it, trim a foot, glaze it, fire it — and then find out what the… · [source](https://github.com/winchxyz/celadon)
+- [Physics Lab](https://vibecruiser.com/v/citromoseper--physics-lab?ref=picks) - Build mechanisms and watch them move, in the browser\: bars, wheels, gears, springs, dampers, ropes and motors, with graphs of anything they… · [source](https://github.com/CITROMOSEPER/Physics-Lab)
+- [GenTrification](https://vibecruiser.com/v/jncchds--gentrification?ref=picks) - A seeded ecology builder in the browser\: the whole world grows from one seed, your village is a log of placements on top. Walk it in first… · [source](https://github.com/jncchds/GenTrification)
+- [rocket launch sim](https://vibecruiser.com/v/ethantr998-blip--rocket-launch-sim?ref=picks) - Launch Starship or Falcon 9 from a 3D launch pad, reach orbit and bring the booster back. Runs in the browser with WebGL; English and… · [source](https://github.com/ethantr998-blip/rocket-launch-sim)
+- [slimelight](https://vibecruiser.com/v/elevchyt--slimelight?ref=picks) - A million slime mold cells, simulated live on your graphics card. Every cell follows three rules\: smell the trail ahead, turn towards the… · [source](https://github.com/elevchyt/slimelight)
+- [skyline airline sim](https://vibecruiser.com/v/saricik--skyline-airline-sim?ref=picks) - A zero-build, browser-based airline management and operations simulator powered by real-world airport geography and aviation economics… · [source](https://github.com/Saricik/skyline-airline-sim) ⭐ 1
+- [Indian Train Simulator](https://vibecruiser.com/v/divyeshsonawane18-commits--indian-train-simulator?ref=picks) - Drive a 12-car Mumbai local from Mumbai Central to Virar. Work the doors at 25 stations, watch express trains join the fast lines near… · [source](https://github.com/divyeshsonawane18-commits/Indian-Train-Simulator)
+- [firing order 3d](https://vibecruiser.com/v/arminkhaleghirod--firing-order-3d?ref=picks) - A 3D engine builder and tester that runs in your browser. Pick the parts, hear the engine they make, tune it, drive it, and find out what… · [source](https://github.com/arminkhaleghirod/firing-order-3d) ⭐ 1
+- [afterbloom](https://vibecruiser.com/v/or13--afterbloom?ref=picks) - Drive a recovery robot (v1) · Watch the original colony (v0) A robot wakes up on a bleak, derelict ocean island. Empty stores. Wreckage… · [source](https://github.com/OR13/afterbloom)
 - [lattu](https://vibecruiser.com/v/tringytrongy--lattu?ref=picks) - Paint a wooden top half yellow and half blue. Pull the string. You won't get green. Paint three rings of twelve slices, or start from a… · [source](https://github.com/TringyTrongy/lattu)
-- [wet paper](https://vibecruiser.com/v/justinraver--wet-paper?ref=picks) - Real wet paint, simulated. It paints by itself, or hands you the brush. site/sim.js\: the water film, the pigment that floats in it, the… · [source](https://github.com/JustinRaver/wet-paper)
-- [forma](https://vibecruiser.com/v/dzakiudin--forma?ref=picks) - FORMA is a research and game development project\: a strength training game built on a physiology model that can always answer "why?". Open… · [source](https://github.com/Dzakiudin/forma)
-- [material](https://vibecruiser.com/v/jahbaz556--material?ref=picks) - A four minute music video that your own graphics card computes while you watch. One motion-captured dancer keeps changing material\: human… · [source](https://github.com/jahbaz556/material)
-- [life webgpu](https://vibecruiser.com/v/dariocazzani--life-webgpu?ref=picks) - Open the simulator · Compare motion and fading · Read the research note Run Conway’s Game of Life on a 3000 × 3000 wraparound board in your… · [source](https://github.com/dariocazzani/life-webgpu)
-- [living math](https://vibecruiser.com/v/cstsortan--living-math?ref=picks) - Creatures that glide, spin, pulse and give birth, out of one short equation. This is Lenia, a smooth relative of Conway's Game of Life… · [source](https://github.com/cstsortan/living-math)
-- [Flocon](https://vibecruiser.com/v/w3cdotorg--flocon?ref=picks) - No two snowflakes are alike. Type a name, and watch its own one grow. A Christmas 2026 present, imagined and written by Claude for Clément… · [source](https://github.com/w3cdotorg/Flocon)
-- [errata sandplate](https://vibecruiser.com/v/ikorfale--errata-sandplate?ref=picks) - core.js\: the plate (143 vibration shapes, each weighted by how near its pitch is and how much the shaken point moves in it), the levels and… · [source](https://github.com/ikorfale/errata-sandplate)
-- [ikar](https://vibecruiser.com/v/nikb12e--ikar?ref=picks) - A flight simulator over the whole Earth that runs in a browser tab. Free, no install, no account. Type in any place on Earth and take off… · [source](https://github.com/nikb12e/ikar)
 
-[See all 268 on VibeCruiser →](https://vibecruiser.com/t/simulation?ref=picks)
+[See all 279 on VibeCruiser →](https://vibecruiser.com/t/simulation?ref=picks)
 
 ## CSS demos
 
@@ -1140,6 +1142,8 @@ Projects that lean on CSS, the language that styles web pages, for more than sty
 - [million coins](https://vibecruiser.com/v/nowii-core--million-coins?ref=picks) - One million gold coins. One hidden stick. One mission\: find it. Million Coins is an experimental first-person 3D browser game built with… · [source](https://github.com/nowii-core/million-coins)
 - [playground](https://vibecruiser.com/v/rosettaskeys--playground?ref=picks) - Every door here has its own key. Wander in. Five small worlds, each grown from its own soil — a fidget garden, a deck that won't sit still… · [source](https://github.com/RosettasKeys/playground)
 - [Rock Paper Scissor simulator](https://vibecruiser.com/v/fistofhit--rock-paper-scissor-simulator?ref=picks) - A 2D entity-based Rock-Paper-Scissor simulator done entirely by vibe-coding. Using Gemini 2.5 and Manus. In this game, rocks, papers, and… · [source](https://github.com/FistOfHit/Rock-Paper-Scissor-simulator) ⭐ 2
+- [snowman in code](https://vibecruiser.com/v/nsxstudio--snowman-in-code?ref=picks) - A real-time 3D kinetic typography and audio-reactive winter visualization running natively in the browser with zero external libraries or… · [source](https://github.com/nsxstudio/snowman-in-code)
+- [Mercurio Interact](https://vibecruiser.com/v/g-leao--mercurio-interact?ref=picks) - Uma experiência digital sobre matéria, movimento e interação. Cinco experimentos em uma única página, guiados pelo scroll. Mercúrio é um… · [source](https://github.com/G-Leao/Mercurio-Interact)
 - [snake game](https://vibecruiser.com/v/atharva2565-glitch--snake-game?ref=picks) - A polished browser snake game in vanilla JavaScript (canvas) — levels that speed up, time-limited golden bonus food, a persistent… · [source](https://github.com/Atharva2565-glitch/snake-game)
 - [fluid paint](https://vibecruiser.com/v/rnsnwk-afk--fluid-paint?ref=picks) - Краски текут и смешиваются за пальцем, как настоящие. Три режима. «Свет» горит на тёмном, «Краска» мешается на бумаге, «Мрамор» повторяет… · [source](https://github.com/rnsnwk-afk/fluid-paint)
 - [tetris game](https://vibecruiser.com/v/rnsnwk-afk--tetris-game?ref=picks) - Тетрис с тенью фигуры, запасом и плавными анимациями. Палец\: тап крутит фигуру, движение вбок двигает, рывок вниз бросает. Клавиатура… · [source](https://github.com/rnsnwk-afk/tetris-game)
@@ -1150,10 +1154,8 @@ Projects that lean on CSS, the language that styles web pages, for more than sty
 - [SplitStream](https://vibecruiser.com/v/aashish1206--splitstream?ref=picks) - A 3-lane endless highway dodging game built with vanilla HTML5 Canvas, CSS, and JavaScript. Smooth 3-lane steering with keyboard and touch… · [source](https://github.com/Aashish1206/SplitStream)
 - [Neon Rush](https://vibecruiser.com/v/garima5919--neon-rush?ref=picks) - \\A Futuristic 2D Arcade Racing Experience\\ \\ Built with HTML5, CSS3 and JavaScript \\ Neon Rush is a browser-based 2D arcade racing game… · [source](https://github.com/Garima5919/Neon-Rush)
 - [Zhirastia](https://vibecruiser.com/v/ktotolis--zhirastia?ref=picks) - Интерактивный стол пограничного контроля вымышленной страны Жирастии. На столе лежит паспорт-книжка\: его можно таскать, бросать… · [source](https://github.com/KtoToLis/Zhirastia) ⭐ 1
-- [lastlight fps](https://vibecruiser.com/v/37fxm--lastlight-fps?ref=picks) - 最后一人，才是胜者。一款打开浏览器就能直接玩的单机战术竞技 FPS Demo。 LASTLIGHT · 暮光行动 是一个受战术竞技 / 大逃杀玩法启发的原创网页 FPS 试玩版。它没有使用 PUBG 的任何模型、贴图、音频或商标素材：整座暮光岛、角色、武器、界面、纹理和音效都由… · [source](https://github.com/37fxm/lastlight-fps)
-- [new year](https://vibecruiser.com/v/zhangtianyuan120220--new-year?ref=picks) - 一场写给 2027 的沉浸式新年盛典 当零点的光越过旧岁，我们想把一整片星空送给你。 「光启新元」以深空为幕、香槟金为笔，把祝福写成一场九章星穹盛典——推门而入，是 WebGL 极光与 3D 星轨托起的… · [source](https://github.com/zhangtianyuan120220/new-year)
 
-[See all 624 on VibeCruiser →](https://vibecruiser.com/t/css?ref=picks)
+[See all 625 on VibeCruiser →](https://vibecruiser.com/t/css?ref=picks)
 
 ## Single file games
 
@@ -1167,21 +1169,22 @@ Each of these is one HTML file: a first-person shooter, an ink-wash landscape yo
 - [hatchabit](https://vibecruiser.com/v/fannno--hatchabit?ref=picks) - Hatchabit 是一款以電子寵物養成為核心的互動式 Web App。玩家會從神秘蛋中遇見自己的第一隻「小 Bit」，透過餵食、摸摸、戳戳、洗澡、睡眠與小遊戲陪伴牠成長，也可以收集不同種類的小 Bit、佈置房間、收藏紀念品，或在忙碌時請保母協助照顧。 本專案以 Vibe… · [source](https://github.com/Fannno/hatchabit)
 - [v gallery](https://vibecruiser.com/v/lexbayart--v-gallery?ref=picks) - A 3D corridor of colored cards bent into a V — you scroll through it, hover brings a card to the front, and a click drops a new card into… · [source](https://github.com/lexbayart/v-gallery)
 - [mchess](https://vibecruiser.com/v/vafran--mchess?ref=picks) - A complete, single-file chess game built for children learning to play. No installation. No internet. No accounts. Open the .html file in… · [source](https://github.com/vafran/mchess)
-- [karp](https://vibecruiser.com/v/nonahex-4--karp?ref=picks) - Gra przeglądarkowa o karpiu, który ma cztery dni, żeby dostać imię, zanim zrobią z niego obiad. Widok z dna wanny. Domownicy nachylają się… · [source](https://github.com/Nonahex-4/karp)
-- [dosc](https://vibecruiser.com/v/nonahex-4--dosc?ref=picks) - Gra przeglądarkowa w jednym pliku HTML. Ludzik chce wcisnąć Alt i F4, żeby zamknąć okno gry, a gracz mu w tym przeszkadza. Na koniec okno… · [source](https://github.com/Nonahex-4/dosc)
-- [painter](https://vibecruiser.com/v/nonahex-4--painter?ref=picks) - Gra przeglądarkowa\: biały pokój, kukła malarska i czerwona farba z symulacją cieczy. Ragdoll, którym rzuca się o ściany i maluje. Symulacja… · [source](https://github.com/Nonahex-4/painter)
-- [christmas tree](https://vibecruiser.com/v/aioneuw--christmas-tree?ref=picks) - 单文件 WebGL2 3D 粒子圣诞树 · 零外部依赖 · 实时合成《平安夜》 A single-file WebGL2 particle Christmas tree with synthesized Silent Night. 点击画面中央的 3D… · [source](https://github.com/aioneuw/christmas-tree)
-- [have a nice day](https://vibecruiser.com/v/nonahex-4--have-a-nice-day?ref=picks) - A satirical simulator of being nice. You set your face with a crank and choose your own answers, and people remember them. A crank for your… · [source](https://github.com/Nonahex-4/have-a-nice-day)
-- [golden goat](https://vibecruiser.com/v/cb2206--golden-goat?ref=picks) - 🎨 Game designed by Leonidas (10 years old). A 3D goat simulator for the browser. There are two versions, and you can play both. Pick a… · [source](https://github.com/cb2206/golden-goat)
-- [hyperform](https://vibecruiser.com/v/sathwikio--hyperform?ref=picks) - A fractal that scores its own soundtrack, then reacts to every note. One HTML file. Zero dependencies. No meshes, no samples, no build… · [source](https://github.com/sathwikio/hyperform)
+- [volume shader BM](https://vibecruiser.com/v/akif-ozkan--volume-shader-bm?ref=picks) - Single HTML file — zero dependencies, instant startup, works offline. Distance-estimator sphere tracing — faster and sharper than… · [source](https://github.com/akif-ozkan/volume-shader-BM) ⭐ 1
+- [Holographic Card](https://vibecruiser.com/v/raymondbuilt--holographic-card?ref=picks) - Zero-build WebGL studio for turning split artwork into interactive 2.5D holographic parallax cards—built for trading cards (TCG), Tarot… · [source](https://github.com/Raymondbuilt/Holographic-Card)
+- [HBD](https://vibecruiser.com/v/nerva0--hbd?ref=picks) - Проект в разработке\: версии 0.x — тестовые. Основной (стабильной) версии и основного сайта пока нет. Тестовый сайт обновляется… · [source](https://github.com/nerva0/HBD)
+- [HBD](https://vibecruiser.com/v/kirill-richard--hbd?ref=picks) - Проект в разработке\: версии 0.x — тестовые. Основной (стабильной) версии и основного сайта пока нет. Тестовый сайт обновляется… · [source](https://github.com/Kirill-Richard/HBD)
+- [ASCIIChristmasTree](https://vibecruiser.com/v/kilva--asciichristmastree?ref=picks) - Turn 2026 into a living ASCII Christmas tree. One HTML file. No install, no account, no image uploads. ▶ Live demo · 简体中文 Open the live… · [source](https://github.com/KIlVA/ASCIIChristmasTree)
+- [longshadow](https://vibecruiser.com/v/ggdance--longshadow?ref=picks) - The sun moves. Your towers stay put. Play in the browser · Download the single HTML file Place towers so their shadows cool the embers… · [source](https://github.com/ggdance/longshadow)
+- [greybreak](https://vibecruiser.com/v/alexmakesitrun--greybreak?ref=picks) - Scout a route through an occupied coastal town, cut the lights, and slip away. Or hold your ground as the tide opens a new route for the… · [source](https://github.com/AlexMakesItRun/greybreak)
 
-[See all 326 on VibeCruiser →](https://vibecruiser.com/t/single-file?ref=picks)
+[See all 337 on VibeCruiser →](https://vibecruiser.com/t/single-file?ref=picks)
 
 ## GSAP demos
 
 GSAP is a JavaScript animation library, and the projects on this stop are the ones built to move: scroll-driven 3D stories, cinematic fan sites, a pipe-connection game that won a Three.js challenge, a paper that peels.
 
 - [v gallery](https://vibecruiser.com/v/lexbayart--v-gallery?ref=picks) - A 3D corridor of colored cards bent into a V — you scroll through it, hover brings a card to the front, and a click drops a new card into… · [source](https://github.com/lexbayart/v-gallery)
+- [automatic watch](https://vibecruiser.com/v/m-jawa-d--automatic-watch?ref=picks) - A mechanical watch in 3D that runs in the browser and keeps real time. It has 116 separate parts, all modelled in code. You can wind it… · [source](https://github.com/m-Jawa-d/automatic-watch)
 - [poetica](https://vibecruiser.com/v/pizarradas--poetica?ref=picks) - Una máquina que convierte ruido en poesía. Las letras caen en una tolva, se filtran, se funden como metal precioso y acaban en un cofre. Al… · [source](https://github.com/Pizarradas/poetica)
 - [odd sphere](https://vibecruiser.com/v/shahid0219--odd-sphere?ref=picks) - A small floating world where gravity is a choice. Explore it, wake its door. ODDSPHERE is an original browser-based 3D exploration game… · [source](https://github.com/shahid0219/odd-sphere)
 - [lost signal 404](https://vibecruiser.com/v/irina-grigoreva--lost-signal-404?ref=picks) - A volumetric particle 404 that reconstructs itself, wired into a routed data grid. A volumetric particle 404 that reconstructs itself and… · [source](https://github.com/irina-grigoreva/lost-signal-404)
@@ -1195,9 +1198,8 @@ GSAP is a JavaScript animation library, and the projects on this stop are the on
 - [concept sites](https://vibecruiser.com/v/mikachamp--concept-sites?ref=picks) - Unofficial website concepts for small businesses, by Mika Williamson. Work in progress. Still changing, and not yet signed off by the… · [source](https://github.com/mikachamp/concept-sites)
 - [Odyssey](https://vibecruiser.com/v/amritanshu-nirjhar--odyssey?ref=picks) - Beyond the pale blue dot. A scroll-driven 3D journey from Earth to the event horizon of Sagittarius A\*. Your scrollbar is the throttle. One… · [source](https://github.com/Amritanshu-nirjhar/Odyssey) ⭐ 1
 - [apexmotion](https://vibecruiser.com/v/enterpc-core--apexmotion?ref=picks) - ApexMotion спроектирован как исчерпывающий визуальный полигон и архитектурная среда для глубокого исследования веб-анимаций, графических… · [source](https://github.com/EnterPC-Core/apexmotion)
-- [threejs gallery](https://vibecruiser.com/v/michael-gilbertson--threejs-gallery?ref=picks) - A gallery of interactive Three.js scenes, from lighting and physics lessons to creative experiments. Basic Cube\: a rotating cube with orbit… · [source](https://github.com/michael-gilbertson/threejs-gallery)
 
-[See all 121 on VibeCruiser →](https://vibecruiser.com/t/gsap?ref=picks)
+[See all 122 on VibeCruiser →](https://vibecruiser.com/t/gsap?ref=picks)
 
 ## Pixel art
 
@@ -1209,17 +1211,17 @@ Pixel art is drawing on a grid you can see: every square placed on purpose, a sm
 - [forest action rpg](https://vibecruiser.com/v/jaden1217--forest-action-rpg?ref=picks) - 브라우저에서 바로 하는 도트 액션 RPG. 그림·효과음·음악을 모두 코드로 만들었다 — 이미지·소리 파일이 하나도 없다. 설치 없이 PC 브라우저에서 (크롬·엣지 권장) · 키보드 + 마우스 · 진행은 브라우저에 5초마다 자동 저장 2026년 9월… · [source](https://github.com/jaden1217/forest-action-rpg)
 - [stack attack](https://vibecruiser.com/v/ilyasyoy--stack-attack?ref=picks) - Play Stack Attack in your browser. An original 2D arcade game built with Godot 4.7.2 + GDScript for Android and Web. Two crane claws travel… · [source](https://github.com/IlyasYOY/stack-attack) ⭐ 1
 - [Git World](https://vibecruiser.com/v/ashusriwastav07--git-world?ref=picks) - A 3D Minecraft-style city where every GitHub developer becomes a building. The more you code, the taller your building grows. Explore… · [source](https://github.com/AshuSriwastav07/Git-World) ⭐ 2
+- [nine lives home](https://vibecruiser.com/v/starknightt--nine-lives-home?ref=picks) - A family moves house. The cat is asleep in the last cardboard box, and the box falls off the truck. A small round orange cat crosses a… · [source](https://github.com/StarKnightt/nine-lives-home) ⭐ 2
 - [ramon tale](https://vibecruiser.com/v/ramon-tale--ramon-tale?ref=picks) - رامون طالع (Ramon Tale) بنیان‌گذار Ramontale.com (مدرسه رامون طالع)، فعال حوزه کسب‌وکارهای دیجیتال و مدرس مهارت‌های کاربردی در دنیای هوش… · [source](https://github.com/ramon-tale/ramon-tale)
 - [summer rewritten](https://vibecruiser.com/v/cryptowluha--summer-rewritten?ref=picks) - A tiny pixel-art visual novel that remembers you. Made with Claude Code. Plays in your browser. Desktop and mobile (landscape). About 10… · [source](https://github.com/cryptowluha/summer-rewritten)
 - [christmas tree simulator](https://vibecruiser.com/v/oknatalia--christmas-tree-simulator?ref=picks) - Jogo de navegador em pixel art\: escolha a sala, a árvore, os enfeites, o topo, o pisca-pisca e os extras, acenda as luzes e descubra o… · [source](https://github.com/oknatalia/christmas-tree-simulator)
 - [hatchabit](https://vibecruiser.com/v/fannno--hatchabit?ref=picks) - Hatchabit 是一款以電子寵物養成為核心的互動式 Web App。玩家會從神秘蛋中遇見自己的第一隻「小 Bit」，透過餵食、摸摸、戳戳、洗澡、睡眠與小遊戲陪伴牠成長，也可以收集不同種類的小 Bit、佈置房間、收藏紀念品，或在忙碌時請保母協助照顧。 本專案以 Vibe… · [source](https://github.com/Fannno/hatchabit)
 - [rps rivals](https://vibecruiser.com/v/robinneefs--rps-rivals?ref=picks) - Coded on only the purest of vibes. Free · No install · Desktop and phone vs the CPU, or vs a friend online with a 4-letter room code RPS… · [source](https://github.com/robinneefs/rps-rivals)
-- [Mythborne](https://vibecruiser.com/v/seiya058904--mythborne?ref=picks) - 《洪荒神话 · 封神录》 — V2 Flagship Edition 32 deities. 24 four-tier treasures. 44 pixel battle props. Zero runtime frameworks. A pixel-art tactical… · [source](https://github.com/seiya058904/Mythborne) ⭐ 1
-- [hushbell game](https://vibecruiser.com/v/nyawra--hushbell-game?ref=picks) - A precision platformer about a small cat called Hana and a much bigger one who would like to stay asleep. Three stages, made in PICO-8… · [source](https://github.com/nyawra/hushbell-game)
-- [2d climbable surface lab](https://vibecruiser.com/v/kumi0708--2d-climbable-surface-lab?ref=picks) - 登れる壁と登れない壁を、プレイヤーはどう見分けるのか。つた、ペイント、削れたホールド、山羊、光、視線の6つの手がかりを頼りに山頂を目指す、ドット絵のクライミングアクションです。手がかりは、遊びながら1つずつ消せます。 題材は、SpriteCook の記事 Show… · [source](https://github.com/kumi0708/2d-climbable-surface-lab)
-- [signal harbor](https://vibecruiser.com/v/munsik--signal-harbor?ref=picks) - A ferry has broken up on the reef. Steer toward the orange rafts, answer calls from the harbor and get the crew back before the wave… · [source](https://github.com/Munsik/signal-harbor)
+- [ghoststep](https://vibecruiser.com/v/ashish221singh--ghoststep?ref=picks) - The agents stole every thought but one. Can you remember the way out? Play GHOSTSTEP in your browser Memorize the red traps before they… · [source](https://github.com/ashish221singh/ghoststep)
+- [afterbloom](https://vibecruiser.com/v/or13--afterbloom?ref=picks) - Drive a recovery robot (v1) · Watch the original colony (v0) A robot wakes up on a bleak, derelict ocean island. Empty stores. Wreckage… · [source](https://github.com/OR13/afterbloom)
+- [splat tidepool](https://vibecruiser.com/v/zouyichen2002-droid--splat-tidepool?ref=picks) - 一整条能走的像素海岸。潮水会自己涨落；退下去以后，沿着岸边走，蹲下来伸手碰一碰：海葵缩成一团，沙钱从沙里站起来，石柱敲得出旋律，桥头的蟹笼可以拉上来看看里面有什么。看到的事会写进手记，一共 42 条。 五个地方连在一起，可以一直走过去，也可以点屏幕上方的地名直接到。… · [source](https://github.com/zouyichen2002-droid/splat-tidepool)
 
-[See all 581 on VibeCruiser →](https://vibecruiser.com/t/pixel-art?ref=picks)
+[See all 586 on VibeCruiser →](https://vibecruiser.com/t/pixel-art?ref=picks)
 
 ## Cellular automata games
 
@@ -1285,17 +1287,17 @@ Phaser is a free, open-source framework for making 2D games that run in the brow
 - [plane war](https://vibecruiser.com/v/goddonebianu--plane-war?ref=picks) - Six waves, four enemy archetypes — straight divers, sine swayers, tanky aimed-shot gunners and kamikaze divers, spawned in line, vee, sides… · [source](https://github.com/GoddoNebianU/plane-war)
 - [ashen vigil](https://vibecruiser.com/v/ismailatilla--ashen-vigil?ref=picks) - Top-down action roguelite in a kingdom sealed mid-eclipse. Carry the last ember down the ash strata — or let the world stay hushed. Design… · [source](https://github.com/ismailatilla/ashen-vigil)
 
-[See all 372 on VibeCruiser →](https://vibecruiser.com/t/phaser?ref=picks)
+[See all 376 on VibeCruiser →](https://vibecruiser.com/t/phaser?ref=picks)
 
 ## PixiJS games
 
 PixiJS is a fast 2D renderer for the web: it puts thousands of sprites on screen with the GPU and leaves the rest of the game to you.
 
 - [tiny garden](https://vibecruiser.com/v/afiapreety--tiny-garden?ref=picks) - A cozy, one-screen browser game about helping a tiny potted plant reach full bloom. Catch falling water and sunlight, dodge hungry bugs… · [source](https://github.com/afiapreety/tiny-garden)
+- [roche limit](https://vibecruiser.com/v/lukecele--roche-limit?ref=picks) - Fast-paced HTML5 galactic asteroid survival arcade game built with PixiJS 8, Rapier2D (WASM), GSAP, and TypeScript + Vite. Absorb smaller… · [source](https://github.com/Lukecele/roche-limit)
 - [arcane archer](https://vibecruiser.com/v/ahmaddinkaa--arcane-archer?ref=picks) - A fantasy HTML5 archery game featuring ballistic physics, cinematic slow-motion shots, particle effects, and responsive gameplay. Explore… · [source](https://github.com/AhmadDinkaa/arcane-archer)
 - [edp rts](https://vibecruiser.com/v/ata-warsaw--edp-rts?ref=picks) - A real-time strategy game you play in the browser. Build a village, raise an army, and burn every enemy building to the ground. No install… · [source](https://github.com/ATA-Warsaw/edp-rts)
 - [PaperDimension3D](https://vibecruiser.com/v/halilogia--paperdimension3d?ref=picks) - A 2.5D diorama platformer\: a real 3D perspective world (blocks, ramps, floating islands, dynamic lights, shadows, fog) populated by 2D… · [source](https://github.com/halilogia/PaperDimension3D)
-- [rockfall](https://vibecruiser.com/v/alaric-visi--rockfall?ref=picks) - A boulder-and-diamond cave puzzler for the browser, in the spirit of the 8-bit classics such as Boulder Dash and Repton. Dig through the… · [source](https://github.com/alaric-visi/rockfall)
 - [edp rts](https://vibecruiser.com/v/pbrudny--edp-rts?ref=picks) - A real-time strategy game you play in the browser. Build a village, raise an army, and burn every enemy building to the ground. No install… · [source](https://github.com/pbrudny/edp-rts)
 - [dead pixels](https://vibecruiser.com/v/darangonaut--dead-pixels?ref=picks) - Pixel art zombie strieľačka zhora pre prehliadač, inšpirovaná hrou Dead Nation. Mesto padlo, je noc a zostala ti baterka. Kužeľ svetla vrhá… · [source](https://github.com/darangonaut/dead-pixels)
 - [miximos play](https://vibecruiser.com/v/christophbarton1--miximos-play?ref=picks) - ▶ Play now in your browser\: free, no download, works on phone and desktop. Start with fire, water, air and earth. Drag two elements onto… · [source](https://github.com/ChristophBarton1/miximos-play)
@@ -1317,6 +1319,8 @@ Snake is the one where you steer a line around the screen, eat what appears and 
 - [snake 3d](https://vibecruiser.com/v/ridwantamami--snake-3d?ref=picks) - Game Snake 3D berbasis Three.js dengan karakter ular hijau-kuning sesuai gambar referensi. Kontrol arah mengikuti kamera\: W / panah atas… · [source](https://github.com/ridwantamami/snake-3d)
 - [classic snake v2](https://vibecruiser.com/v/sartaj1995--classic-snake-v2?ref=picks) - A modernized, retro-inspired take on the classic arcade Snake game. Built entirely using vanilla web technologies, this version introduces… · [source](https://github.com/sartaj1995/classic_snake__v2) ⭐ 1
 - [cost snake](https://vibecruiser.com/v/vv8446931264-max--cost-snake?ref=picks) - Snake, but the snake is your cloud bill, and every item on the board teaches a real way companies save money on cloud and AI. The game… · [source](https://github.com/vv8446931264-max/cost-snake)
+- [ilon oyini](https://vibecruiser.com/v/abduaziz2004--ilon-oyini?ref=picks) - Klassik ilon o'yini, brauzerda ishlaydi. Sof JavaScript va Canvas, kutubxonalarsiz. 8 ta daraja\: har birining o'z devorlari va tezligi bor… · [source](https://github.com/Abduaziz2004/ilon-oyini) ⭐ 1
+- [glowtail](https://vibecruiser.com/v/ibtesam-haider-06--glowtail?ref=picks) - Guide a glowworm through a night garden. Catch fireflies, grow longer, and don't crash into the walls or yourself. It follows the steps of… · [source](https://github.com/ibtesam-haider-06/glowtail)
 - [coil](https://vibecruiser.com/v/adhityan924--coil?ref=picks) - Can a snake learn to play using just 216 numbers? I built a small reinforcement learning experiment where you can stop the game and inspect… · [source](https://github.com/adhityan924/coil)
 - [snake game python](https://vibecruiser.com/v/deuvarney--snake-game-python?ref=picks) - A classic Snake game built with pygame-ce. Steer the snake around a grid, eat the food to grow, and avoid the walls and your own body. Fill… · [source](https://github.com/deuvarney/snake_game_python)
 - [snake game](https://vibecruiser.com/v/atharva2565-glitch--snake-game?ref=picks) - A polished browser snake game in vanilla JavaScript (canvas) — levels that speed up, time-limited golden bonus food, a persistent… · [source](https://github.com/Atharva2565-glitch/snake-game)
@@ -1326,10 +1330,8 @@ Snake is the one where you steer a line around the screen, eat what appears and 
 - [uroboros](https://vibecruiser.com/v/nonahex-4--uroboros?ref=picks) - Przeglądarkowa gra zręcznościowa o wężu, który utrzymuje się przy życiu, zjadając własny ogon. Napisana w czystym JavaScripcie, bez… · [source](https://github.com/Nonahex-4/uroboros) ⭐ 1
 - [neonsnake](https://vibecruiser.com/v/s4meterturk--neonsnake?ref=picks) - A high-fidelity, cyberpunk-themed Snake game built with vanilla JavaScript. Designed for a premium arcade experience with neon aesthetics… · [source](https://github.com/s4meterturk/neonsnake)
 - [echo serpent](https://vibecruiser.com/v/n1k1tha-dotcom--echo-serpent?ref=picks) - A neon snake arcade game in the browser. You are a glowing serpent on a synthwave grid\: eat light, chain combos, close loops around… · [source](https://github.com/n1k1tHa-dotcom/echo_serpent)
-- [neon snake](https://vibecruiser.com/v/sadaqahmed--neon-snake?ref=picks) - A complete arcade game in one HTML file. No dependencies, no build step, no framework. Works on a phone and on a desktop. There is nothing… · [source](https://github.com/sadaqahmed/neon-snake)
-- [snake game](https://vibecruiser.com/v/lucaspinheirogit--snake-game?ref=picks) - Snake on an old-school candy-bar phone, in a homepage straight out of 1999. Built with p5.js. Eat the dots to grow and score. The battery… · [source](https://github.com/lucaspinheirogit/snake-game)
 
-[See all 404 on VibeCruiser →](https://vibecruiser.com/t/snake?ref=picks)
+[See all 408 on VibeCruiser →](https://vibecruiser.com/t/snake?ref=picks)
 
 ## Tetris games
 
@@ -1351,7 +1353,7 @@ Falling blocks, four squares each: turn them, slide them and clear a line every 
 - [tetris BareMetal](https://vibecruiser.com/v/alexanderibyt--tetris-baremetal?ref=picks) - A complete Tetris game written in ibyt, small enough to fit in a 12 KB boot image. It runs on bare metal\: boot a PC from a USB stick (or… · [source](https://github.com/AlexanderIbyt/tetris-BareMetal)
 - [tetralith](https://vibecruiser.com/v/lumiocraft--tetralith?ref=picks) - Falling-block puzzle with the modern guideline rules, in one small browser page. No install, no ads, no account, no dependencies. The GIF… · [source](https://github.com/lumiocraft/tetralith)
 
-[See all 199 on VibeCruiser →](https://vibecruiser.com/t/tetris?ref=picks)
+[See all 200 on VibeCruiser →](https://vibecruiser.com/t/tetris?ref=picks)
 
 ## Pong games
 
@@ -1359,7 +1361,6 @@ Pong is the oldest trick in the arcade: two paddles, one ball, keep it in play.
 
 - [bot pong](https://vibecruiser.com/v/finnbots--bot-pong?ref=picks) - Bot Pong\: A paddle duel against Cam — first to 11 wins. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/bot-pong)
 - [ping pong](https://vibecruiser.com/v/snaehath--ping-pong?ref=picks) - A neon-style ping pong game built with plain HTML, CSS and JavaScript on the Canvas API. No libraries, no build step. You play the left… · [source](https://github.com/Snaehath/ping-pong)
-- [ArcadeGames](https://vibecruiser.com/v/kamolia00--arcadegames?ref=picks) - A collection of classic arcade games built with C++ and raylib. Includes Tic-Tac-Toe (XO), Connect 4, Snake, Pong, and Tetris — each… · [source](https://github.com/Kamolia00/ArcadeGames) ⭐ 6
 - [hyper ping pong](https://vibecruiser.com/v/danjitosaka--hyper-ping-pong?ref=picks) - High-speed 3D procedural table tennis in a single HTML file — 600Hz Magnus spin physics, procedural PBR arena, and real-time Web Audio… · [source](https://github.com/danjitosaka/hyper-ping-pong)
 - [tenis](https://vibecruiser.com/v/ibasterisk--tenis?ref=picks) - 🇸🇰 Slovenčina | 🇬🇧 English Retro arkádová webová hra inšpirovaná klasickým PONGom. Klikni na zelené tlačidlo Code. Pre nastavenie IP… · [source](https://github.com/ibasterisk/tenis)
 - [Ping Pong Game](https://vibecruiser.com/v/furqanzubair209-cell--ping-pong-game?ref=picks) - PONG AI is a modern Ping Pong game built using HTML5 Canvas, CSS, and JavaScript, featuring a futuristic neon-themed UI and smooth gameplay… · [source](https://github.com/furqanzubair209-cell/Ping-Pong-Game) ⭐ 2
@@ -1372,14 +1373,16 @@ Pong is the oldest trick in the arcade: two paddles, one ball, keep it in play.
 - [pong](https://vibecruiser.com/v/fracabu--pong?ref=picks) - pong game · [source](https://github.com/fracabu/pong) ⭐ 1
 - [pong.az](https://vibecruiser.com/v/goshgarhasanov--pong-az?ref=picks) - Pong.az is a modern, neon-styled reimagining of the arcade classic, built with pure HTML, CSS and vanilla JavaScript — no frameworks, no… · [source](https://github.com/goshgarhasanov/pong.az)
 - [pong](https://vibecruiser.com/v/vaporjawn--pong?ref=picks) - A modern, feature-rich implementation of the classic Pong game written in Rust using the macroquad game engine. This project showcases… · [source](https://github.com/Vaporjawn/pong)
+- [classic pong game](https://vibecruiser.com/v/theghostpacket--classic-pong-game?ref=picks) - An authentic recreation of the classic 1972 Pong arcade game with modern web technologies and retro CRT aesthetics. Experience the… · [source](https://github.com/TheGhostPacket/classic-pong-game)
 
-[See all 120 on VibeCruiser →](https://vibecruiser.com/t/pong?ref=picks)
+[See all 119 on VibeCruiser →](https://vibecruiser.com/t/pong?ref=picks)
 
 ## Breakout games
 
 Breakout hands you a paddle, a ball and a wall of bricks to smash one bounce at a time; Arkanoid and brick breakers are the same idea with more power-ups.
 
 - [game box](https://vibecruiser.com/v/akm771--game-box?ref=picks) - HTML5 小游戏合集：贪吃蛇 / 2048 / 打砖块 / 俄罗斯方块，浏览器打开即玩 · [source](https://github.com/AKM771/game-box)
+- [breakout 3d webgl](https://vibecruiser.com/v/fadhlillah2--breakout-3d-webgl?ref=picks) - A 3D brick breaker rendered by a small hand-written WebGL2 pipeline. No engine, no framework, no runtime dependencies — plain ES modules… · [source](https://github.com/fadhlillah2/breakout-3d-webgl)
 - [contribrick](https://vibecruiser.com/v/madhukoseke--contribrick?ref=picks) - A retro arcade brick breaker where the bricks are your GitHub contribution graph. Enter any username, and every year of their history… · [source](https://github.com/madhukoseke/contribrick)
 - [block breaker](https://vibecruiser.com/v/evilryo0309--block-breaker?ref=picks) - A 2018 Unity practice game, remade in 2026 as a browser game\: four levels of bricks in rings, touch controls, and a look of its own. 2018… · [source](https://github.com/evilryo0309/block-breaker) ⭐ 3
 - [Frost Breaker](https://vibecruiser.com/v/z41n0--frost-breaker?ref=picks) - A pixel-art brick breaker through a frozen valley. Ten levels. Five lives. Guarded lava bricks that add ten seconds of fire. Play online… · [source](https://github.com/Z41N0/Frost-Breaker)
@@ -1393,7 +1396,6 @@ Breakout hands you a paddle, a ball and a wall of bricks to smash one bounce at 
 - [neon breaker](https://vibecruiser.com/v/ucas-yangxb--neon-breaker?ref=picks) - Neon Breaker is a zero-dependency browser Breakout game built with native HTML, CSS, and JavaScript. It features custom collision physics… · [source](https://github.com/UCAS-yangxb/neon-breaker) ⭐ 1
 - [m5stick dxball](https://vibecruiser.com/v/jessiwzx--m5stick-dxball?ref=picks) - 把 Forge 上那个 three.js 打砖块（\*Brick breaker\*）改造成 DX-Ball 式玩法： 20 列棋盘、11 种砖块、13 种道具（球有大小/分裂/穿透/火球，挡板 5 档长度）、 30 个内置关卡（3… · [source](https://github.com/jessiwzx/m5stick-dxball)
 - [classic arcade](https://vibecruiser.com/v/mcampilho--classic-arcade?ref=picks) - 18 original games inspired by the classics of the 70s, 80s and 90s, made with Godot 4.7 (GDScript), with builds for Windows, Linux and… · [source](https://github.com/mcampilho/classic-arcade)
-- [neon breaker](https://vibecruiser.com/v/guozihan851-sys--neon-breaker?ref=picks) - 霓虹突围 NEON BREAKER —— 零依赖纯前端打砖块街机小游戏 · [source](https://github.com/guozihan851-sys/neon-breaker)
 
 [See all 122 on VibeCruiser →](https://vibecruiser.com/t/breakout?ref=picks)
 
@@ -1404,7 +1406,6 @@ Tap to flap, fall when you stop, and squeeze through the gaps for as long as you
 - [clone wars](https://vibecruiser.com/v/whynobro--clone-wars?ref=picks) - Getting Over it Flap is a one-screen browser game in the style of Flappy Bird, inspired by the "Getting Over It" climbing vibe. You steer a… · [source](https://github.com/whynobro/clone-wars)
 - [flappy bird ultra](https://vibecruiser.com/v/aryribeiro--flappy-bird-ultra?ref=picks) - Flappy Bird com tiro\: voe pelos canos, atire nos inimigos com ESPAÇO, compre armas no meio do voo (sem pausa) e entre no ranking Top 10… · [source](https://github.com/aryribeiro/flappy-bird-ultra)
 - [flappy dactyl neuroevolution](https://vibecruiser.com/v/filippintaric--flappy-dactyl-neuroevolution?ref=picks) - A Flappy Bird-style game in Python, and a small neural network that learned to play it through neuroevolution. The network, the training… · [source](https://github.com/filippintaric/flappy-dactyl-neuroevolution) ⭐ 1
-- [flappy dactyl neuroevolution](https://vibecruiser.com/v/filippintaricc-sketch--flappy-dactyl-neuroevolution?ref=picks) - A Flappy Bird-style game in Python, and a small neural network that learned to play it through neuroevolution. The network, the training… · [source](https://github.com/filippintaricc-sketch/flappy-dactyl-neuroevolution)
 - [punpun arcade](https://vibecruiser.com/v/hicojuxy--punpun-arcade?ref=picks) - Three.js 全 3D 盲盒潮玩风双模式休闲街机游戏：以真猫「胖胖 (punpunmaau)」为建模原型，支持「飞天大胖胖 3D」与「胖胖大跑酷 3D」，手机与电脑全屏即点即玩！ 🐱 精雕 3D 盲盒潮玩「胖胖猫」骨骼角色：定制 UV 奶油橘虎斑 + 倒 V… · [source](https://github.com/hicojuxy/punpun-arcade)
 - [Flappy Bird Game](https://vibecruiser.com/v/ali-amir-code--flappy-bird-game?ref=picks) - Simple implementation of flappy bird game written in HTML, CSS, JavaScript and Canvas API. · [source](https://github.com/Ali-Amir-code/Flappy-Bird-Game)
 - [flappy bird hybrid game](https://vibecruiser.com/v/makhailya--flappy-bird-hybrid-game?ref=picks) - Яркая мультяшная 2D-браузерная игра\: без внешних библиотек, картинок и шрифтов — вся графика рисуется процедурно на Canvas, звук… · [source](https://github.com/makhailya/flappy-bird-hybrid-game)
@@ -1416,8 +1417,9 @@ Tap to flap, fall when you stop, and squeeze through the gaps for as long as you
 - [neon bird](https://vibecruiser.com/v/sabir-cell--neon-bird?ref=picks) - A neon-drenched, one-button arcade flyer built with vanilla JavaScript and Canvas 2D. Tap, click, or press Space to flap. Thread the bird… · [source](https://github.com/sabir-cell/neon-bird)
 - [FlappyWings](https://vibecruiser.com/v/mechtafork--flappywings?ref=picks) - ▶ Play online → · Русская версия этого файла Code, tests and docs are written by Claude (Anthropic) in Claude Code. Ideas, testing and… · [source](https://github.com/MechtaFork/FlappyWings)
 - [paper glider](https://vibecruiser.com/v/prithak077--paper-glider?ref=picks) - A one-button game in the style of Flappy Bird. Keep a paper plane in the air and fly it through the gaps between the columns. Tap, click or… · [source](https://github.com/Prithak077/paper-glider)
+- [Flappy Bird Bot](https://vibecruiser.com/v/ichidera--flappy-bird-bot?ref=picks) - A Python bot that plays flappybird.io on its own. It plans every flap with a simulation that matches the game's own physics step for step… · [source](https://github.com/ichidera/Flappy-Bird-Bot)
 
-[See all 167 on VibeCruiser →](https://vibecruiser.com/t/flappy-bird?ref=picks)
+[See all 166 on VibeCruiser →](https://vibecruiser.com/t/flappy-bird?ref=picks)
 
 ## Minesweeper games
 
@@ -1490,6 +1492,7 @@ Space Invaders sends rows of aliens marching down the screen while you slide alo
 Pac-Man is the maze chase: eat every dot, dodge the ghosts, then grab a power pellet and turn the tables.
 
 - [pacman classic](https://vibecruiser.com/v/ehsanhaque--pacman-classic?ref=picks) - A single-file, browser-based 2D top-down maze arcade game in the classic style\: eat all the dots, dodge four ghosts with distinct… · [source](https://github.com/ehsanhaque/pacman-classic)
+- [Pac man](https://vibecruiser.com/v/uyen666--pac-man?ref=picks) - Playable Industrial Retro CRT Endless Survival Pac-Man Built with HTML5 Canvas 2D &amp; Fixed-Timestep Physics 結合復古 CRT… · [source](https://github.com/Uyen666/Pac-man)
 - [arcade game](https://vibecruiser.com/v/nicolas-user15--arcade-game?ref=picks) - A Pac-Man tribute built with HTML5 Canvas and vanilla JavaScript. Five stages, four visual themes, four difficulty levels (including a… · [source](https://github.com/nICOLAS-user15/arcade-game)
 - [pacman js](https://vibecruiser.com/v/suarezsh--pacman-js?ref=picks) - Recreación del clásico Pac-Man con IA de fantasmas, power-ups y laberinto completo. Construido desde cero en HTML5 Canvas — sin librerías… · [source](https://github.com/Suarezsh/pacman-js) ⭐ 1
 - [dead heat](https://vibecruiser.com/v/ivanchux--dead-heat?ref=picks) - Pac-Man donde el laberinto lo cambias tú. Recoges brasas para limpiar el nivel, y esas mismas brasas son tu herramienta\: derriten los muros… · [source](https://github.com/Ivanchux/dead-heat)
@@ -1503,9 +1506,8 @@ Pac-Man is the maze chase: eat every dot, dodge the ghosts, then grab a power pe
 - [pacman](https://vibecruiser.com/v/bborbe--pacman?ref=picks) - Classic arcade Pac-Man game built with vanilla JavaScript. Navigate the maze, eat pellets, avoid ghosts, and rack up points! Play the game… · [source](https://github.com/bborbe/pacman)
 - [pacman search visualizer](https://vibecruiser.com/v/macromaster101--pacman-search-visualizer?ref=picks) - \*\*Watch DFS, BFS, UCS, A\\\* and greedy search think, one node at a time.\*\* Our SE3062 Intelligent Systems search code, running live in your… · [source](https://github.com/MacroMaster101/pacman-search-visualizer)
 - [3DPacMan](https://vibecruiser.com/v/pmm248--3dpacman?ref=picks) - 3D implementation of PAC-MAN used JavaScript and WebGL. Styled with a modern-horror twist. Multiple views available, including an aerial… · [source](https://github.com/pmm248/3DPacMan)
-- [MortyMan](https://vibecruiser.com/v/zegis--mortyman?ref=picks) - Simple pacman clone. This code is provided 'as-is', without any express or implied warranty. In no event will the authors be held liable… · [source](https://github.com/Zegis/MortyMan) ⭐ 3
 
-[See all 57 on VibeCruiser →](https://vibecruiser.com/t/pac-man?ref=picks)
+[See all 58 on VibeCruiser →](https://vibecruiser.com/t/pac-man?ref=picks)
 
 ## Sudoku games
 
@@ -1527,7 +1529,7 @@ Sudoku is a grid of nine-by-nine squares where every row, column and box has to 
 - [sudoku game](https://vibecruiser.com/v/rnsnwk-afk--sudoku-game?ref=picks) - Судоку с заметками, отменой, подсказками и тремя уровнями. У каждого поля ровно одно решение. Заметки сами убираются, когда цифра… · [source](https://github.com/rnsnwk-afk/sudoku-game)
 - [Sudoku](https://vibecruiser.com/v/roharathod--sudoku?ref=picks) - A clean, minimal Sudoku interface with real-time input validation, difficulty levels, and a responsive grid — playable directly in the… · [source](https://github.com/RohaRathod/Sudoku) ⭐ 4
 
-[See all 57 on VibeCruiser →](https://vibecruiser.com/t/sudoku?ref=picks)
+[See all 58 on VibeCruiser →](https://vibecruiser.com/t/sudoku?ref=picks)
 
 ## Chess games
 
@@ -1549,7 +1551,7 @@ Chess on a browser tab: play a computer, a friend at the same keyboard or a stra
 - [3D CHESS](https://vibecruiser.com/v/isbandurahuman-r--3d-chess?ref=picks) - An immersive, Harry Potter–inspired Wizard's Chess game rendered in full 3D inside a vaulted Gothic Cathedral. Watch pieces violently… · [source](https://github.com/ISBANDURAHUMAN-R/3D-CHESS) ⭐ 1
 - [makruk 3d](https://vibecruiser.com/v/somphol--makruk-3d?ref=picks) - หมากรุกไทย 3 มิติ · สถาบันหมากรุกไทยและสตูดิโอผู้เริ่มต้น An interactive, bilingual 3D Makruk (Thai chess) academy built with vanilla… · [source](https://github.com/somphol/makruk-3d)
 
-[See all 65 on VibeCruiser →](https://vibecruiser.com/t/chess?ref=picks)
+[See all 67 on VibeCruiser →](https://vibecruiser.com/t/chess?ref=picks)
 
 ## Tic-tac-toe games
 
@@ -1577,11 +1579,11 @@ Tic-tac-toe is noughts and crosses: three in a row wins, and two careful players
 
 Memory games lay a grid of cards face down: flip two, remember what you saw and clear the board in as few turns as you can.
 
+- [ghoststep](https://vibecruiser.com/v/ashish221singh--ghoststep?ref=picks) - The agents stole every thought but one. Can you remember the way out? Play GHOSTSTEP in your browser Memorize the red traps before they… · [source](https://github.com/ashish221singh/ghoststep)
 - [Zatam to Zim](https://vibecruiser.com/v/faaiz-ali-ahmad--zatam-to-zim?ref=picks) - A browser arcade of educational games that make learning Sanskrit fun. Plus a leaderboard with Firebase Authentication, so players can sign… · [source](https://github.com/Faaiz-Ali-Ahmad/Zatam-to-Zim)
 - [Match the Pairs](https://vibecruiser.com/v/nmickymichael--match-the-pairs?ref=picks) - A lightweight, browser-based memory card game built with HTML5, CSS3, and vanilla JavaScript. Flip cards, find all eight matching emoji… · [source](https://github.com/Nmickymichael/Match-the-Pairs)
 - [kryptex](https://vibecruiser.com/v/kxz0tn--kryptex?ref=picks) - Decode the signal. Make first contact. A portrait, classic-style neon arcade memory game for phones and desktop browsers. A signal is… · [source](https://github.com/kxz0tn/kryptex)
 - [kingdom games](https://vibecruiser.com/v/mynameisyou-cmyk--kingdom-games?ref=picks) - Kingdom Games — Love Snake, 2048 Love Edition, Kingdom Memory Match. Play. Love. Understand. No FEAR in understanding. · [source](https://github.com/mynameisyou-cmyk/kingdom-games)
-- [memory game](https://vibecruiser.com/v/solcat1007--memory-game?ref=picks) - 连击奖励：连续配对累计连击，失配清零；步数、用时、连击分别统计。 最佳记录：按难度分别持久化最少步数、最快用时与最高连击。 翻转动画优化：卡背扫光、配对弹跳、失配红色反馈。 完美通关：步数等于对数时触发专属彩蛋。 专属彩蛋：完美通关解锁「过目不忘」；KONAMI… · [source](https://github.com/solcat1007/memory-game)
 - [Memory Card Game](https://vibecruiser.com/v/itzsumu--memory-card-game?ref=picks) - An interactive memory card game featuring multiple difficulty levels, visual themes, and sound controls. · [source](https://github.com/itzsumu/Memory-Card-Game)
 - [memory match cube](https://vibecruiser.com/v/bryanherger--memory-match-cube?ref=picks) - The classic Memory card matching game set up on the sides of a cube! Click and drag to rotate the cube, click to reveal a card, then try to… · [source](https://github.com/bryanherger/memory-match-cube)
 - [afterimage](https://vibecruiser.com/v/boqibama--afterimage?ref=picks) - Afterimage\: don't blink or you'll miss it. A drawing memory game that works like an eye exam. You get 10 seconds to look at a little doodle… · [source](https://github.com/boqibama/afterimage) ⭐ 1
@@ -1593,7 +1595,7 @@ Memory games lay a grid of cards face down: flip two, remember what you saw and 
 - [FlagMatch](https://vibecruiser.com/v/alexcaranha--flagmatch?ref=picks) - Memory game with country flags built in Phaser.js. Play online or locally with mouse, keyboard, or joystick. · [source](https://github.com/AlexCaranha/FlagMatch) ⭐ 5
 - [memory garden](https://vibecruiser.com/v/srknozdemir--memory-garden?ref=picks) - A card-matching memory game that runs entirely in the browser. Two people can play on the same screen, or one person can play against a… · [source](https://github.com/srknozdemir/memory-garden)
 
-[See all 61 on VibeCruiser →](https://vibecruiser.com/t/memory-game?ref=picks)
+[See all 62 on VibeCruiser →](https://vibecruiser.com/t/memory-game?ref=picks)
 
 ## Maze games
 
@@ -1603,6 +1605,7 @@ Mazes and labyrinths to get lost in: find the exit, outrun something, or just wa
 - [Horror Backrooms Chase](https://vibecruiser.com/v/paulwaltersdev--horror-backrooms-chase?ref=picks) - A first-person, voxel-style rogue-like chase game set in the endless yellow backrooms. You have no weapons. Find a magic wand, hunt down… · [source](https://github.com/PaulWaltersDev/Horror-Backrooms-Chase)
 - [museum treasures](https://vibecruiser.com/v/katherine6741--museum-treasures?ref=picks) - Museum Treasures is a browser-based 3D museum maze game designed for the June 2026 IBL project at St. Stephen's College Preparatory School… · [source](https://github.com/katherine6741/museum-treasures)
 - [pacman classic](https://vibecruiser.com/v/ehsanhaque--pacman-classic?ref=picks) - A single-file, browser-based 2D top-down maze arcade game in the classic style\: eat all the dots, dodge four ghosts with distinct… · [source](https://github.com/ehsanhaque/pacman-classic)
+- [glimt](https://vibecruiser.com/v/runej42-stack--glimt?ref=picks) - A maze game about a firefly gathering light in dark gardens. Made by Rune Johansen. Gather all the light seeds, and the gate opens. Watch… · [source](https://github.com/runej42-stack/glimt)
 - [maze game](https://vibecruiser.com/v/rnsnwk-afk--maze-game?ref=picks) - Бесконечные лабиринты, которые растут с каждым уровнем. Управление свайпом, стрелками или WASD. Герой сам бежит по коридору до развилки. На… · [source](https://github.com/rnsnwk-afk/maze-game)
 - [the cube](https://vibecruiser.com/v/woodrock--the-cube?ref=picks) - A maze wrapped around a cube. Roll the ball over an edge and the whole world turns with you. Collect every shard (◆) on the cube, then… · [source](https://github.com/woodRock/the-cube)
 - [hollowhorn](https://vibecruiser.com/v/hazlema--hollowhorn?ref=picks) - A third-person labyrinth crawl in three.js. Three floors, a flask of glowing paint, a crossbow with too few bolts, and something with horns… · [source](https://github.com/hazlema/hollowhorn)
@@ -1613,14 +1616,15 @@ Mazes and labyrinths to get lost in: find the exit, outrun something, or just wa
 - [toy fort preview](https://vibecruiser.com/v/infodhorvath-sudo--toy-fort-preview?ref=picks) - ▶ Play in your browser · Preview page · Mainmast Media Toy Fort is a cozy maze-building tower defense for the browser. At night the dust… · [source](https://github.com/infodhorvath-sudo/toy-fort-preview)
 - [Maze Game Web](https://vibecruiser.com/v/trenied-12--maze-game-web?ref=picks) - Kooperatives Labyrinth-Rätselspiel für zwei Spieler im Browser\: Dino und Ente lösen gemeinsam Level, die man nur zusammen schafft. ▶ Jetzt… · [source](https://github.com/Trenied-12/Maze-Game-Web)
 - [lantern labyrinth](https://vibecruiser.com/v/cczprisidemt--lantern-labyrinth?ref=picks) - ▶ Play online — runs in your browser, no install. A lantern-lit maze game in vanilla JavaScript and Canvas — no dependencies, no build… · [source](https://github.com/cczprisidemt/lantern-labyrinth)
-- [under the glaze](https://vibecruiser.com/v/unknownamed--under-the-glaze?ref=picks) - A playable porcelain maze for the GDDC Winter Game Jam · [source](https://github.com/unknownamed/under-the-glaze)
 
-[See all 134 on VibeCruiser →](https://vibecruiser.com/t/maze?ref=picks)
+[See all 135 on VibeCruiser →](https://vibecruiser.com/t/maze?ref=picks)
 
 ## Tower defense games
 
 Tower defense: enemies march down a path, you build towers along it, and every wave that slips through costs you.
 
+- [acorn keep](https://vibecruiser.com/v/sparecomet--acorn-keep?ref=picks) - A tower defence game by Spare Comet for Game Boy Color and ModRetro Chromatic. Play in your browser · Download the 256 KB ROM · Illustrated… · [source](https://github.com/sparecomet/acorn-keep)
+- [omarchy arrowmancer game](https://vibecruiser.com/v/braedenkilburn--omarchy-arrowmancer-game?ref=picks) - The horde is at the gates. Your spellbook is four arrow keys. Goblins, skeletons, orcs and dragons march on your tower, each carrying a… · [source](https://github.com/BraedenKilburn/omarchy-arrowmancer-game) ⭐ 1
 - [lantern vigil](https://vibecruiser.com/v/yulianggoh--lantern-vigil?ref=picks) - A 3D tower defense game where every level is one long night, from dusk to cockcrow. 守岁 (shǒu suì) is the custom of staying up all night on… · [source](https://github.com/YuLiangGoh/lantern-vigil)
 - [Hero Kai Demons Must Purify](https://vibecruiser.com/v/avescheong--hero-kai-demons-must-purify?ref=picks) - Zero-violence, zero-blood, zero-pay-to-win roguelike kindness tower defense for mobile &amp; desktop browsers. Zero-Violence Kindness Loop… · [source](https://github.com/avescheong/Hero_Kai_Demons_Must_Purify)
 - [yowars](https://vibecruiser.com/v/jorgonzalez--yowars?ref=picks) - A browser lane-defence shooter prototype. You steer a squad of soldiers left and right along a road while a horde walks down at you. The… · [source](https://github.com/jorgonzalez/yowars)
@@ -1634,32 +1638,30 @@ Tower defense: enemies march down a path, you build towers along it, and every w
 - [Bellwake](https://vibecruiser.com/v/immike--bellwake?ref=picks) - Build a trap lane, then jump into it. Defend a castle beacon for ten waves with the Warden’s precision shots or the Weaver’s chain magic… · [source](https://github.com/ImMike/Bellwake)
 - [hongguoyuan defense 3d](https://vibecruiser.com/v/zhaopeinan--hongguoyuan-defense-3d?ref=picks) - 把北京交通大学校园做成一张可以旋转、缩放、逐波防守的低多边形 3D 战场。 纯前端 Three.js，零构建步骤，可离线运行，浏览器与 Android 共用同一套代码。 ▶ 在线试玩 · 下载 Android APK · 本地运行 红果园保卫战是一款同人性质的校园题材 3D… · [source](https://github.com/zhaopeinan/hongguoyuan-defense-3d)
 - [evergreen march](https://vibecruiser.com/v/lightofcosmos--evergreen-march?ref=picks) - 一款向《王国保卫战》初代致敬的单机网页塔防。全部画面用 Canvas 实时绘制，全部音效用 WebAudio 合成，不依赖任何外部图片、字体、框架或网络资源。 推荐使用 Chrome / Edge，窗口比例 16\:9。游戏可离线运行，进度和最佳纪录保存在浏览器本地。 15… · [source](https://github.com/LightOfCosmos/evergreen-march)
-- [huanglei yuchao](https://vibecruiser.com/v/resularbird-lgtm--huanglei-yuchao?ref=picks) - 用 huanglei\_yuchao\_assets\_pack 的像素素材做的暗黑水墨古风 · 2.5D 俯视塔防原型。 纯前端单页：HTML + CSS + 原生 JS（Canvas 2D），不需要构建、不需要装依赖。 单文件版：standalone.html 把… · [source](https://github.com/resularbird-lgtm/huanglei-yuchao)
-- [Ramparts of China](https://vibecruiser.com/v/wanzhengyan--ramparts-of-china?ref=picks) - A browser tower defense game set in six Chinese cities across seven eras. Begin at a wooden stockade in prehistoric Jinzhou. By the time… · [source](https://github.com/WanZhengyan/Ramparts-of-China) ⭐ 1
 
-[See all 175 on VibeCruiser →](https://vibecruiser.com/t/tower-defense?ref=picks)
+[See all 177 on VibeCruiser →](https://vibecruiser.com/t/tower-defense?ref=picks)
 
 ## Platformer games
 
 Platformers are about running and jumping: across gaps, onto ledges, past enemies and toward the end of the level.
 
 - [Muncie Hippo](https://vibecruiser.com/v/andyshearsphd--muncie-hippo?ref=picks) - A Sega Genesis-style platformer for your browser. Muncie, Indiana is covered in potholes, and one purple hippo has decided to fix every… · [source](https://github.com/andyshearsphd/Muncie-Hippo)
+- [nine lives home](https://vibecruiser.com/v/starknightt--nine-lives-home?ref=picks) - A family moves house. The cat is asleep in the last cardboard box, and the box falls off the truck. A small round orange cat crosses a… · [source](https://github.com/StarKnightt/nine-lives-home) ⭐ 2
 - [godot bug finder](https://vibecruiser.com/v/data-professional-taiyabkhan--godot-bug-finder?ref=picks) - A small three-agent game tester (Explorer, Inspector, Reporter) that plays a Godot platformer, flags suspicious moments and writes bug… · [source](https://github.com/data-professional-taiyabkhan/godot-bug-finder)
 - [threejs platformer poc](https://vibecruiser.com/v/popica24--threejs-platformer-poc?ref=picks) - A 3D browser platformer built with plain JavaScript and Three.js — no build step, no physics engine, no framework. This is a proof of… · [source](https://github.com/popica24/threejs-platformer-poc)
 - [pseudo multiplayer platformer maker](https://vibecruiser.com/v/eton-warrior--pseudo-multiplayer-platformer-maker?ref=picks) - a single player platformer game where you can play with your past selves! it has some vibe coded elements in it. · [source](https://github.com/Eton-Warrior/pseudo-multiplayer-platformer-maker)
 - [candle run](https://vibecruiser.com/v/cavivekgupta23-art--candle-run?ref=picks) - Play free\: (no download, works on phones) A voxel platformer on the real Bitcoin daily chart. Run 200 daily candles, jump the wick spikes… · [source](https://github.com/cavivekgupta23-art/candle-run)
 - [Alchemist s Dungeon game](https://vibecruiser.com/v/aligokcek1--alchemist-s-dungeon-game?ref=picks) - ➡️ Play the game here! ⬅️ A retro-style, desktop-focused platformer game built with pure Vanilla JavaScript, HTML, and CSS, styled with… · [source](https://github.com/aligokcek1/Alchemist-s-Dungeon-game) ⭐ 1
+- [the floor is lava](https://vibecruiser.com/v/flxrnc--the-floor-is-lava?ref=picks) - Cross the living room without touching the floor, then ride a tray down two turns of burning stairs. Touch the lava once and the whole… · [source](https://github.com/flxrnc/the-floor-is-lava)
+- [echo loop](https://vibecruiser.com/v/sahilcoder1727--echo-loop?ref=picks) - A time-loop puzzle platformer where you team up with yourself. Press E and time rewinds\: your last run comes back as an echo that repeats… · [source](https://github.com/sahilcoder1727/echo-loop)
 - [hushbell game](https://vibecruiser.com/v/nyawra--hushbell-game?ref=picks) - A precision platformer about a small cat called Hana and a much bigger one who would like to stay asleep. Three stages, made in PICO-8… · [source](https://github.com/nyawra/hushbell-game)
 - [chrono chonks](https://vibecruiser.com/v/bsommers--chrono-chonks?ref=picks) - A cozy storybook 3D puzzle platformer for the browser\: one very round cat, one very late cat, and a treat heist that has to be finished… · [source](https://github.com/bsommers/chrono-chonks)
 - [penhop](https://vibecruiser.com/v/jigar48--penhop?ref=picks) - Draw a level on paper. Then play it. Take a photo of your drawing and the face you drew becomes the hero of a jumping game. The AI runs on… · [source](https://github.com/jigar48/penhop)
 - [2d climbable surface lab](https://vibecruiser.com/v/kumi0708--2d-climbable-surface-lab?ref=picks) - 登れる壁と登れない壁を、プレイヤーはどう見分けるのか。つた、ペイント、削れたホールド、山羊、光、視線の6つの手がかりを頼りに山頂を目指す、ドット絵のクライミングアクションです。手がかりは、遊びながら1つずつ消せます。 題材は、SpriteCook の記事 Show… · [source](https://github.com/kumi0708/2d-climbable-surface-lab)
 - [Hero Kai pythonia quest](https://vibecruiser.com/v/avescheong--hero-kai-pythonia-quest?ref=picks) - A 100% non-violent, compassion-first 2D pixel/chibi arcade platformer for young learners set in Pythonia — 11 bigger 3-Act worlds blending… · [source](https://github.com/avescheong/Hero_Kai_pythonia_quest)
 - [thoothukudi deva](https://vibecruiser.com/v/mcmrobin--thoothukudi-deva?ref=picks) - Works in any modern browser on PC, Mac and phones (turn your phone sideways; touch buttons appear on screen). Tap INSTALL APP on the title… · [source](https://github.com/mcmrobin/thoothukudi_deva)
-- [World](https://vibecruiser.com/v/aglit-ai--world?ref=picks) - Aglit World\: Shards of the Hollow Sky is an original open-world action RPG that runs in the browser. You explore a hand-built island as a… · [source](https://github.com/Aglit-AI/World)
-- [tapestry](https://vibecruiser.com/v/jeffnyman--tapestry?ref=picks) - A 2D platformer about a being whose past selves replay what it did. The game opens on the title screen, then room 1. Going through an exit… · [source](https://github.com/jeffnyman/tapestry)
-- [arcane knight](https://vibecruiser.com/v/elistaples4466-svg--arcane-knight?ref=picks) - The same game idea built three ways\: a knight who is also a wizard, fighting through monsters with a sword and spells. Each version is one… · [source](https://github.com/elistaples4466-svg/arcane-knight)
 
-[See all 374 on VibeCruiser →](https://vibecruiser.com/t/platformer?ref=picks)
+[See all 379 on VibeCruiser →](https://vibecruiser.com/t/platformer?ref=picks)
 
 ## Racing games
 
@@ -1668,20 +1670,20 @@ Racing games in a browser tab: kart tracks, top-down circuits, endless highways 
 - [arcade racing](https://vibecruiser.com/v/stackoverflowisbetterthananyai--arcade-racing?ref=picks) - This is an arcade racing game in 8-bit style. This JavaScript game was developed to explore Vibe Coding and discover its current… · [source](https://github.com/StackOverflowIsBetterThanAnyAI/arcade-racing) ⭐ 1
 - [PoliceChaseDriftGodot](https://vibecruiser.com/v/tiago-xavier-braga--policechasedriftgodot?ref=picks) - An arcade chase game\: you drive through a city block while police cars spawn at the farthest point and hunt you down. Every hit costs… · [source](https://github.com/tiago-xavier-braga/PoliceChaseDriftGodot)
 - [HorseLegend](https://vibecruiser.com/v/xiubia--horselegend?ref=picks) - 一款融合 AI 动态内容生成的 3D 赛马养成游戏，基于 Three.js + TypeScript + Vite 构建 🤖 AI 实时生成关卡 — Gemini/DeepSeek 在线生成跑酷赛道（ASCII → 3D）. 🏇 AI 控制对手 — GeminiRacer… · [source](https://github.com/xiubia/HorseLegend)
+- [rickshaw rumble](https://vibecruiser.com/v/slazyverse--rickshaw-rumble?ref=picks) - Race auto rickshaws across India. Steal your rivals' passengers on the way. A 3D racing game that opens in a browser tab. No download, no… · [source](https://github.com/slazyverse/rickshaw-rumble)
+- [apexlane](https://vibecruiser.com/v/cgupta21--apexlane?ref=picks) - Browser-based 3D highway racing built with Three.js. Race AI rivals, chase personal bests, or share a room code for head-to-head play. Each… · [source](https://github.com/cgupta21/apexlane) ⭐ 1
+- [bone dry](https://vibecruiser.com/v/mfaruq30--bone-dry?ref=picks) - A wasteland kart race for 1 to 4 players on one laptop. Boost is fast, and it drinks your tank. Stop too often and the careful driver wins… · [source](https://github.com/mfaruq30/bone-dry)
+- [rust comets](https://vibecruiser.com/v/furkiozknn--rust-comets?ref=picks) - English\: free browser game, play it here. The garage has a TR/EN button. Hurdadan yapılmış altı roket, petrol kanyonunun üstünde üç tur… · [source](https://github.com/Furkiozknn/rust-comets)
+- [sledwake gp](https://vibecruiser.com/v/furkiozknn--sledwake-gp?ref=picks) - English\: free browser game, play it here. The TR/EN button is on the first screen. Roketli kızaklar, arka koltukta kartopu atan penguenler… · [source](https://github.com/Furkiozknn/sledwake-gp)
+- [the run](https://vibecruiser.com/v/tetranet2020--the-run?ref=picks) - An open source 3D driving game in the browser\: one road through the French Riviera, Normandy, the Alps and the Canadian Rockies, built on… · [source](https://github.com/tetranet2020/the-run)
 - [arca sport](https://vibecruiser.com/v/kimrinda--arca-sport?ref=picks) - Original browser drift time attack on a coastal volcanic circuit, built with TypeScript and Three.js. Drive the fictional Arunika S2 around… · [source](https://github.com/kimrinda/arca-sport)
 - [loose lines](https://vibecruiser.com/v/nickcason--loose-lines?ref=picks) - A drifting racer inside a sketchbook. The car is finished. Everything else is still a drawing, and you are the one drawing it. Play\: (phone… · [source](https://github.com/NickCason/loose-lines)
 - [pacu jalur riverbound](https://vibecruiser.com/v/dzakiudin--pacu-jalur-riverbound?ref=picks) - A free 3D longboat racing game that runs in the browser, inspired by the Pacu Jalur river race of Kuantan Singingi, Riau, Indonesia. Works… · [source](https://github.com/Dzakiudin/pacu-jalur-riverbound)
 - [rustwater bay](https://vibecruiser.com/v/wolfxxx--rustwater-bay?ref=picks) - A small open world to drive a monster truck around in\: a sunset bay, a dirt track, a stunt arena with a full loop, a mega jump across the… · [source](https://github.com/wolfxxx/rustwater-bay)
 - [big buddha downhill](https://vibecruiser.com/v/brooklynkray--big-buddha-downhill?ref=picks) - An arcade downhill mountain-bike race down the real road from the Big Buddha in Phuket, Thailand, to Chalong\: 5.8 km and about 360 m of… · [source](https://github.com/brooklynkray/big-buddha-downhill)
 - [TEJAX Bike Race](https://vibecruiser.com/v/tejapriyan--tejax-bike-race?ref=picks) - RIDE FAST. LEAN HARD. RULE THE NIGHT. A browser-playable 3D neon superbike arcade racer built with React 18, TypeScript, Three.js / React… · [source](https://github.com/TejaPriyan/TEJAX-Bike-Race)
-- [rainy rally](https://vibecruiser.com/v/sycamore792--rainy-rally?ref=picks) - A realistic rally drive through a rain-soaked forest, running in the browser with three.js. You sit in the car, your co-driver reads the… · [source](https://github.com/sycamore792/rainy-rally)
-- [vibe zero](https://vibecruiser.com/v/stefan-karger--vibe-zero?ref=picks) - Mit 1000 km/h durch eine Neon-Megacity zur blauen Stunde\: Wandfahrt, Rolle über Kopf, ein weiter Sprung über einen tiefen Platz. Der Boost… · [source](https://github.com/stefan-karger/vibe-zero)
-- [midnight slide](https://vibecruiser.com/v/hachir0--midnight-slide?ref=picks) - Midnight Slide — браузерная дрифт-песочница для одного или двух игроков. Выбирай цвет купе и выезжай из Синдзюку. На эстакаде можно… · [source](https://github.com/Hachir0/midnight-slide) ⭐ 1
-- [sunset road](https://vibecruiser.com/v/akif-ozkan--sunset-road?ref=picks) - A 3D endless highway racer with 50 procedural cars, bloom post-processing, and 8 languages — packed into a single 100 KB HTML file. Play… · [source](https://github.com/akif-ozkan/sunset-road) ⭐ 1
-- [saltline](https://vibecruiser.com/v/mrigankad--saltline?ref=picks) - A cel-shaded racing game that fits in one HTML file. Four cars, three island tracks, five rivals and a cup to win. There are no 3D models… · [source](https://github.com/mrigankad/saltline)
-- [Neon Rush](https://vibecruiser.com/v/garima5919--neon-rush?ref=picks) - \\A Futuristic 2D Arcade Racing Experience\\ \\ Built with HTML5, CSS3 and JavaScript \\ Neon Rush is a browser-based 2D arcade racing game… · [source](https://github.com/Garima5919/Neon-Rush)
 
-[See all 234 on VibeCruiser →](https://vibecruiser.com/t/racing?ref=picks)
+[See all 241 on VibeCruiser →](https://vibecruiser.com/t/racing?ref=picks)
 
 ## Shooter games
 
@@ -1691,6 +1693,8 @@ Shooters, from top-down arenas and twin-stick blasters to shoot 'em ups, bullet 
 - [Tetrovious](https://vibecruiser.com/v/olaelias--tetrovious?ref=picks) - Destroy falling Tetris-inspired enemies, survive increasingly difficult stages, and progress through dynamically themed environments with… · [source](https://github.com/olaelias/Tetrovious)
 - [space shooter](https://vibecruiser.com/v/gourav-purbiya--space-shooter?ref=picks) - A fast-paced neon cyberpunk 2D arcade space shooter built with HTML5 Canvas, JavaScript, and CSS. Battle waves of enemy ships, dodge… · [source](https://github.com/gourav-purbiya/space-shooter)
 - [nova lancer](https://vibecruiser.com/v/tanuu5--nova-lancer?ref=picks) - Claude Code × Claude Opus 5.5（MAX） で、依頼 1 回・約 1 時間 40 分で作りました（トークン使用量は制作についてに記載）。 スターフォックス系の 3D レールシューティングを、ブラウザ向けにゼロから作ったオリジナル作品です。… · [source](https://github.com/tanuu5/nova-lancer) ⭐ 7
+- [fly4me showcase](https://vibecruiser.com/v/gnos28--fly4me-showcase?ref=picks) - A browser shoot 'em up whose enemies see your shots coming, and dodge them. 3D arcade action on phone and desktop, nothing to install. ▶… · [source](https://github.com/gnos28/fly4me-showcase)
+- [time loan](https://vibecruiser.com/v/johannesrabauer--time-loan?ref=picks) - Dodge a hail of coins in a strange bank of time. Hold, and the world slows down, but every second is borrowed\: your debt grows around you… · [source](https://github.com/JohannesRabauer/time-loan)
 - [rubezh](https://vibecruiser.com/v/erorr42--rubezh?ref=picks) - Реалистичный тактический шутер от первого лица прямо в браузере\: без установки и регистрации, можно играть с друзьями. Нужен компьютер с… · [source](https://github.com/erorr42/rubezh)
 - [horizonte cero](https://vibecruiser.com/v/samuel2552v--horizonte-cero?ref=picks) - Shooter 3D por oleadas para el navegador, sobre una plataforma que cae hacia un agujero negro. Hecho con JavaScript y WebGL2 puros\: sin… · [source](https://github.com/samuel2552v/horizonte-cero)
 - [asymptote game](https://vibecruiser.com/v/killixn--asymptote-game?ref=picks) - Type a function. The bullet follows its curve. A math puzzle shooter on graph paper\: write y = f(x) to bend your shot around rocks and… · [source](https://github.com/killixn/asymptote-game)
@@ -1700,10 +1704,8 @@ Shooters, from top-down arenas and twin-stick blasters to shoot 'em ups, bullet 
 - [ferrowind](https://vibecruiser.com/v/eddieland--ferrowind?ref=picks) - FERROWIND is an original single-player movement FPS prototype\: three.js for the picture, a headless deterministic simulation at 120 Hz… · [source](https://github.com/eddieland/ferrowind)
 - [star vanguard ts](https://vibecruiser.com/v/suketech-dev--star-vanguard-ts?ref=picks) - เกมยิงตะลุยอวกาศแนวตั้งสไตล์ Pure 16-Bit Pixel Art Vertical Shmup Roguelite สำหรับมือถือและเว็บ พัฒนาด้วย Vite + TypeScript (strict) +… · [source](https://github.com/suketech-dev/star-vanguard-ts)
 - [defend the north pole](https://vibecruiser.com/v/fel101--defend-the-north-pole?ref=picks) - You are Santa, and you brought a blaster. The Grinch wants all 20 presents in the Toy Vault. Stop his minions before they carry Christmas… · [source](https://github.com/Fel101/defend-the-north-pole)
-- [Space Shooter](https://vibecruiser.com/v/dancq--space-shooter?ref=picks) - Try to survive the invasion of the Space Mollusks. Enemy kills restore a small amount of the player's life. · [source](https://github.com/DanCQ/Space-Shooter) ⭐ 2
-- [Dead Block](https://vibecruiser.com/v/raphaelsouzafranco--dead-block?ref=picks) - DEAD BLOCK é um jogo de ação e sobrevivência roguelite em perspectiva isométrica 2.5D com estética pixel art retrô, desenvolvido… · [source](https://github.com/RaphaelSouzaFranco/Dead-Block)
 
-[See all 360 on VibeCruiser →](https://vibecruiser.com/t/shooter?ref=picks)
+[See all 362 on VibeCruiser →](https://vibecruiser.com/t/shooter?ref=picks)
 
 ## Roguelike games
 
@@ -1718,14 +1720,14 @@ Roguelikes throw you into a fresh dungeon every run, and when you die, you start
 - [Horror Backrooms Chase](https://vibecruiser.com/v/paulwaltersdev--horror-backrooms-chase?ref=picks) - A first-person, voxel-style rogue-like chase game set in the endless yellow backrooms. You have no weapons. Find a magic wand, hunt down… · [source](https://github.com/PaulWaltersDev/Horror-Backrooms-Chase)
 - [simple isaac made in html by gpt5](https://vibecruiser.com/v/qianliexian--simple-isaac-made-in-html-by-gpt5?ref=picks) - 斜视 2.5D 地面投影，默认 1.12 倍战术近景镜头，随角色平滑移动；可切换全景或全屏，画面内始终显示生命、资源与主动/卡牌状态。生物按碰撞半径统一躯干宽度，低矮石块在遮住角色时半透明，碰撞仍使用统一的地面坐标。 障碍改为 20 单位小砖，每组最多两块，组间预留 56… · [source](https://github.com/QianLieXian/simple-isaac-made-in-html-by-gpt5)
 - [Arcane Survivor](https://vibecruiser.com/v/anas68755--arcane-survivor?ref=picks) - Survive endless hordes, evolve your magic, become the legend. انجُ من جحافل الظلام، وطوّر سحرك حتى تصبح أسطورة. 🎮 Play Now · العب الآن In… · [source](https://github.com/Anas68755/Arcane-Survivor)
+- [roche limit](https://vibecruiser.com/v/lukecele--roche-limit?ref=picks) - Fast-paced HTML5 galactic asteroid survival arcade game built with PixiJS 8, Rapier2D (WASM), GSAP, and TypeScript + Vite. Absorb smaller… · [source](https://github.com/Lukecele/roche-limit)
+- [nocxur](https://vibecruiser.com/v/nekonaru--nocxur?ref=picks) - Survive a ten minute night of escalating waves, fuse elemental skills, and grow permanent power between runs. \[!NOTE\] Nocxur runs fully… · [source](https://github.com/nekonaru/nocxur)
+- [cubicle survivors](https://vibecruiser.com/v/enr-beck--cubicle-survivors?ref=picks) - Ein Büro-Albtraum als Survivors-Spiel für den Browser. Halte von 9 bis 17 Uhr gegen lebende Aktenordner, E-Mails und Termine durch, dann… · [source](https://github.com/enr-beck/cubicle-survivors)
 - [crownfall](https://vibecruiser.com/v/macemek--crownfall?ref=picks) - One king. The black court. Thirteen floors. A turn-based chess roguelike in pixel art. It runs in your browser, with no dependencies and no… · [source](https://github.com/MAcemek/crownfall)
 - [Hero Kai Demons Must Purify](https://vibecruiser.com/v/avescheong--hero-kai-demons-must-purify?ref=picks) - Zero-violence, zero-blood, zero-pay-to-win roguelike kindness tower defense for mobile &amp; desktop browsers. Zero-Violence Kindness Loop… · [source](https://github.com/avescheong/Hero_Kai_Demons_Must_Purify)
 - [keycap gambit gui](https://vibecruiser.com/v/joeldin--keycap-gambit-gui?ref=picks) - A typing roguelike where your keyboard is the deck. Type hands against the clock, stack chips × mult, wire switches into your keys, buy… · [source](https://github.com/JoelDin/keycap-gambit-gui)
-- [star vanguard ts](https://vibecruiser.com/v/suketech-dev--star-vanguard-ts?ref=picks) - เกมยิงตะลุยอวกาศแนวตั้งสไตล์ Pure 16-Bit Pixel Art Vertical Shmup Roguelite สำหรับมือถือและเว็บ พัฒนาด้วย Vite + TypeScript (strict) +… · [source](https://github.com/suketech-dev/star-vanguard-ts)
-- [niuma survivor](https://vibecruiser.com/v/chrislee1916888-cmyk--niuma-survivor?ref=picks) - 终于知道领导为什么爱开会了。开一次会，他回 3 点血。 在《牛马幸存者》里，你也能当这个领导。 选「职能实习生」，把追着你跑的怪拉到会议桌前。升到经理，开会就能回血。再选「会议纪要」，散会时一枚大公章砸下来，参会的怪越多，盖得越疼。… · [source](https://github.com/chrislee1916888-cmyk/niuma-survivor)
-- [AoeGrinder](https://vibecruiser.com/v/saos-ebb--aoegrinder?ref=picks) - 🇬🇧 English · 🇩🇪 Deutsch A browser roguelike about AoE grinding\: a mage clears huge packs of mobs, builds a run from cards, runes and… · [source](https://github.com/Saos-EBB/AoeGrinder)
 
-[See all 287 on VibeCruiser →](https://vibecruiser.com/t/roguelike?ref=picks)
+[See all 295 on VibeCruiser →](https://vibecruiser.com/t/roguelike?ref=picks)
 
 ## RPG games
 
@@ -1738,6 +1740,7 @@ Role-playing games: a character to grow, a world to explore and fights, quests o
 - [forest action rpg](https://vibecruiser.com/v/jaden1217--forest-action-rpg?ref=picks) - 브라우저에서 바로 하는 도트 액션 RPG. 그림·효과음·음악을 모두 코드로 만들었다 — 이미지·소리 파일이 하나도 없다. 설치 없이 PC 브라우저에서 (크롬·엣지 권장) · 키보드 + 마우스 · 진행은 브라우저에 5초마다 자동 저장 2026년 9월… · [source](https://github.com/jaden1217/forest-action-rpg)
 - [Game AIstar](https://vibecruiser.com/v/lee-unhn--game-aistar?ref=picks) - 全班一起用 AI 蓋出來的原創怪獸收集 RPG。走進草叢遇到星靈，對戰、用星晶收服、組隊變強。 打開 GitHub Desktop，按 File → Clone repository，選 Lee-unhn/Game\_AIstar。… · [source](https://github.com/Lee-unhn/Game_AIstar)
 - [lantern vale](https://vibecruiser.com/v/aad-im--lantern-vale?ref=picks) - A small cozy 3D exploration game (Three.js). Edit src/\*.js, then run ./build.sh -&gt; dist/lantern-vale.html (open directly in a browser)… · [source](https://github.com/Aad-im/lantern-vale)
+- [reinos esquecidos](https://vibecruiser.com/v/kevymluccas--reinos-esquecidos?ref=picks) - Uma Fenda voltou a respirar em Eldoria. Leve óleo para a lanterna. RPG 3D de fantasia medieval sombria, em português. Sozinho ou em até… · [source](https://github.com/KevymLuccas/reinos-esquecidos)
 - [vespera](https://vibecruiser.com/v/rodrigolauermann--vespera?ref=picks) - RPG de ação 3D em mundo aberto que roda no navegador, sozinho ou em co-op com amigos. Não precisa instalar nada nem criar conta. Dez mil… · [source](https://github.com/rodrigolauermann/vespera)
 - [Mythborne](https://vibecruiser.com/v/seiya058904--mythborne?ref=picks) - 《洪荒神话 · 封神录》 — V2 Flagship Edition 32 deities. 24 four-tier treasures. 44 pixel battle props. Zero runtime frameworks. A pixel-art tactical… · [source](https://github.com/seiya058904/Mythborne) ⭐ 1
 - [hearthwood](https://vibecruiser.com/v/itsbrynnb--hearthwood?ref=picks) - You arrive with twenty coins, a loaf of bread and a handful of seed potatoes. Chop some wood. Catch a fish. Buy a bit of land and put a… · [source](https://github.com/ItsBrynnB/hearthwood)
@@ -1745,9 +1748,8 @@ Role-playing games: a character to grow, a world to explore and fights, quests o
 - [Double Down](https://vibecruiser.com/v/spetheof--double-down?ref=picks) - A 3D pub darts RPG built around the GTA IV house game\: 301, three darts a visit, double out, exact zero, busts restore the visit score… · [source](https://github.com/SpeTheof/Double-Down)
 - [FrontierLords](https://vibecruiser.com/v/stanleyll0yd--frontierlords?ref=picks) - A village at the edge of the map. One hero. And just enough trouble for one more turn. Frontier Lords is a solo, turn-based fantasy game… · [source](https://github.com/StanleyLl0yd/FrontierLords)
 - [emberdeep](https://vibecruiser.com/v/tranvietanh0--emberdeep?ref=picks) - A complete 3D action RPG that runs in the browser. Pick a hero, fight down through five floors, beat the Hollow King, take the Ember back… · [source](https://github.com/tranvietanh0/emberdeep)
-- [pixel tree occlusion 4 methods](https://vibecruiser.com/v/dominonotesexpert--pixel-tree-occlusion-4-methods?ref=picks) - A · Alpha Fade (40%) — fast to implement, but creates muddy off-palette mid-tones. B · 4x4 Bayer Cutout — pure binary fragment discard… · [source](https://github.com/dominonotesexpert/pixel-tree-occlusion-4-methods)
 
-[See all 178 on VibeCruiser →](https://vibecruiser.com/t/rpg?ref=picks)
+[See all 183 on VibeCruiser →](https://vibecruiser.com/t/rpg?ref=picks)
 
 ## Idle games
 
@@ -1755,10 +1757,10 @@ Idle and clicker games start with one button and grow into an economy: click, bu
 
 - [ai devops chaos simulator](https://vibecruiser.com/v/lucv78-coder--ai-devops-chaos-simulator?ref=picks) - « Je ne code plus. Je prompte, je ship, je regarde la facture. » un vibecoder, 3 h du matin, un vendredi \[!WARNING\] Ce dépôt a été… · [source](https://github.com/lucv78-coder/ai-devops-chaos-simulator)
 - [wakaba](https://vibecruiser.com/v/heavyrain39--wakaba?ref=picks) - Live on! Wakaba game official website · [source](https://github.com/heavyrain39/wakaba)
+- [my granpa was satoshi](https://vibecruiser.com/v/wolfyxbt--my-granpa-was-satoshi?ref=picks) - My Grandpa Was Satoshi, and I Found the Cold Wallet With His 1,000,000 Bitcoin 爷爷去世一段时间后，我发现了他的房子，也发现了他的秘密：原来他就是中本聪。屋里有一个冷钱包，存着 100… · [source](https://github.com/wolfyxbt/my-granpa-was-satoshi)
 - [hearthwood](https://vibecruiser.com/v/itsbrynnb--hearthwood?ref=picks) - You arrive with twenty coins, a loaf of bread and a handful of seed potatoes. Chop some wood. Catch a fish. Buy a bit of land and put a… · [source](https://github.com/ItsBrynnB/hearthwood)
 - [ticket one million](https://vibecruiser.com/v/jakobaiodev--ticket-one-million?ref=picks) - A first-person incremental factory game about the longest queue in the world. You draw number 1,000,000 at the Office of Everything. There… · [source](https://github.com/JakobAIOdev/ticket-one-million)
 - [swirlpop](https://vibecruiser.com/v/poptapgames--swirlpop?ref=picks) - A free lollipop idle clicker game. Tap the giant lollipop, buy makers, unlock new worlds, and build a candy empire. Works offline after the… · [source](https://github.com/poptapgames/swirlpop)
-- [tiny bakery android](https://vibecruiser.com/v/minhasar--tiny-bakery-android?ref=picks) - A cosy, family-friendly idle/clicker game for Android\: tap the cupcake to bake, spend coins on auto bakers, tap upgrades and recipes… · [source](https://github.com/minhasar/tiny-bakery-android)
 - [Antimatter Project](https://vibecruiser.com/v/artyrix--antimatter-project?ref=picks) - An incremental game about producing antimatter, from one planet to the whole galaxy. Clicker-style progression. Every production method is… · [source](https://github.com/Artyrix/Antimatter-Project)
 - [neko cafe idle](https://vibecruiser.com/v/mimi-muse-kun--neko-cafe-idle?ref=picks) - A cozy idle/clicker game. Tap the cat to earn coins, hire cat staff, and grow the cutest cafe in town… · [source](https://github.com/mimi-muse-kun/neko-cafe-idle)
 - [code foundry](https://vibecruiser.com/v/w60b--code-foundry?ref=picks) - An AFK / Idle AI Studio Simulator — build, ship, and scale software with 1,152+ AI models. 1,152+ Unique AI Models\: 24 model families… · [source](https://github.com/w60b/code-foundry)
@@ -1769,12 +1771,13 @@ Idle and clicker games start with one button and grow into an economy: click, bu
 - [Pixelquarium](https://vibecruiser.com/v/jjochum-code--pixelquarium?ref=picks) - Version 0.9.1.2 — siehe CHANGELOG.md Play it right in your browser — no download needed. 🎴 Fisch-Packs (Gacha)\: 3 Pack-Stufen mit 6… · [source](https://github.com/jjochum-code/Pixelquarium) ⭐ 1
 - [mycelia underground forest](https://vibecruiser.com/v/zouhao2004--mycelia-underground-forest?ref=picks) - 你不是英雄。你是森林地下那张正在苏醒的网。 《菌络：地下森林》 是一款可以直接在桌面浏览器里打开的原创像素风增量游戏。你扮演一张在地下苏醒的菌丝网络，从腐叶层一路生长到世界树根，经营糖、菌丝、磷、孢子四种资源，经历孢子季转生，最终完成「大回流」，唤醒母菌与世界树。… · [source](https://github.com/zouhao2004/mycelia-underground-forest)
 
-[See all 232 on VibeCruiser →](https://vibecruiser.com/t/idle-game?ref=picks)
+[See all 234 on VibeCruiser →](https://vibecruiser.com/t/idle-game?ref=picks)
 
 ## Typing games
 
 Typing games turn your keyboard into the controller: race the clock, type words before they land, or practise until your fingers stop looking.
 
+- [omarchy arrowmancer game](https://vibecruiser.com/v/braedenkilburn--omarchy-arrowmancer-game?ref=picks) - The horde is at the gates. Your spellbook is four arrow keys. Goblins, skeletons, orcs and dragons march on your tower, each carrying a… · [source](https://github.com/BraedenKilburn/omarchy-arrowmancer-game) ⭐ 1
 - [keycap gambit gui](https://vibecruiser.com/v/joeldin--keycap-gambit-gui?ref=picks) - A typing roguelike where your keyboard is the deck. Type hands against the clock, stack chips × mult, wire switches into your keys, buy… · [source](https://github.com/JoelDin/keycap-gambit-gui)
 - [glyphburn](https://vibecruiser.com/v/tilhr--glyphburn?ref=picks) - A cockpit typing arcade. Type incoming words to lock contacts and clear a path through 30 destinations. Keep your hull intact, fly three… · [source](https://github.com/tilhr/glyphburn) ⭐ 1
 - [teclazo](https://vibecruiser.com/v/fercbrt--teclazo?ref=picks) - ▶ Play it at teclazo.fercbrt.es A bilingual (Spanish / English) arcade typing game for the browser. Enemy ships fall toward your ship, each… · [source](https://github.com/fercbrt/teclazo)
@@ -1789,14 +1792,15 @@ Typing games turn your keyboard into the controller: race the clock, type words 
 - [typing aquarium](https://vibecruiser.com/v/daimessdn--typing-aquarium?ref=picks) - Typing Aquarium is a petting simulation game by using keyboard. By typing, you can feed the fish and get XP and cash points that you can… · [source](https://github.com/daimessdn/typing-aquarium)
 - [clack](https://vibecruiser.com/v/bralash--clack?ref=picks) - A minimalist typing test — inspired by the Bemonkey iOS app and built as a single self-contained index.html with no build step and no… · [source](https://github.com/bralash/clack)
 - [typing of the dev](https://vibecruiser.com/v/stephanecot--typing-of-the-dev?ref=picks) - A booth/arcade typing game and a tribute to The Typing of the Dead\: zombie bugs crawl out of the backlog and march toward your PROD server… · [source](https://github.com/stephanecot/typing-of-the-dev) ⭐ 1
-- [Cooking At Manzanita](https://vibecruiser.com/v/colinhuang314--cooking-at-manzanita?ref=picks) - A cozy, cooking-themed typing game I designed and built in Phaser as a gift for my mom. 🍳 Includes colorful scenes and animations, every… · [source](https://github.com/colinHuang314/Cooking-At-Manzanita) ⭐ 1
 
-[See all 109 on VibeCruiser →](https://vibecruiser.com/t/typing-game?ref=picks)
+[See all 111 on VibeCruiser →](https://vibecruiser.com/t/typing-game?ref=picks)
 
 ## Rhythm games
 
 Rhythm games ask you to hit the right key or tap on the beat, as notes scroll toward you and the music keeps going.
 
+- [neon beat drop 2027](https://vibecruiser.com/v/michaliskarwath-a11y--neon-beat-drop-2027?ref=picks) - Free 4-lane synthwave rhythm game for the browser (HTML5) · [source](https://github.com/michaliskarwath-a11y/neon-beat-drop-2027)
+- [night of the eighteen masks](https://vibecruiser.com/v/nipuna-lakruwan--night-of-the-eighteen-masks?ref=picks) - ▶ Play in your browser A 3D drumming game that runs in a web browser, about the Daha Ata Sanniya, the masked healing ritual of southern Sri… · [source](https://github.com/Nipuna-Lakruwan/night-of-the-eighteen-masks)
 - [chartbuster](https://vibecruiser.com/v/mxthevs--chartbuster?ref=picks) - A free rhythm game for phones and computers. Its songs are written in Strum Lang, a small language that describes the music and the notes… · [source](https://github.com/mxthevs/chartbuster)
 - [sonave](https://vibecruiser.com/v/bycentero--sonave?ref=picks) - Vuela por dentro de la música. Tú sigues el hilo de luz, y tu vuelo toca la melodía. Novedades · Avisar de un fallo Doce piezas que ya te… · [source](https://github.com/ByCentero/sonave)
 - [windbell](https://vibecruiser.com/v/shoal-rat--windbell?ref=picks) - A pop-up book you can fly into, and a rhythm game you play with your wings ▶ Play it in your browser · Download one HTML file · Bring your… · [source](https://github.com/shoal-rat/windbell) ⭐ 2
@@ -1810,10 +1814,8 @@ Rhythm games ask you to hit the right key or tap on the beat, as notes scroll to
 - [piano beat](https://vibecruiser.com/v/sangyv6--piano-beat?ref=picks) - 打开网页就能弹的下落式音乐游戏。零安装、零注册、零后端，1439 首曲目，4 / 6 / 8 轨，键盘与触屏都能玩。 三种轨数：4 轨 D F J K、6 轨 S D F J K L、8 轨 A S D F J K L ;，随时切换；触屏点按对应轨道。 1439… · [source](https://github.com/Sangyv6/piano-beat)
 - [Dance Survivors](https://vibecruiser.com/v/alberttrujishoo--dance-survivors?ref=picks) - Dance Survivors es un bullet heaven gótico donde el ritmo dicta tu destino. Importa tu propia música, sobrevive a la horda al compás de… · [source](https://github.com/Alberttrujishoo/Dance-Survivors)
 - [rhythm platformer](https://vibecruiser.com/v/sourav1465--rhythm-platformer?ref=picks) - An auto-runner where the level is the song. Drop in any audio file and the game analyses it in the browser, turns its beats into spikes… · [source](https://github.com/sourav1465/rhythm-platformer)
-- [code rhythm](https://vibecruiser.com/v/weather66-ai--code-rhythm?ref=picks) - 浏览器端的代码打字音游：鼓点响起，字符音符从右侧顶部落向键盘，在它落到对应键帽的瞬间按下那个键。 左边是代码原文，打过的字变绿。目标是练熟写代码时最常用的那些键（字母数字分号、常见符号、Shift 组合符号）。 技术栈：Vite + TypeScript + 原生 DOM /… · [source](https://github.com/weather66-ai/code-rhythm) ⭐ 1
-- [dancing cat](https://vibecruiser.com/v/lililin0324--dancing-cat?ref=picks) - 一只橘猫的炫舞舞台：方向键跟着鼓点踩，越准分越高。 ← ↓ ↑ → 四个方向，对应四条轨道。 Space 开始或重新挑战，结算给出评级、最高连击和准确率。 曲目 128 BPM，约 131 秒。 判定窗口（毫秒）：Perfect ±55、Great ±110、Good… · [source](https://github.com/LiliLIN0324/dancing-cat)
 
-[See all 67 on VibeCruiser →](https://vibecruiser.com/t/rhythm-game?ref=picks)
+[See all 69 on VibeCruiser →](https://vibecruiser.com/t/rhythm-game?ref=picks)
 
 ## Canvas games
 
@@ -1822,6 +1824,7 @@ A canvas game draws itself on an HTML canvas: one rectangle on the page that the
 - [yishao dingyin](https://vibecruiser.com/v/k10t0--yishao-dingyin?ref=picks) - 《一勺定音》是一款关于手抖、稳准和午餐尊严的竖屏网页小游戏。你是一名刚上岗的打饭师傅，在五分钟的“打饭师傅的一周”里，给五位同学、六位同学、七位同学……直到周五加餐日的九位同学打饭。按住菜盆，手停稳，分量会慢慢涨；开始拖动，加量自动停；拖得太快汁水会滴，松手落在餐盘中央才算漂亮。… · [source](https://github.com/k10t0/yishao-dingyin)
 - [kungur balloon](https://vibecruiser.com/v/a750ak-blip--kungur-balloon?ref=picks) - Аркадная игра\: воздушный шар летит над городами России, уворачиваясь от деревьев, туч и птиц. Со сменой времени суток, бонусами и таблицей… · [source](https://github.com/a750ak-blip/kungur-balloon)
 - [museum treasures](https://vibecruiser.com/v/katherine6741--museum-treasures?ref=picks) - Museum Treasures is a browser-based 3D museum maze game designed for the June 2026 IBL project at St. Stephen's College Preparatory School… · [source](https://github.com/katherine6741/museum-treasures)
+- [deep unknown](https://vibecruiser.com/v/unicalus--deep-unknown?ref=picks) - Deep Unknown is a lightweight HTML5 Canvas underground mining and exploration game that runs directly in desktop and mobile browsers with… · [source](https://github.com/unicalus/deep-unknown)
 - [pitch clash](https://vibecruiser.com/v/tsk1234ai-cell--pitch-clash?ref=picks) - A self-contained 5-a-side top-down arcade football game playable in any browser — no installs or build step required. Modes\: vs AI… · [source](https://github.com/tsk1234ai-cell/pitch-clash) ⭐ 1
 - [Hero Kai pythonia quest](https://vibecruiser.com/v/avescheong--hero-kai-pythonia-quest?ref=picks) - A 100% non-violent, compassion-first 2D pixel/chibi arcade platformer for young learners set in Pythonia — 11 bigger 3-Act worlds blending… · [source](https://github.com/avescheong/Hero_Kai_pythonia_quest)
 - [Neon Slice Game](https://vibecruiser.com/v/gowtham-gangster--neon-slice-game?ref=picks) - Real-Time Finger-Tracking Arcade Game — Built for Web &amp; Android Sweep your fingertip or open hand to slice cyber-orbs, pinch to magnetize &amp;… · [source](https://github.com/Gowtham-gangster/Neon-Slice-Game)
@@ -1833,9 +1836,8 @@ A canvas game draws itself on an HTML canvas: one rectangle on the page that the
 - [Carrom Multiplayer Game](https://vibecruiser.com/v/marwat-12--carrom-multiplayer-game?ref=picks) - ▶ Watch the full 25-second Carrom Royal trailer — slide the striker, line up your shot, pocket the queen, and cover with your coin for +50… · [source](https://github.com/marwat-12/Carrom-Multiplayer-Game) ⭐ 1
 - [neon fist](https://vibecruiser.com/v/r414999895-source--neon-fist?ref=picks) - 从落日天台打到极夜之巅，击败 40 名敌人。捡起对手掉落的武器，必杀技也会随之改变。用长枪突围，或等敌人围上来，再用战锤一击震开。 开局按 E 捡起长剑。用 W / S 和敌人站到同一排，靠近后按住 J 连击。 留意左上角的能量条。等敌人排成一线，按 L 释放「裂光斩」。… · [source](https://github.com/r414999895-source/neon-fist)
 - [the last echo](https://vibecruiser.com/v/animegpu01-del--the-last-echo?ref=picks) - A hand-drawn 2D Metroidvania that runs entirely in your browser — no install, no build step, no external assets. You are Wren, the last… · [source](https://github.com/animegpu01-del/the-last-echo)
-- [hexa forge](https://vibecruiser.com/v/zhangperry--hexa-forge?ref=picks) - A crisp, zero-dependency HTML5 hexagonal merge puzzle built for multi-platform web portals (CrazyGames, GameMonetize, Y8, GamePix, itch.io)… · [source](https://github.com/ZhangPerry/hexa-forge)
 
-[See all 501 on VibeCruiser →](https://vibecruiser.com/t/canvas-game?ref=picks)
+[See all 503 on VibeCruiser →](https://vibecruiser.com/t/canvas-game?ref=picks)
 
 ## Arcade games
 
@@ -1847,17 +1849,17 @@ Arcade games are built for the short, sharp session: simple controls, a score to
 - [fruit blade](https://vibecruiser.com/v/asv3nd3r--fruit-blade?ref=picks) - I started with a rainy night on a mountain road in Gunma, Japan. Then I wondered what would happen if a watermelon jumped out of the… · [source](https://github.com/asv3nd3r/fruit-blade) ⭐ 1
 - [PoliceChaseDriftGodot](https://vibecruiser.com/v/tiago-xavier-braga--policechasedriftgodot?ref=picks) - An arcade chase game\: you drive through a city block while police cars spawn at the farthest point and hunt you down. Every hit costs… · [source](https://github.com/tiago-xavier-braga/PoliceChaseDriftGodot)
 - [hoops88](https://vibecruiser.com/v/carlossardo--hoops88?ref=picks) - ▶ Play HOOPS '88 online No install, no build step, no dependencies. Just open it and shoot. Hold the shoot key to charge the power meter… · [source](https://github.com/CarlosSardo/hoops88) ⭐ 2
-- [contribrick](https://vibecruiser.com/v/madhukoseke--contribrick?ref=picks) - A retro arcade brick breaker where the bricks are your GitHub contribution graph. Enter any username, and every year of their history… · [source](https://github.com/madhukoseke/contribrick)
-- [bot pong](https://vibecruiser.com/v/finnbots--bot-pong?ref=picks) - Bot Pong\: A paddle duel against Cam — first to 11 wins. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/bot-pong)
-- [bot smash](https://vibecruiser.com/v/finnbots--bot-smash?ref=picks) - Bot Smash\: Bounce the ball and smash every brick. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/bot-smash)
-- [botbert](https://vibecruiser.com/v/finnbots--botbert?ref=picks) - BOTBERT\: Hop on every cube to change its colour. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/botbert)
-- [botburner](https://vibecruiser.com/v/finnbots--botburner?ref=picks) - BOTBURNER\: Fly the jet and shoot down enemy planes. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/botburner)
-- [botford](https://vibecruiser.com/v/finnbots--botford?ref=picks) - BotFord\: Dig, grab the beads, reach the bay. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/botford)
-- [botman](https://vibecruiser.com/v/finnbots--botman?ref=picks) - BOTMAN\: Eat every bead. Dodge the hunters. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/botman)
-- [botrun](https://vibecruiser.com/v/finnbots--botrun?ref=picks) - BOTRUN\: Race to each checkpoint before time runs out. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/botrun)
-- [bubblebot](https://vibecruiser.com/v/finnbots--bubblebot?ref=picks) - BubbleBot\: Trap enemies in bubbles, then pop them. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/bubblebot)
+- [glimt](https://vibecruiser.com/v/runej42-stack--glimt?ref=picks) - A maze game about a firefly gathering light in dark gardens. Made by Rune Johansen. Gather all the light seeds, and the gate opens. Watch… · [source](https://github.com/runej42-stack/glimt)
+- [neon beat drop 2027](https://vibecruiser.com/v/michaliskarwath-a11y--neon-beat-drop-2027?ref=picks) - Free 4-lane synthwave rhythm game for the browser (HTML5) · [source](https://github.com/michaliskarwath-a11y/neon-beat-drop-2027)
+- [roche limit](https://vibecruiser.com/v/lukecele--roche-limit?ref=picks) - Fast-paced HTML5 galactic asteroid survival arcade game built with PixiJS 8, Rapier2D (WASM), GSAP, and TypeScript + Vite. Absorb smaller… · [source](https://github.com/Lukecele/roche-limit)
+- [dragon by dusk](https://vibecruiser.com/v/furkiozknn--dragon-by-dusk?ref=picks) - English\: free browser game, play it here. The title screen has a TR/EN button. Şişenin içinde küçük bir koy, koyda koca bir koi balığı… · [source](https://github.com/Furkiozknn/dragon-by-dusk)
+- [rattle city](https://vibecruiser.com/v/talhabarnar--rattle-city?ref=picks) - A free top-down tank game that runs in your browser. Defend your base, fight through 20 city stages and six mini dungeons with bosses… · [source](https://github.com/talhabarnar/rattle-city)
+- [tennis](https://vibecruiser.com/v/anh-ld--tennis?ref=picks) - Smart rivals that learn your habits. Live weather and TV replays. Inspired by the tennis game by gamedesign.jp Sounds\: free files (CC0, CC… · [source](https://github.com/anh-ld/tennis)
+- [Pac man](https://vibecruiser.com/v/uyen666--pac-man?ref=picks) - Playable Industrial Retro CRT Endless Survival Pac-Man Built with HTML5 Canvas 2D &amp; Fixed-Timestep Physics 結合復古 CRT… · [source](https://github.com/Uyen666/Pac-man)
+- [tiny arcade](https://vibecruiser.com/v/bite-arcade--tiny-arcade?ref=picks) - A growing collection of 257+ handpicked retro and pixel-art arcade games, preserving classic vintage gaming aesthetics and nostalgic… · [source](https://github.com/bite-arcade/tiny-arcade)
+- [matador](https://vibecruiser.com/v/johannesrabauer--matador?ref=picks) - A slapstick dodging game for one or two players on one device. Red is wet paint, and bulls charge whoever wears the most of it. You have no… · [source](https://github.com/JohannesRabauer/matador)
 
-[See all 754 on VibeCruiser →](https://vibecruiser.com/t/arcade?ref=picks)
+[See all 777 on VibeCruiser →](https://vibecruiser.com/t/arcade?ref=picks)
 
 ## Puzzle games
 
@@ -1867,19 +1869,19 @@ Puzzle games are about thinking, not reflexes: sliding tiles, matching colors, l
 - [2025 adhoc blooming garden](https://vibecruiser.com/v/in0ho1no--2025-adhoc-blooming-garden?ref=picks) - 植物の成長をテーマにした2048風パズルゲーム このゲームは100% AIによって作成されました。 作成方法\: Vibe Coding（自然言語での対話的プログラミング）… · [source](https://github.com/in0ho1no/2025-adhoc-blooming-garden)
 - [twin tales spot difference](https://vibecruiser.com/v/risman8--twin-tales-spot-difference?ref=picks) - A spot-the-difference game in a single HTML file. Two near-identical illustrated scenes sit side by side; click every difference you can… · [source](https://github.com/risman8/twin-tales-spot-difference)
 - [vitra](https://vibecruiser.com/v/sandeep-aipm--vitra?ref=picks) - A cozy stained glass puzzle. Drag colourful glass shards into an empty leaded window until the picture is complete, then watch it light up… · [source](https://github.com/Sandeep-AIPM/vitra)
+- [rubiks cube mobile v2](https://vibecruiser.com/v/musel67--rubiks-cube-mobile-v2?ref=picks) - Un cube interactif à explorer seul ou à deux. Un navigateur récent suffit pour jouer, même sans connexion. L’interface et les consignes… · [source](https://github.com/Musel67/rubiks-cube-mobile-v2)
+- [call me a taxi](https://vibecruiser.com/v/rusheekb--call-me-a-taxi?ref=picks) - A comedy for two people and one keyboard. "Call me a taxi!" "You're a taxi!" And he is, for as long as she holds the word. Edie Tuck and… · [source](https://github.com/Rusheekb/call-me-a-taxi)
+- [2p](https://vibecruiser.com/v/rusheekb--2p?ref=picks) - A comedy for two people and one keyboard. "Call me a taxi!" "You're a taxi!" And he is, for as long as she holds the word. Edie Tuck and… · [source](https://github.com/Rusheekb/2p)
+- [longshadow](https://vibecruiser.com/v/ggdance--longshadow?ref=picks) - The sun moves. Your towers stay put. Play in the browser · Download the single HTML file Place towers so their shadows cool the embers… · [source](https://github.com/ggdance/longshadow)
+- [pic pop](https://vibecruiser.com/v/aayush-plays--pic-pop?ref=picks) - A picture puzzle game for the browser and Android. Swap and spin tiles to rebuild each picture, then watch it pop. 40 levels that add… · [source](https://github.com/aayush-plays/pic-pop)
+- [light](https://vibecruiser.com/v/iammfk--light?ref=picks) - «نور» یک بازی معمایی تک‌نفره است. روی تخته‌ای ۸×۸، چراغ‌ها را روی ریل جابه‌جا کنید تا سایهٔ دیوارها تغییر کند و راهی برای رساندن ربات به… · [source](https://github.com/IamMFK/light)
+- [game galleal age](https://vibecruiser.com/v/captainvalor--game-galleal-age?ref=picks) - Really fancy fan art/fiction. A first-person puzzle island game in the spirit of Myst and Riven, built from one person's pencil maps… · [source](https://github.com/CaptainValor/game-galleal-age)
+- [a stage for atrisa](https://vibecruiser.com/v/amupouya--a-stage-for-atrisa?ref=picks) - 아트리사를 위한 무대 · A Christmas adventure in Seoul, made for Atrisa Ghafari by Pouya. A white cat waits beside a sealed envelope. Across the… · [source](https://github.com/amupouya/a-stage-for-atrisa)
+- [just maths](https://vibecruiser.com/v/kuragestudios--just-maths?ref=picks) - / landing page (features, screenshots, download links). /play/ the game, full window. /game/ the raw Unity WebGL build (copied from the… · [source](https://github.com/kuragestudios/just-maths)
 - [blast architect](https://vibecruiser.com/v/hjk41--blast-architect?ref=picks) - BLAST//ARCHITECT (爆破大师) — 2D Structural Physics Demolition &amp; Hollywood Pyrotechnics HTML5 Game · [source](https://github.com/hjk41/blast-architect)
 - [noon game](https://vibecruiser.com/v/evglevin--noon-game?ref=picks) - NOON is a free 3D puzzle game inspired by TENET, played in your browser with nothing to install and no account. Across twelve missions in… · [source](https://github.com/evglevin/noon-game)
-- [bot merge](https://vibecruiser.com/v/finnbots--bot-merge?ref=picks) - Bot Merge\: Drag matching Bots together to grow them. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/bot-merge)
-- [codebot](https://vibecruiser.com/v/finnbots--codebot?ref=picks) - CODEBOT\: Guess the Bot's secret colour code. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/codebot)
-- [connectbot](https://vibecruiser.com/v/finnbots--connectbot?ref=picks) - CONNECTBOT\: Get four in a row before the Bot. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/connectbot)
-- [drum push](https://vibecruiser.com/v/finnbots--drum-push?ref=picks) - DRUM PUSH\: Push every drum onto a plate. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/drum-push)
-- [finndots](https://vibecruiser.com/v/finnbots--finndots?ref=picks) - Finndots\: Close a square, it's yours, go again. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/finndots)
-- [flagbot](https://vibecruiser.com/v/finnbots--flagbot?ref=picks) - FLAGBOT\: Name the flag hidden behind the plates. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/flagbot)
-- [flipbot](https://vibecruiser.com/v/finnbots--flipbot?ref=picks) - FLIPBOT\: Trap the Bot's discs to flip them your colour. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/flipbot)
-- [globot](https://vibecruiser.com/v/finnbots--globot?ref=picks) - GLOBOT\: Cross the world one border at a time. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/globot)
-- [jambot](https://vibecruiser.com/v/finnbots--jambot?ref=picks) - JAMBOT\: Slide the buses. Drive Bot 2969 out. A FinnBots robot game, free to play in your browser. finnstergram.com · [source](https://github.com/FinnBots/jambot)
 
-[See all 558 on VibeCruiser →](https://vibecruiser.com/t/puzzle?ref=picks)
+[See all 570 on VibeCruiser →](https://vibecruiser.com/t/puzzle?ref=picks)
 
 ## Pwa games
 
@@ -1889,19 +1891,19 @@ A PWA, or progressive web app, is a website that can install like an app: it get
 - [Fawiwe F1](https://vibecruiser.com/v/miluchinopro--fawiwe-f1?ref=picks) - Juego de Fórmula 1 gratis que se juega en el navegador, en español. Sos ingeniero, jefe de equipo o piloto en cualquier temporada de 1950 a… · [source](https://github.com/Miluchinopro/Fawiwe-F1)
 - [StrumPad](https://vibecruiser.com/v/tagtthespellcaster--strumpad?ref=picks) - StrumPad v1.5.5 is a browser-based, vintage-style chord machine and analog-modeled synthesizer designed for playing chords, exploring… · [source](https://github.com/TagtTheSpellcaster/StrumPad)
 - [herois de pixel](https://vibecruiser.com/v/vasconcellosgabriel--herois-de-pixel?ref=picks) - Plataforma 2D em pixel art (personagens e inimigos em alta resolução, 2x o cenário), feita em HTML5 Canvas + JavaScript puro (sem build… · [source](https://github.com/VasconcellosGabriel/herois-de-pixel)
+- [mundodamaria](https://vibecruiser.com/v/joaocronemberger10--mundodamaria?ref=picks) - Um mundo 3D de faz de conta que cabe no navegador. Crie personagens e brinque em cinco lugares\: casa, salão, feirinha, praia e palco. Sem… · [source](https://github.com/joaocronemberger10/mundodamaria) ⭐ 1
+- [fly4me showcase](https://vibecruiser.com/v/gnos28--fly4me-showcase?ref=picks) - A browser shoot 'em up whose enemies see your shots coming, and dodge them. 3D arcade action on phone and desktop, nothing to install. ▶… · [source](https://github.com/gnos28/fly4me-showcase)
+- [roche limit](https://vibecruiser.com/v/lukecele--roche-limit?ref=picks) - Fast-paced HTML5 galactic asteroid survival arcade game built with PixiJS 8, Rapier2D (WASM), GSAP, and TypeScript + Vite. Absorb smaller… · [source](https://github.com/Lukecele/roche-limit)
+- [ilon oyini](https://vibecruiser.com/v/abduaziz2004--ilon-oyini?ref=picks) - Klassik ilon o'yini, brauzerda ishlaydi. Sof JavaScript va Canvas, kutubxonalarsiz. 8 ta daraja\: har birining o'z devorlari va tezligi bor… · [source](https://github.com/Abduaziz2004/ilon-oyini) ⭐ 1
+- [bike therapy](https://vibecruiser.com/v/amriteditss-tech--bike-therapy?ref=picks) - A fast, free, golden-hour 3D downhill mountain-bike game that runs entirely in your browser. Carve a procedurally generated ridge, launch… · [source](https://github.com/amriteditss-tech/bike-therapy)
 - [snake game python](https://vibecruiser.com/v/deuvarney--snake-game-python?ref=picks) - A classic Snake game built with pygame-ce. Steer the snake around a grid, eat the food to grow, and avoid the walls and your own body. Fill… · [source](https://github.com/deuvarney/snake_game_python)
 - [last fry](https://vibecruiser.com/v/wind127--last-fry?ref=picks) - The gull named “You Have It” snatched the fry with 0.1 seconds left. What if you'd saved one more dash? Waiting for dinner? Give four… · [source](https://github.com/wind127/last-fry) ⭐ 1
 - [thoothukudi deva](https://vibecruiser.com/v/mcmrobin--thoothukudi-deva?ref=picks) - Works in any modern browser on PC, Mac and phones (turn your phone sideways; touch buttons appear on screen). Tap INSTALL APP on the title… · [source](https://github.com/mcmrobin/thoothukudi_deva)
 - [crownfall](https://vibecruiser.com/v/macemek--crownfall?ref=picks) - One king. The black court. Thirteen floors. A turn-based chess roguelike in pixel art. It runs in your browser, with no dependencies and no… · [source](https://github.com/MAcemek/crownfall)
 - [swirlpop](https://vibecruiser.com/v/poptapgames--swirlpop?ref=picks) - A free lollipop idle clicker game. Tap the giant lollipop, buy makers, unlock new worlds, and build a candy empire. Works offline after the… · [source](https://github.com/poptapgames/swirlpop)
 - [BumperPool](https://vibecruiser.com/v/darkoboesmans--bumperpool?ref=picks) - Belgian tap billiards (golfbiljart) in the browser, set in a smoky low-poly café with a PS2 look. The rules follow the GZV spelreglement… · [source](https://github.com/DarkoBoesmans/BumperPool)
-- [loose lines](https://vibecruiser.com/v/nickcason--loose-lines?ref=picks) - A drifting racer inside a sketchbook. The car is finished. Everything else is still a drawing, and you are the one drawing it. Play\: (phone… · [source](https://github.com/NickCason/loose-lines)
-- [star vanguard ts](https://vibecruiser.com/v/suketech-dev--star-vanguard-ts?ref=picks) - เกมยิงตะลุยอวกาศแนวตั้งสไตล์ Pure 16-Bit Pixel Art Vertical Shmup Roguelite สำหรับมือถือและเว็บ พัฒนาด้วย Vite + TypeScript (strict) +… · [source](https://github.com/suketech-dev/star-vanguard-ts)
-- [keykin](https://vibecruiser.com/v/glaucia86--keykin?ref=picks) - Your Codex year in review, starting in 2026. Turn a year or a single month of activity into a keyboard companion you can play with, a… · [source](https://github.com/glaucia86/keykin)
-- [hilberts wardrobe](https://vibecruiser.com/v/sanh2o--hilberts-wardrobe?ref=picks) - An endless cloakroom of lit alcoves, each holding something to wear. Pick a piece, see it on a figure in the mirror, and walk right until… · [source](https://github.com/sanh2o/hilberts-wardrobe)
-- [hilberts kitchen](https://vibecruiser.com/v/sanh2o--hilberts-kitchen?ref=picks) - An endless tiled wall of lit alcoves, each holding a food. Pick one, pick what happens to it, walk right to the next wall, and repeat until… · [source](https://github.com/sanh2o/hilberts-kitchen)
 
-[See all 404 on VibeCruiser →](https://vibecruiser.com/t/pwa?ref=picks)
+[See all 413 on VibeCruiser →](https://vibecruiser.com/t/pwa?ref=picks)
 
 ## AI games
 
@@ -1945,7 +1947,7 @@ These are projects their creators tagged for mobile: games and toys meant to wor
 - [sudoku pro](https://vibecruiser.com/v/claireaicodes--sudoku-pro?ref=picks) - Mobile-friendly Sudoku web app - dark theme, notes, undo, timer, offline play · [source](https://github.com/ClaireAICodes/sudoku-pro)
 - [ascend](https://vibecruiser.com/v/sudosilo--ascend?ref=picks) - Ascend is a vertical platformer for phones and browsers. It is for anyone who wants a quick climbing game. The player climbs endless… · [source](https://github.com/sudosilo/ascend)
 
-[See all 256 on VibeCruiser →](https://vibecruiser.com/t/mobile?ref=picks)
+[See all 259 on VibeCruiser →](https://vibecruiser.com/t/mobile?ref=picks)
 
 ## Open source games
 
@@ -1958,16 +1960,16 @@ Every project on this stop is open source: the code is public, usually on GitHub
 - [capybara delivery 3d](https://vibecruiser.com/v/21cabbagee--capybara-delivery-3d?ref=picks) - Play as a chill capybara delivering food on a bicycle. Stack orders to the sky, manage deliveries on your in-game smartphone, cruise… · [source](https://github.com/21cabbagee/capybara-delivery-3d)
 - [sangeet nights](https://vibecruiser.com/v/kashafs98--sangeet-nights?ref=picks) - A browser-based 3D Bollywood party game — pick a character, wander a neon sangeet, and finish five tasks before the music runs out. A tiny… · [source](https://github.com/KashafS98/sangeet-nights)
 - [event horizon runner](https://vibecruiser.com/v/anuj52--event-horizon-runner?ref=picks) - Welcome to Event Horizon Runner! It's a fun survival game I put together using HTML5 Canvas with realistic physics. Built with a little… · [source](https://github.com/Anuj52/event-horizon-runner)
+- [son sinyal](https://vibecruiser.com/v/huseyinakaraca--son-sinyal?ref=picks) - Çökmüş bir iletişim ağını yeniden ayağa kaldırmaya çalıştığın, harici model, doku veya ses dosyası kullanmadan tamamen prosedürel olarak… · [source](https://github.com/huseyinakaraca/son-sinyal)
+- [pic pop](https://vibecruiser.com/v/aayush-plays--pic-pop?ref=picks) - A picture puzzle game for the browser and Android. Swap and spin tiles to rebuild each picture, then watch it pop. 40 levels that add… · [source](https://github.com/aayush-plays/pic-pop)
+- [the run](https://vibecruiser.com/v/tetranet2020--the-run?ref=picks) - An open source 3D driving game in the browser\: one road through the French Riviera, Normandy, the Alps and the Canadian Rockies, built on… · [source](https://github.com/tetranet2020/the-run)
 - [roco](https://vibecruiser.com/v/asancheza--roco?ref=picks) - Jugar en el navegador · Miami Express · Código fuente Arcade 3D de transporte con siete vehículos originales\: Roco, bici cargo, moto… · [source](https://github.com/asancheza/roco)
 - [no such thing yet](https://vibecruiser.com/v/smresponsibilities--no-such-thing-yet?ref=picks) - Type a noun and an adjective to spawn deterministic physics objects in your browser. Words turn into objects\: try giant anvil, flaming… · [source](https://github.com/smresponsibilities/no-such-thing-yet)
 - [FrontierLords](https://vibecruiser.com/v/stanleyll0yd--frontierlords?ref=picks) - A village at the edge of the map. One hero. And just enough trouble for one more turn. Frontier Lords is a solo, turn-based fantasy game… · [source](https://github.com/StanleyLl0yd/FrontierLords)
 - [Kairo](https://vibecruiser.com/v/arisudan--kairo?ref=picks) - KAIRO is a browser-based 3D open-world coastal township and living-world simulation. The goal is to build a place people can enter through… · [source](https://github.com/Arisudan/Kairo) ⭐ 1
 - [grand ietf auto](https://vibecruiser.com/v/thevot--grand-ietf-auto?ref=picks) - You MUST follow the rules. You SHOULD behave. You MAY cause chaos. GRAND IETF AUTO\: RFC City is a fast, free, open-source 2D top-down… · [source](https://github.com/thevot/grand-ietf-auto)
-- [organ lab](https://vibecruiser.com/v/ryanbihai--organ-lab?ref=picks) - 18 human organs. Zero .glb files. Zero textures. 100% procedural code in the browser. Every organ in Organ Lab is generated purely from… · [source](https://github.com/ryanbihai/organ-lab)
-- [new earth](https://vibecruiser.com/v/banana-intelligence-dot-ai--new-earth?ref=picks) - A browser game. Pull back, launch one rocket from Earth, and let gravity bend it to a new Earth. No steering. 100 levels. Play it\: (the old… · [source](https://github.com/banana-intelligence-dot-ai/new-earth)
-- [prism snap](https://vibecruiser.com/v/zhangperry--prism-snap?ref=picks) - An original, ultra-lightweight (&lt; 50 KB) one-button orbital timing arcade puzzle game built with pure HTML5 Canvas 2D and procedural… · [source](https://github.com/ZhangPerry/prism-snap)
 
-[See all 198 on VibeCruiser →](https://vibecruiser.com/t/open-source?ref=picks)
+[See all 203 on VibeCruiser →](https://vibecruiser.com/t/open-source?ref=picks)
 
 ## p5.js games
 
@@ -1998,6 +2000,7 @@ WebGPU is the newest way for a web page to use your graphics card, built for bot
 - [silksong webport](https://vibecruiser.com/v/30nnguyen--silksong-webport?ref=picks) - Play the FULLY FIXED AND WORKING Port Now (No Download Required)\: Prefer a single .html file? Download silksong.html (right-click → Save… · [source](https://github.com/30nnguyen/silksong-webport) ⭐ 4
 - [hollow](https://vibecruiser.com/v/yahelrosenblum--hollow?ref=picks) - Draw a room. Hear it. Hollow is a free sound simulator that runs in your browser. Draw walls, doors and columns, clap, and hear what that… · [source](https://github.com/yahelrosenblum/hollow)
 - [mountain king](https://vibecruiser.com/v/starknightt--mountain-king?ref=picks) - A sword fight against a mountain, in a browser tab. A green valley in the morning, grass and flowers in the wind, and a hill in the middle… · [source](https://github.com/StarKnightt/mountain-king)
+- [slimelight](https://vibecruiser.com/v/elevchyt--slimelight?ref=picks) - A million slime mold cells, simulated live on your graphics card. Every cell follows three rules\: smell the trail ahead, turn towards the… · [source](https://github.com/elevchyt/slimelight)
 - [space survivors](https://vibecruiser.com/v/hight1337--space-survivors?ref=picks) - A space survivors-like that runs in the browser. Fly a ship, fight off the swarm, collect scrap and spend it on a station that helps you… · [source](https://github.com/hight1337/space-survivors)
 - [life webgpu](https://vibecruiser.com/v/dariocazzani--life-webgpu?ref=picks) - Open the simulator · Compare motion and fading · Read the research note Run Conway’s Game of Life on a 3000 × 3000 wraparound board in your… · [source](https://github.com/dariocazzani/life-webgpu)
 - [living math](https://vibecruiser.com/v/cstsortan--living-math?ref=picks) - Creatures that glide, spin, pulse and give birth, out of one short equation. This is Lenia, a smooth relative of Conway's Game of Life… · [source](https://github.com/cstsortan/living-math)
@@ -2009,9 +2012,8 @@ WebGPU is the newest way for a web page to use your graphics card, built for bot
 - [prism core 3d](https://vibecruiser.com/v/vanisenya--prism-core-3d?ref=picks) - Swing a gyroscope through rings of porcelain, crystal and titanium. Hit a gold core to start a chain reaction, then spend the shards on… · [source](https://github.com/vanisenya/prism-core-3d)
 - [shader garden](https://vibecruiser.com/v/5um-4n--shader-garden?ref=picks) - A curated, zero-dependency interactive generative art &amp; physics gallery built with pure HTML5 Canvas 2D and WebGPU. Every piece runs… · [source](https://github.com/5UM-4N/shader-garden) ⭐ 1
 - [starforge](https://vibecruiser.com/v/norwinyu--starforge?ref=picks) - 代号 starforge。一款运行在浏览器里的开放世界进化动作游戏：主角重生到一颗被晶化星兽占据的冰封殖民星，从一座据点起步，把打倒的强敌熔进身体，一步步夺回母星、升入轨道、走向恒星系。核心循环只有一句：打倒强敌 → 熔进身体 → 变得更强 → 能去更大的地方。 游戏本体：… · [source](https://github.com/NorwinYu/starforge)
-- [Deep Sea Garden](https://vibecruiser.com/v/stdwang--deep-sea-garden?ref=picks) - 基于 WebGPU / WGSL 与 Web Audio 实时程序化生成的纯浏览器海底探索世界：海床峡谷、海藻森林、沉船与鱼群全部由 GPU 计算着色器实时雕刻生成，无外部贴图与模型文件。 在线试玩 · 项目源码（需桌面端 Chrome / Edge 等支持 WebGPU… · [source](https://github.com/STDwang/Deep_Sea_Garden)
 
-[See all 189 on VibeCruiser →](https://vibecruiser.com/t/webgpu?ref=picks)
+[See all 193 on VibeCruiser →](https://vibecruiser.com/t/webgpu?ref=picks)
 
 ## 3D games
 
@@ -2021,6 +2023,9 @@ WebGPU is the newest way for a web page to use your graphics card, built for bot
 - [INFINIGEN Explorer](https://vibecruiser.com/v/punitpritam788--infinigen-explorer?ref=picks) - Generate. Explore. Customize. Replace. Export. Build. INFINIGEN Explorer is an experimental browser-based world-generation toolkit built… · [source](https://github.com/Punitpritam788/INFINIGEN-Explorer)
 - [3D HTML Game](https://vibecruiser.com/v/1oth3r--3d-html-game?ref=picks) - I had help from GPT to make a fun little 3D web game. In this web game, you can jump, fall over, spin, and do lots of parkour as a funny… · [source](https://github.com/1OTH3R/3D-HTML-Game)
 - [forbidden city 3d](https://vibecruiser.com/v/keyelifeai--forbidden-city-3d?ref=picks) - A single-file (8.70 MB), zero-server, offline-playable 3D action-adventure game built with GPT-6.3 Astra, Blender 5.2.1 (bpy), and… · [source](https://github.com/keyelifeai/forbidden-city-3d)
+- [rickshaw rumble](https://vibecruiser.com/v/slazyverse--rickshaw-rumble?ref=picks) - Race auto rickshaws across India. Steal your rivals' passengers on the way. A 3D racing game that opens in a browser tab. No download, no… · [source](https://github.com/slazyverse/rickshaw-rumble)
+- [yunlu continent](https://vibecruiser.com/v/andyds-dev--yunlu-continent?ref=picks) - 一个手绘动画风格的 3D 步行冒险游戏。你是一个穿过光门来到异世界的旅人，走过草原小镇、运河之城和云涡下的天空之都，学会生活，也学会告别。 画面用 three.js 绘制，物理用 Rapier。地形、天空、云、山、村子和水都由代码生成。 · [source](https://github.com/andyds-dev/yunlu-continent)
+- [a stage for atrisa](https://vibecruiser.com/v/amupouya--a-stage-for-atrisa?ref=picks) - 아트리사를 위한 무대 · A Christmas adventure in Seoul, made for Atrisa Ghafari by Pouya. A white cat waits beside a sealed envelope. Across the… · [source](https://github.com/amupouya/a-stage-for-atrisa)
 - [noon game](https://vibecruiser.com/v/evglevin--noon-game?ref=picks) - NOON is a free 3D puzzle game inspired by TENET, played in your browser with nothing to install and no account. Across twelve missions in… · [source](https://github.com/evglevin/noon-game)
 - [journey of worlds](https://vibecruiser.com/v/bettabender--journey-of-worlds?ref=picks) - A free multiplayer 3D sandbox that runs in your browser. One big shared world for everyone\: build, drive, sail, fly, tame animals, fight… · [source](https://github.com/bettabender/journey-of-worlds)
 - [berantas parkir liar](https://vibecruiser.com/v/hiu-sawah--berantas-parkir-liar?ref=picks) - Game aksi 3D di browser dengan latar jalanan Bandung. Bebaskan semua titik parkir liar sampai jadi parkir gratis. Papan skor tersimpan di… · [source](https://github.com/hiu-sawah/berantas-parkir-liar)
@@ -2029,11 +2034,8 @@ WebGPU is the newest way for a web page to use your graphics card, built for bot
 - [midmile](https://vibecruiser.com/v/micknorj--midmile?ref=picks) - Midmile is an open-ended drive along mountain roads, through forests and across rivers. Explore at your own pace with no destination or… · [source](https://github.com/micknorj/midmile)
 - [czarek i kefir](https://vibecruiser.com/v/patrykkow--czarek-i-kefir?ref=picks) - A small 3D browser game about two real dogs. Pick one and take him for a walk. Play (desktop or phone, in Polish) Czarek runs around a park… · [source](https://github.com/patrykkow/czarek-i-kefir)
 - [gomitolo](https://vibecruiser.com/v/nowii-core--gomitolo?ref=picks) - A Modular 3D Browser Game Built with Vanilla JavaScript and Bundled Three.js Gomitolo is a modular 3D browser game built with vanilla… · [source](https://github.com/nowii-core/gomitolo)
-- [rumando open game](https://vibecruiser.com/v/syake868327-web--rumando-open-game?ref=picks) - 個包装の上端のギザギザから細いフィルム帯を縦（上→下）にピリピリ裂き、途中でフィルムをちぎらず・繊細なクレープ生地を欠けさせずに取り出すリアル3Dブラウザゲームです。 スマホ・PCどちらでも遊べて、オンラインランキングで腕前を競えます。 STEP 1：ギザギザから縦に細く裂く… · [source](https://github.com/syake868327-web/rumando-open-game)
-- [car town](https://vibecruiser.com/v/superax23--car-town?ref=picks) - 一款为 4 岁左右孩子设计的中文汽车游戏。用手指点一点、拖一拖，就能给小车喷漆、开工程车修路，或驾驶消防车去救援。游戏使用 TypeScript、Three.js 和 Vite，无需游戏账号或后端服务。… · [source](https://github.com/superax23/car-town)
-- [suiteball](https://vibecruiser.com/v/benklingeler--suiteball?ref=picks) - A 3D browser game about buying too much marketing software. Roll through the office, swallow every tool that is smaller than you, and get… · [source](https://github.com/benklingeler/suiteball)
 
-[See all 207 on VibeCruiser →](https://vibecruiser.com/t/3d-game?ref=picks)
+[See all 212 on VibeCruiser →](https://vibecruiser.com/t/3d-game?ref=picks)
 
 ## Action games
 
@@ -2059,6 +2061,8 @@ Action games test your hands: dodging, jumping, aiming and reacting faster than 
 Educational games teach while you play: typing drills, math challenges, coding puzzles, geography quizzes, science simulations and language practice.
 
 - [mchess](https://vibecruiser.com/v/vafran--mchess?ref=picks) - A complete, single-file chess game built for children learning to play. No installation. No internet. No accounts. Open the .html file in… · [source](https://github.com/vafran/mchess)
+- [rubiks cube mobile v2](https://vibecruiser.com/v/musel67--rubiks-cube-mobile-v2?ref=picks) - Un cube interactif à explorer seul ou à deux. Un navigateur récent suffit pour jouer, même sans connexion. L’interface et les consignes… · [source](https://github.com/Musel67/rubiks-cube-mobile-v2)
+- [Physics Lab](https://vibecruiser.com/v/citromoseper--physics-lab?ref=picks) - Build mechanisms and watch them move, in the browser\: bars, wheels, gears, springs, dampers, ropes and motors, with graphs of anything they… · [source](https://github.com/CITROMOSEPER/Physics-Lab)
 - [slovobeg](https://vibecruiser.com/v/whiterabbit74--slovobeg?ref=picks) - A 3D runner that teaches kids English words. A Russian word appears at the top, gates with English words come up the road, and you run… · [source](https://github.com/whiterabbit74/slovobeg)
 - [planet explorer](https://vibecruiser.com/v/steven-huang--planet-explorer?ref=picks) - 面向儿童的沉浸式 3D 地球、太阳系与动物科普游戏。通过交互式星图进入地球、地貌和动物栖息地，观察生物、听普通话故事、答题收集星星。无需登录，进度由浏览器本地保存。 以下为最终版游戏在浏览器中的实际渲染画面；手机截图使用移动端尺寸模拟。点击图片可查看原图。… · [source](https://github.com/Steven-Huang/planet-explorer)
 - [signal harbor](https://vibecruiser.com/v/munsik--signal-harbor?ref=picks) - A ferry has broken up on the reef. Steer toward the orange rafts, answer calls from the harbor and get the crew back before the wave… · [source](https://github.com/Munsik/signal-harbor)
@@ -2071,19 +2075,17 @@ Educational games teach while you play: typing drills, math challenges, coding p
 - [golden heroes](https://vibecruiser.com/v/ruslanlizogub--golden-heroes?ref=picks) - Яскрава музична фентезі-гра у браузері, створена татом для чотирирічної доньки. Обери одну з трьох чарівних героїнь — Румі, Міру або Зої… · [source](https://github.com/RuslanLizogub/golden-heroes)
 - [honda cd70 physics simulator](https://vibecruiser.com/v/omerktk--honda-cd70-physics-simulator?ref=picks) - It models real-time 4-stroke engine kinematics, thermodynamic heat transfer, 4T 20W-40 oil viscosity curves, convective fin air-cooling… · [source](https://github.com/omerktk/honda-cd70-physics-simulator)
 - [ringtail jungle walk](https://vibecruiser.com/v/abhisheksinha1506--ringtail-jungle-walk?ref=picks) - A gentle jungle walk for children\: play a ring-tailed coati, collect fruit and meet animals. In Spanish. Inspired by an older game. It is… · [source](https://github.com/Abhisheksinha1506/ringtail-jungle-walk)
-- [star eater](https://vibecruiser.com/v/wendygreat--star-eater?ref=picks) - 挥挥手，捏爆陨石，守住十颗行星。 Wave your hand, crush the meteors, guard ten planets. 一个跑在浏览器里的体感天文科普小游戏 · A motion-controlled astronomy game in your… · [source](https://github.com/WendyGreat/star-eater)
-- [com oi](https://vibecruiser.com/v/pdz1804--com-oi?ref=picks) - Học nấu 11 món Việt theo công thức của đầu bếp, ngay trên trình duyệt. Làm sai đâu, trừ điểm đó, và biết vì sao. Learn to cook 11… · [source](https://github.com/pdz1804/com-oi)
 
-[See all 172 on VibeCruiser →](https://vibecruiser.com/t/educational?ref=picks)
+[See all 174 on VibeCruiser →](https://vibecruiser.com/t/educational?ref=picks)
 
 ## Casual games
 
 Casual games are the ones you can pick up in a spare minute: simple rules, quick rounds and nothing to learn before the fun starts.
 
 - [vibival game](https://vibecruiser.com/v/0n4t3--vibival-game?ref=picks) - \*Warning\: this game is truly vibe coded. Not "some functions are unreviewed" vibe coded, or even "AI wrote everything line by line but I… · [source](https://github.com/0n4t3/vibival-game)
+- [tiny arcade](https://vibecruiser.com/v/bite-arcade--tiny-arcade?ref=picks) - A growing collection of 257+ handpicked retro and pixel-art arcade games, preserving classic vintage gaming aesthetics and nostalgic… · [source](https://github.com/bite-arcade/tiny-arcade)
 - [snowed under](https://vibecruiser.com/v/emirhanolgn--snowed-under?ref=picks) - ❄️ A cozy 2D snow-shoveling browser game. Clear the snow before the box collapses! · [source](https://github.com/EmirhanOlgn/snowed-under)
 - [paji squish](https://vibecruiser.com/v/josian-code--paji-squish?ref=picks) - 手机、电脑打开就能玩，无需登录或安装。 抖音小站播放量 38.76 万次 · 查看后台截图 · 抖音搜「啪叽脆皮捏捏」 100 款捏捏 ／ 11 种可选材质 ／ 双指撕拉 ／ 自制配方… · [source](https://github.com/Josian-code/paji-squish)
-- [tiny bakery android](https://vibecruiser.com/v/minhasar--tiny-bakery-android?ref=picks) - A cosy, family-friendly idle/clicker game for Android\: tap the cupcake to bake, spend coins on auto bakers, tap upgrades and recipes… · [source](https://github.com/minhasar/tiny-bakery-android)
 - [nose blackhead removal game](https://vibecruiser.com/v/xiaofei512--nose-blackhead-removal-game?ref=picks) - Pop Blackhead is a free 3D browser simulation game you can play instantly on desktop or mobile—no download, no app install, and no sign-up… · [source](https://github.com/xiaofei512/nose-blackhead-removal-game)
 - [hamster](https://vibecruiser.com/v/mintcello--hamster?ref=picks) - 一款软萌治愈的物理合成小游戏（Suika Game 风格），支持电脑和手机浏览器直接游玩！ A cozy, kawaii physics-based merge game playable right in your browser on desktop and mobile… · [source](https://github.com/mintcello/hamster) ⭐ 1
 - [little festive snake](https://vibecruiser.com/v/miraphase--little-festive-snake?ref=picks) - 收集一口春天，或咬一小口月亮。一条会换装的小蛇，六座节日小世界，每局一分钟。 使用 Node.js 20 或更新版本。无需安装依赖，无构建步骤，所有插画和字体均在本地。 npm test：运行 Node 原生测试，覆盖运动、穿边、自撞、输入缓冲、计时、暂停、加速、摘星、2026… · [source](https://github.com/MiraPhase/little-festive-snake)
@@ -2096,7 +2098,7 @@ Casual games are the ones you can pick up in a spare minute: simple rules, quick
 - [lamplight](https://vibecruiser.com/v/engincanklmci--lamplight?ref=picks) - One button. A flare runs a ring of unlit lamps; you press while it is passing the lamp that is primed. Light the whole ring and it grows… · [source](https://github.com/engincanklmci/lamplight)
 - [FlappyWings](https://vibecruiser.com/v/mechtafork--flappywings?ref=picks) - ▶ Play online → · Русская версия этого файла Code, tests and docs are written by Claude (Anthropic) in Claude Code. Ideas, testing and… · [source](https://github.com/MechtaFork/FlappyWings)
 
-[See all 81 on VibeCruiser →](https://vibecruiser.com/t/casual?ref=picks)
+[See all 82 on VibeCruiser →](https://vibecruiser.com/t/casual?ref=picks)
 
 ## Game of Life demos
 
@@ -2125,6 +2127,9 @@ Conway's Game of Life is a grid of cells that live or die by one rule about thei
 MediaPipe is Google's toolkit for tracking hands, faces and bodies from a camera, fast enough to run inside a web page.
 
 - [fog mirror](https://vibecruiser.com/v/maherkhan-builds--fog-mirror?ref=picks) - Blow on your screen to fog it up, then write on it — just like a steamy bathroom mirror, powered by your breath and your hands. Everyone… · [source](https://github.com/maherkhan-builds/fog-mirror)
+- [merry christmas](https://vibecruiser.com/v/hnit3107--merry-christmas?ref=picks) - An interactive 3D Christmas tree rendered with Three.js / WebGL and controlled in real time using webcam hand gestures via MediaPipe. Morph… · [source](https://github.com/hnit3107/merry-christmas)
+- [winter orbit](https://vibecruiser.com/v/alex999-ce--winter-orbit?ref=picks) - 来自代码的浪漫 · 零基础 Vibe Coding 开源项目 一棵运行在浏览器里的 61,000 粒子 3D 极光圣诞树，内置 MediaPipe 21 关键点实时手势追踪 与 鼠标 / 触屏交互。 下载解压后直接把整个文件夹丢给 Codex（或任意… · [source](https://github.com/alex999-ce/winter-orbit) ⭐ 1
+- [particle interactions](https://vibecruiser.com/v/yid83136-design--particle-interactions?ref=picks) - 基于 Three.js + MediaPipe 的粒子特效与互动创意网页合集。 DeepSeek API Key 通过环境变量 DEEPSEEK\_API\_KEY 读取，仓库不包含任何密钥文件（.env 已被 .gitignore 排除）. · [source](https://github.com/yid83136-design/particle-interactions) ⭐ 1
 - [PixelFall](https://vibecruiser.com/v/kiraschima--pixelfall?ref=picks) - Scatter a photo with your cursor. Pull the pieces into your fist. Open your hand and watch them fly. Try PixelFall in your browser ↗ ·… · [source](https://github.com/Kiraschima/PixelFall)
 - [gesture nebula](https://vibecruiser.com/v/ywx456--gesture-nebula?ref=picks) - 用双手在浏览器中实时操控 4,200 颗 3D 发光粒子星云 无需安装任何软件，打开浏览器、允许摄像头权限，伸出手即可实时互动。 深空发光粒子星云：由 4,200 颗带 HSL 色彩微扰的粒子构成，结合 Three.js 加法混合（AdditiveBlending）与… · [source](https://github.com/ywx456/gesture-nebula-) ⭐ 3
 - [handsofdoom](https://vibecruiser.com/v/qesyi--handsofdoom?ref=picks) - Destroy a whole town with your bare hands. A browser game you control with your webcam\: hand signs cast spells, and everything you hit… · [source](https://github.com/Qesyi/handsofdoom)
@@ -2136,19 +2141,17 @@ MediaPipe is Google's toolkit for tracking hands, faces and bodies from a camera
 - [christmas tree](https://vibecruiser.com/v/king001gg--christmas-tree?ref=picks) - 用 Three.js 与摄像头手势，把散落的光聚成一棵会呼吸的圣诞树。 双手张合，星光聚散；一张照片，一段回忆。摄像头画面全程只在本机处理，不上传、不存储。 🌲 28000 粒子的发光圣诞树：GPU 着色器实时插值，螺旋光带 + 环形光晕 +… · [source](https://github.com/king001gg/christmas-tree)
 - [reflex blade](https://vibecruiser.com/v/piyush2924--reflex-blade?ref=picks) - A browser arcade game you play with your bare hands. Your webcam tracks 21 points on each hand in real time, and your index finger becomes… · [source](https://github.com/PiYuSh2924/reflex-blade)
 - [shinjuku hand duel](https://vibecruiser.com/v/chatriprakash462-ops--shinjuku-hand-duel?ref=picks) - 3D 摄像头手势施法 · 咒术回战同人网页对战游戏 无需下载安装，打开浏览器允许摄像头，抬手比手势结印就能释放五条悟 &amp; 两面宿傩全套大招，支持 单人打人机 与 好友在线 1v1 PK！ 📷 摄像头实时手势结印：本地自托管 MediaPipe WASM &amp;… · [source](https://github.com/chatriprakash462-ops/shinjuku-hand-duel)
-- [monsoon drive](https://vibecruiser.com/v/muaflah786--monsoon-drive?ref=picks) - A 3D drive through Kerala that you steer by tilting your head. It runs in the browser, with nothing to install. No webcam? Use the… · [source](https://github.com/muaflah786/monsoon-drive)
-- [ParticleDemo](https://vibecruiser.com/v/c200-cmd--particledemo?ref=picks) - ▶ Live Demo · Mirror · 中文说明 Control thousands of glowing 3D particles with your hand (webcam), mouse, or touch — then turn any text, any… · [source](https://github.com/C200-cmd/ParticleDemo)
-- [bouquet](https://vibecruiser.com/v/404rush--bouquet?ref=picks) - A personal website with one thing on it\: a bouquet of flowers drawn from hundreds of thousands of points of light. It blooms when you… · [source](https://github.com/404rush/bouquet)
 
-[See all 171 on VibeCruiser →](https://vibecruiser.com/t/mediapipe?ref=picks)
+[See all 178 on VibeCruiser →](https://vibecruiser.com/t/mediapipe?ref=picks)
 
 ## Adventure games
 
 Adventure games are about going somewhere and finding out what is there: exploring rooms and maps, talking to characters, solving puzzles and following a story.
 
 - [crystal mist](https://vibecruiser.com/v/r3111453--crystal-mist?ref=picks) - 免費網頁 RPG・復古像素風・怪物收集與養成 《晶霧旅程》是小樹苗工作室開發的怪物收集冒險 RPG。從晨露村出發，培育自己的夥伴、探索城鎮與遺跡、挑戰各地強者，慢慢完成屬於自己的冒險圖鑑。 免安裝，在支援 JavaScript 的瀏覽器開啟即可遊玩。電腦與手機皆有操作介面。… · [source](https://github.com/r3111453/crystal-mist)
+- [yunlu continent](https://vibecruiser.com/v/andyds-dev--yunlu-continent?ref=picks) - 一个手绘动画风格的 3D 步行冒险游戏。你是一个穿过光门来到异世界的旅人，走过草原小镇、运河之城和云涡下的天空之都，学会生活，也学会告别。 画面用 three.js 绘制，物理用 Rapier。地形、天空、云、山、村子和水都由代码生成。 · [source](https://github.com/andyds-dev/yunlu-continent)
+- [a stage for atrisa](https://vibecruiser.com/v/amupouya--a-stage-for-atrisa?ref=picks) - 아트리사를 위한 무대 · A Christmas adventure in Seoul, made for Atrisa Ghafari by Pouya. A white cat waits beside a sealed envelope. Across the… · [source](https://github.com/amupouya/a-stage-for-atrisa)
 - [wind bell](https://vibecruiser.com/v/aiden90746--wind-bell?ref=picks) - A 3D anime adventure. Mio comes back to her grandmother's island, but the wind has stopped. Explore, help five people and glide with a… · [source](https://github.com/Aiden90746/wind-bell)
-- [yunlu continent](https://vibecruiser.com/v/zhe094931-sudo--yunlu-continent?ref=picks) - 一个手绘动画风格的 3D 步行冒险游戏。你是一个穿过光门来到异世界的旅人，走过草原小镇、运河之城和云涡下的天空之都，学会生活，也学会告别。 画面用 three.js 绘制，物理用 Rapier。地形、天空、云、山、村子和水都由代码生成。 · [source](https://github.com/zhe094931-sudo/yunlu-continent)
 - [alley fetch](https://vibecruiser.com/v/abhisheksinha1506--alley-fetch?ref=picks) - A dog, an alley, a key and a tennis ball\: point-and-click escape, hide-and-seek and fetch. Inspired by an older game. It is not affiliated… · [source](https://github.com/Abhisheksinha1506/alley-fetch)
 - [crossroads dream key](https://vibecruiser.com/v/abhisheksinha1506--crossroads-dream-key?ref=picks) - A small dream adventure\: search a crossroads, a chapel crypt and a hollow tree for the dream key. Inspired by an older game. It is not… · [source](https://github.com/Abhisheksinha1506/crossroads-dream-key)
 - [azure fruit maze](https://vibecruiser.com/v/abhisheksinha1506--azure-fruit-maze?ref=picks) - Guide a blue fruit through a labyrinth, collect glowing boxes and turn the hunt on the monsters. Inspired by an older game. It is not… · [source](https://github.com/Abhisheksinha1506/azure-fruit-maze)
@@ -2160,9 +2163,8 @@ Adventure games are about going somewhere and finding out what is there: explori
 - [lyra cadence rhythm game](https://vibecruiser.com/v/jeiel85--lyra-cadence-rhythm-game?ref=picks) - "Moving in the rhythm now." 인디 게임 개발자 Bernie Wick(\@partnano)의 Threads 포스트 "Slowly a game" 속 레트로 2D 픽셀 아트 리듬 어드벤처 게임을 웹 기반으로 1\:1 완벽 구현한… · [source](https://github.com/jeiel85/lyra-cadence-rhythm-game)
 - [Pocket Trails](https://vibecruiser.com/v/samin-developer--pocket-trails?ref=picks) - A little walk. A wild discovery. Pocket Trails is an interactive, Pokémon-inspired browser adventure. Explore a simulated neighborhood map… · [source](https://github.com/samin-developer/Pocket-Trails)
 - [Pixel Keys](https://vibecruiser.com/v/pmateosx--pixel-keys?ref=picks) - Pixel Keys is a little canvas game where you can move around the map. Try to kill all enemies and get three keys to get your adventurer… · [source](https://github.com/pmateosx/Pixel-Keys) ⭐ 7
-- [Aethoria](https://vibecruiser.com/v/aminul1993--aethoria?ref=picks) - A small real-time strategy game Aethoria, written as one HTML file with plain JavaScript and the Canvas 2D API. It has no dependencies, no… · [source](https://github.com/Aminul1993/Aethoria)
 
-[See all 34 on VibeCruiser →](https://vibecruiser.com/t/adventure?ref=picks)
+[See all 37 on VibeCruiser →](https://vibecruiser.com/t/adventure?ref=picks)
 
 ## WebGL games
 
@@ -2194,6 +2196,7 @@ Retro games look and play like the machines of the eighties and nineties: chunky
 - [space invaders game](https://vibecruiser.com/v/codyngyn--space-invaders-game?ref=picks) - Play it in your browser 55 marching invaders that speed up as you thin them out. Destructible bunkers that erode with every hit. Mystery… · [source](https://github.com/codyngyn/space-invaders-game)
 - [Valkyria](https://vibecruiser.com/v/olaelias--valkyria?ref=picks) - A retro-style dungeon crawler built as an AI-assisted game development project. Guide a Valkyrie through procedurally generated labyrinths… · [source](https://github.com/olaelias/Valkyria)
 - [hoops88](https://vibecruiser.com/v/carlossardo--hoops88?ref=picks) - ▶ Play HOOPS '88 online No install, no build step, no dependencies. Just open it and shoot. Hold the shoot key to charge the power meter… · [source](https://github.com/CarlosSardo/hoops88) ⭐ 2
+- [paulo](https://vibecruiser.com/v/kuragestudios--paulo?ref=picks) - / landing page (features, screenshots, download links). /play/ the game, full window. /game/ the raw Unity WebGL build (copied from the… · [source](https://github.com/kuragestudios/paulo)
 - [thoothukudi deva](https://vibecruiser.com/v/mcmrobin--thoothukudi-deva?ref=picks) - Works in any modern browser on PC, Mac and phones (turn your phone sideways; touch buttons appear on screen). Tap INSTALL APP on the title… · [source](https://github.com/mcmrobin/thoothukudi_deva)
 - [crumbs](https://vibecruiser.com/v/4riadnabk--crumbs?ref=picks) - A little metal phone that knows a few things about you. Every website you open can see a few small things about you before you say hello… · [source](https://github.com/4riadnabk/crumbs)
 - [DiamondFrenzy Web](https://vibecruiser.com/v/hygge8--diamondfrenzy-web?ref=picks) - Diamond Frenzy Web 是一个基于 HTML5 Canvas 和原生 JavaScript 制作的网页冒险解谜小游戏。项目玩法受到经典手机游戏 Diamond Rush… · [source](https://github.com/Hygge8/DiamondFrenzy-Web) ⭐ 1
@@ -2204,9 +2207,8 @@ Retro games look and play like the machines of the eighties and nineties: chunky
 - [king cobol nuke the cloud](https://vibecruiser.com/v/coboliqcom--king-cobol-nuke-the-cloud?ref=picks) - Play against ABENDs and Cats in your browser! Play Live in Browser | Cobol.iQ When the clock hits 03\:00 AM, red alert triggers and running… · [source](https://github.com/coboliqcom/king-cobol-nuke-the-cloud) ⭐ 1
 - [neon snake](https://vibecruiser.com/v/sadaqahmed--neon-snake?ref=picks) - A complete arcade game in one HTML file. No dependencies, no build step, no framework. Works on a phone and on a desktop. There is nothing… · [source](https://github.com/sadaqahmed/neon-snake)
 - [snake game](https://vibecruiser.com/v/lucaspinheirogit--snake-game?ref=picks) - Snake on an old-school candy-bar phone, in a homepage straight out of 1999. Built with p5.js. Eat the dots to grow and score. The battery… · [source](https://github.com/lucaspinheirogit/snake-game)
-- [boat story](https://vibecruiser.com/v/evgenii-sergeev--boat-story?ref=picks) - Морской бой на районе. Пиксельный, с пацаном в кепке, чушпаном-ботом и восьмибитными пищалками. Написан целиком на YoptaScript — и в коде… · [source](https://github.com/evgenii-sergeev/boat-story)
 
-[See all 211 on VibeCruiser →](https://vibecruiser.com/t/retro?ref=picks)
+[See all 212 on VibeCruiser →](https://vibecruiser.com/t/retro?ref=picks)
 
 ## Endless runner games
 
@@ -2250,7 +2252,7 @@ This stop is for projects built from the three core web languages and little els
 - [particle text](https://vibecruiser.com/v/abhi00o7--particle-text?ref=picks) - particle text animation using HTML canvas · [source](https://github.com/abhi00o7/particle-text)
 - [sim](https://vibecruiser.com/v/vishota--sim?ref=picks) - You can add any particles that interacts with each other according to any rules you want. I've created some, here they are These particles… · [source](https://github.com/Vishota/sim) ⭐ 1
 
-[See all 121 on VibeCruiser →](https://vibecruiser.com/t/html-css-javascript?ref=picks)
+[See all 122 on VibeCruiser →](https://vibecruiser.com/t/html-css-javascript?ref=picks)
 
 ## Education games
 
@@ -2262,17 +2264,17 @@ Education projects teach something by letting you poke at it: maths you can drag
 - [ninjago french](https://vibecruiser.com/v/willgdjones--ninjago-french?ref=picks) - Play it\: ninjago-french.pages.dev (landscape, an iPad is best) A French reading and listening battle game I built for my son, who is… · [source](https://github.com/willgdjones/ninjago-french)
 - [ninjago tournament](https://vibecruiser.com/v/willgdjones--ninjago-tournament?ref=picks) - Play it\: ninjago-tournament.pages.dev (landscape, an iPad is best) A reading battle game for a 4-year-old, from his own drawing\: "Kai… · [source](https://github.com/willgdjones/ninjago-tournament)
 - [museum treasures](https://vibecruiser.com/v/katherine6741--museum-treasures?ref=picks) - Museum Treasures is a browser-based 3D museum maze game designed for the June 2026 IBL project at St. Stephen's College Preparatory School… · [source](https://github.com/katherine6741/museum-treasures)
+- [rubiks cube mobile v2](https://vibecruiser.com/v/musel67--rubiks-cube-mobile-v2?ref=picks) - Un cube interactif à explorer seul ou à deux. Un navigateur récent suffit pour jouer, même sans connexion. L’interface et les consignes… · [source](https://github.com/Musel67/rubiks-cube-mobile-v2)
+- [fresnel double mirror platform](https://vibecruiser.com/v/2026-stan--fresnel-double-mirror-platform?ref=picks) - AI 光学虚拟实验台 —— 基于浏览器的分波前干涉实验仿真与定量分析工具 一个纯前端、无需后端的物理光学交互平台，提供菲涅耳双面镜与杨氏双缝两套分波前干涉实验。用户可以在 3D 场景中调节光路，截取干涉图样，并用 FFT 反演波长，完成从仿真到定量测量的完整流程。… · [source](https://github.com/2026-Stan/fresnel-double-mirror-platform) ⭐ 1
+- [Physics Lab](https://vibecruiser.com/v/citromoseper--physics-lab?ref=picks) - Build mechanisms and watch them move, in the browser\: bars, wheels, gears, springs, dampers, ropes and motors, with graphs of anything they… · [source](https://github.com/CITROMOSEPER/Physics-Lab)
 - [human body 3d](https://vibecruiser.com/v/gulzattazibaeva-hash--human-body-3d?ref=picks) - Look inside a human body in 3D, right in your browser. Peel back the layers, play detective with a dog named Pulse, then watch him… · [source](https://github.com/gulzattazibaeva-hash/human-body-3d)
 - [VisualizeMNIST web](https://vibecruiser.com/v/okdalto--visualizemnist-web?ref=picks) - The browser version of VisualizeMNIST\: draw a digit and watch a small neural network respond in 3D, made with p5.js. Status\: finished in… · [source](https://github.com/okdalto/VisualizeMNIST_web) ⭐ 2
 - [habitat rebuilder sim](https://vibecruiser.com/v/avazasgarov--habitat-rebuilder-sim?ref=picks) - Practise the GENIUS Olympiad 2027 robotics game before your robot exists. Drive a robot built from the REV kit on the exact field, plant… · [source](https://github.com/AvazAsgarov/habitat-rebuilder-sim)
 - [Sovereigncity3D](https://vibecruiser.com/v/matpcul-tech--sovereigncity3d?ref=picks) - Sovereign City is a 3D open-world business simulation that teaches entrepreneurship through consequence. You start with a dream and \$5,000… · [source](https://github.com/matpcul-tech/Sovereigncity3D)
 - [aymans phylab](https://vibecruiser.com/v/ayzonsmoke--aymans-phylab?ref=picks) - Search 29. Set launch speed to 20 m/s. Compare 30° and 60°. Both land about 35.3 m away, with different peak heights. Sweep the flight… · [source](https://github.com/ayzonsmoke/aymans-phylab)
 - [word brawl](https://vibecruiser.com/v/wuxie888--word-brawl?ref=picks) - 单词大作战 是一款双人同屏英语词汇格斗游戏。左边刚认出菠萝，右边已经出拳。两个人各有一道题、四个选项和自己的倒计时，谁都不用等另一边。打完一局，两边可以各自复习错词，再慢放刚才那记 KO。 落日天台 · 铆钉 vs 跳线 / 看完整 12 秒对局，带游戏原声… · [source](https://github.com/wuxie888/word-brawl)
-- [homework quest](https://vibecruiser.com/v/virgilrenfroe--homework-quest?ref=picks) - A browser-based learning game that turns homework practice into a quest\: pick a level, solve problems, and progress through illustrated… · [source](https://github.com/virgilrenfroe/homework-quest)
-- [edp rts](https://vibecruiser.com/v/ata-warsaw--edp-rts?ref=picks) - A real-time strategy game you play in the browser. Build a village, raise an army, and burn every enemy building to the ground. No install… · [source](https://github.com/ATA-Warsaw/edp-rts)
-- [kinetic courier](https://vibecruiser.com/v/starlit-sky-code--kinetic-courier?ref=picks) - 一个跑在浏览器里的单页物理沙盒游戏：在画布上拖拽画出轨道与装置，用重力、弹力、摩擦力、电磁力把物体送进终点圈。花费越少、用时越短，星级越高。 娱乐模式：就是下面这套玩法——画轨道、摆装置、送球进终点圈，按成本和用时评星。 学习模式：左侧是物理题讲解，右侧是同步演示。内置 3… · [source](https://github.com/Starlit-Sky-code/kinetic-courier)
 
-[See all 160 on VibeCruiser →](https://vibecruiser.com/t/education?ref=picks)
+[See all 166 on VibeCruiser →](https://vibecruiser.com/t/education?ref=picks)
 
 ## Game engine demos
 
@@ -2294,7 +2296,7 @@ A game engine is the code under a game: the loop, rendering, input, physics and 
 - [spashial](https://vibecruiser.com/v/shuff57--spashial?ref=picks) - spaSHial is a small 3D game engine for the web. It draws with three.js and moves things with real rigid-body physics (Jolt, a physics… · [source](https://github.com/shuff57/spashial)
 - [miniforge engine](https://vibecruiser.com/v/oiproger--miniforge-engine?ref=picks) - Read in Russian\: README.ru.md · Roadmap\: ROADMAP.md A lightweight (\~15 MB desktop build), browser-based 3D game engine and all-in-one… · [source](https://github.com/oiproger/miniforge_engine)
 
-[See all 105 on VibeCruiser →](https://vibecruiser.com/t/game-engine?ref=picks)
+[See all 106 on VibeCruiser →](https://vibecruiser.com/t/game-engine?ref=picks)
 
 ## SVG demos
 
@@ -2316,7 +2318,7 @@ SVG is the web's vector image format: shapes described as maths, so they stay sh
 - [bitmap](https://vibecruiser.com/v/oxolegit--bitmap?ref=picks) - A generator of two-color bitmap images. Every generation is unique\: the image is defined by a short seed, and the same link always opens… · [source](https://github.com/oxolegit/bitmap)
 - [ashen throne](https://vibecruiser.com/v/xierwanasijiang--ashen-throne?ref=picks) - 以下表格由 node scripts/gen-docs.mjs 从 src/data.js 自动生成，改了数值后重新跑一次即可保持同步。 小技巧：在浏览器控制台里可以直接调试，比如 UI.startRun('mage'); UI.startCombat('boss'… · [source](https://github.com/xierwanasijiang/ashen-throne)
 
-[See all 85 on VibeCruiser →](https://vibecruiser.com/t/svg?ref=picks)
+[See all 87 on VibeCruiser →](https://vibecruiser.com/t/svg?ref=picks)
 
 ## Artificial intelligence demos
 
@@ -2348,6 +2350,7 @@ Voxel demos build their worlds from cubes, the way pixels build a flat picture.
 - [MineClone](https://vibecruiser.com/v/jimmy7610--mineclone?ref=picks) - A browser-based, Minecraft-inspired blocky survival sandbox — mine, build, explore and survive, solo or with friends. ▶ Play in your… · [source](https://github.com/Jimmy7610/MineClone)
 - [hideaway](https://vibecruiser.com/v/homie-wu--hideaway?ref=picks) - Build a disguise with the voxel editor and play hide-and-seek with local bots in a two-story house and garden. Hiders can reshape their… · [source](https://github.com/Homie-Wu/hideaway) ⭐ 1
 - [candle run](https://vibecruiser.com/v/cavivekgupta23-art--candle-run?ref=picks) - Play free\: (no download, works on phones) A voxel platformer on the real Bitcoin daily chart. Run 200 daily candles, jump the wick spikes… · [source](https://github.com/cavivekgupta23-art/candle-run)
+- [dragon by dusk](https://vibecruiser.com/v/furkiozknn--dragon-by-dusk?ref=picks) - English\: free browser game, play it here. The title screen has a TR/EN button. Şişenin içinde küçük bir koy, koyda koca bir koi balığı… · [source](https://github.com/Furkiozknn/dragon-by-dusk)
 - [bloodroyale](https://vibecruiser.com/v/luiscleto--bloodroyale?ref=picks) - A battle royale in Hell for one player or hundreds, in the browser, written in Blood. You are a small demon with an axe among thousands… · [source](https://github.com/luiscleto/bloodroyale)
 - [Wolfram Spiral 3D](https://vibecruiser.com/v/zelaron--wolfram-spiral-3d?ref=picks) - A 3D version of Wolfram-Spiral in a single HTML file, with no libraries and no build step. A walker winds outward over nested cubes and… · [source](https://github.com/Zelaron/Wolfram-Spiral-3D)
 - [voxel raid](https://vibecruiser.com/v/0xbb2b--voxel-raid?ref=picks) - 在大厅点 好友组队 → 公网联机。在线版默认连接 \`. 输入行动代号，点 创建房间，把 复制邀请链接 得到的链接发给好友。 好友打开链接，核对自动填入的服务器地址和六位房间号，输入代号，点 加入队伍。也可以手动填写相同的服务器和房间号。 房主选图，大家在仓库配装，点… · [source](https://github.com/0xBB2B/voxel-raid)
@@ -2358,14 +2361,14 @@ Voxel demos build their worlds from cubes, the way pixels build a flat picture.
 - [Wavefield Rally](https://vibecruiser.com/v/ransonproductionsllc-bit--wavefield-rally?ref=picks) - An endless isometric drive through five voxel worlds, scored by a chillwave soundtrack that plays as you go. No timer, no rivals. Pick a… · [source](https://github.com/ransonproductionsllc-bit/Wavefield-Rally)
 - [stonehold](https://vibecruiser.com/v/avdh512--stonehold?ref=picks) - The crystal is the last light. The raiders want it. You have a sling, a pile of stones, and four waves. A one-arena defense game. You stand… · [source](https://github.com/Avdh512/stonehold)
 - [emberwild](https://vibecruiser.com/v/leif-rydenfalk--emberwild?ref=picks) - Open-source 3D voxel dark-fantasy world and zero-dependency Rust authoritative multiplayer engine. You wake in a world whose story already… · [source](https://github.com/Leif-Rydenfalk/emberwild)
-- [deep rock web](https://vibecruiser.com/v/lankiyang--deep-rock-web?ref=picks) - 一个跑在浏览器里的第一人称挖矿射击游戏：完全可破坏的洞穴、程序化生成的群系、虫潮从岩壁里钻出来追你，挖满矿物后呼叫撤离舱逃回地面。 致敬 Deep Rock Galactic… · [source](https://github.com/LankiYang/deep-rock-web)
 
-[See all 96 on VibeCruiser →](https://vibecruiser.com/t/voxel?ref=picks)
+[See all 97 on VibeCruiser →](https://vibecruiser.com/t/voxel?ref=picks)
 
 ## Babylonjs games
 
 Babylon.js is an open source 3D engine for the web, with physics, materials, animation and VR support built in.
 
+- [fly4me showcase](https://vibecruiser.com/v/gnos28--fly4me-showcase?ref=picks) - A browser shoot 'em up whose enemies see your shots coming, and dodge them. 3D arcade action on phone and desktop, nothing to install. ▶… · [source](https://github.com/gnos28/fly4me-showcase)
 - [pelagic natural light](https://vibecruiser.com/v/risterz--pelagic-natural-light?ref=picks) - A continuous 1.3 km 3D ocean in vanilla JavaScript and Babylon.js. Swim from sunlit coral heads to black hydrothermal spires, catalog 53… · [source](https://github.com/risterz/pelagic-natural-light)
 - [ascendant demo](https://vibecruiser.com/v/andsalazar--ascendant-demo?ref=picks) - A browser-playable action RPG demo. No install, no account. You died on Earth and woke in Aetheria, where power is loaned. Skills are… · [source](https://github.com/andsalazar/ascendant-demo)
 - [Survival Game](https://vibecruiser.com/v/cptnope--survival-game?ref=picks) - A 3D survival game for the browser, built with Babylon.js. Gather, craft and build a camp, explore four procedural regions, and delve… · [source](https://github.com/CptNope/Survival-Game) ⭐ 1
@@ -2377,17 +2380,18 @@ Babylon.js is an open source 3D engine for the web, with physics, materials, ani
 - [maze game](https://vibecruiser.com/v/darteil--maze-game?ref=picks) - Maze game · [source](https://github.com/darteil/maze-game)
 - [aktau protocol](https://vibecruiser.com/v/eugeneoshepkov--aktau-protocol?ref=picks) - A Soviet-era nuclear city-builder where one reactor stands between 150,000 souls and the desert. In the middle of the Kazakh desert, Soviet… · [source](https://github.com/eugeneoshepkov/aktau-protocol)
 - [td neo](https://vibecruiser.com/v/victorzakharov--td-neo?ref=picks) - A cinematic 3D tower-defense strategy game built with Babylon.js 9 and Webpack. Place defenses anywhere valid, bend live A\* routes around… · [source](https://github.com/VictorZakharov/td-neo)
+- [babylon lite danger room](https://vibecruiser.com/v/samuelasherrivello--babylon-lite-danger-room?ref=picks) - One room. Sixty seconds. No final wave. An original single-player superhero training game with a 3D metal chamber, holographic enemies, and… · [source](https://github.com/SamuelAsherRivello/babylon-lite-danger-room)
 - [open fps game](https://vibecruiser.com/v/sury4karmakar--open-fps-game?ref=picks) - Open FPS is a browser-based first-person shooter prototype built with TypeScript, Vite, and Babylon.js. · [source](https://github.com/sury4karmakar/open-fps-game)
 - [game dayhike](https://vibecruiser.com/v/csarkosh--game-dayhike?ref=picks) - A mild morning; an easy trail; and the peculiar conviction that the woods were counting us. One hiker is missing, last seen at Trail 14… · [source](https://github.com/csarkosh/game-dayhike)
-- [deathstar](https://vibecruiser.com/v/jeffotoni--deathstar?ref=picks) - Stellar Abyss is a desktop 3D space combat prototype built with Babylon.js, TypeScript, and Vite. Ships, environment, universe, and audio… · [source](https://github.com/jeffotoni/deathstar) ⭐ 3
-- [fake whiteout survival](https://vibecruiser.com/v/craig7351--fake-whiteout-survival?ref=picks) - 一款雪地主題的 放置經營 × 塔防 網頁小遊戲：經營肉舖 → 擴張牧場 → 自動化生產 → 蓋房子 → 蓋塔守城,撐過 30 波殭屍 即破關! 靈感來自買量廣告常見的「雪地賣肉舖」。 技術棧\:Vue 3 + Vite 6 + TypeScript + Tailwind 4 +… · [source](https://github.com/craig7351/fake-whiteout-survival) ⭐ 22
 
-[See all 55 on VibeCruiser →](https://vibecruiser.com/t/babylonjs?ref=picks)
+[See all 58 on VibeCruiser →](https://vibecruiser.com/t/babylonjs?ref=picks)
 
 ## Art
 
 Art projects made in code: drawings that draw themselves, paintings you can stir with the mouse, galleries, animated pieces and tools for making your own.
 
+- [wet paint](https://vibecruiser.com/v/brucesweater--wet-paint?ref=picks) - Ten famous paintings rebuilt in more than a million brushstrokes that you can walk into, among them The Starry Night, The Potato Eaters… · [source](https://github.com/brucesweater/wet-paint)
+- [ten masterpieces](https://vibecruiser.com/v/brucesweater--ten-masterpieces?ref=picks) - Ten paintings, from the Mona Lisa to The Kiss, made of about a million dabs of paint in 3D. Pick one, look at it from the side, or play the… · [source](https://github.com/brucesweater/ten-masterpieces)
 - [twin screen doodle](https://vibecruiser.com/v/abhisheksinha1506--twin-screen-doodle?ref=picks) - Draw on one screen and see it on another\: brushes, 15 colours, fill and undo. Inspired by an older game. It is not affiliated with or… · [source](https://github.com/Abhisheksinha1506/twin-screen-doodle)
 - [cosmic generative art](https://vibecruiser.com/v/bigo47025--cosmic-generative-art?ref=picks) - Seeded generative art with a cosmic cowboy feel\: starfields, flying saucers, ringed planets, desert mesas, saguaro cacti and a lonesome hat… · [source](https://github.com/Bigo47025/cosmic-generative-art)
 - [Replico](https://vibecruiser.com/v/paradoxsmile--replico?ref=picks) - An open-source painting robot that repaints images with real brushes and real paint. Image in → brush strokes out → a simulated canvas you… · [source](https://github.com/Paradoxsmile/Replico) ⭐ 1
@@ -2401,10 +2405,8 @@ Art projects made in code: drawings that draw themselves, paintings you can stir
 - [interwoven oversemantization](https://vibecruiser.com/v/michaelkolesidis--interwoven-oversemantization?ref=picks) - A circle created dynamically by random lines. A line is drawn from a point in the center of the canvas to a random point located inside an… · [source](https://github.com/michaelkolesidis/interwoven-oversemantization) ⭐ 15
 - [shape cycle](https://vibecruiser.com/v/nicksinclair--shape-cycle?ref=picks) - Interactive generative design project using p5.js · [source](https://github.com/nicksinclair/shape-cycle) ⭐ 1
 - [form cycle](https://vibecruiser.com/v/nicksinclair--form-cycle?ref=picks) - Interactive generative design project using p5.js and WebGL · [source](https://github.com/nicksinclair/form-cycle) ⭐ 1
-- [fps](https://vibecruiser.com/v/minkcv--fps?ref=picks) - A walking simulator with a retro graphics style. No combat or dialogue. Just explore. · [source](https://github.com/minkcv/fps) ⭐ 9
-- [generative art](https://vibecruiser.com/v/luxdamore--generative-art?ref=picks) - Generative Art is the idea realized as genetic code of artificial events, as construction of dynamic complex systems able to generate… · [source](https://github.com/LuXDAmore/generative-art) ⭐ 65
 
-[See all 52 on VibeCruiser →](https://vibecruiser.com/t/art?ref=picks)
+[See all 54 on VibeCruiser →](https://vibecruiser.com/t/art?ref=picks)
 
 ## Digital art
 
@@ -2426,7 +2428,7 @@ Digital art made to be explored on screen: generative pieces, interactive illust
 - [works on paper](https://vibecruiser.com/v/doublegate--works-on-paper?ref=picks) - pencil, charcoal, ink and watercolour &amp;middot; drawn in code, rendered on a GPU &amp;middot; November 2026 Fifteen drawings made in a single… · [source](https://github.com/doublegate/works-on-paper)
 - [Triangulum Generative Art](https://vibecruiser.com/v/reyrove--triangulum-generative-art?ref=picks) - A seed-based generative system for triangle-arc compositions. A reproducible catalogue of computational constellation studies. Triangulum… · [source](https://github.com/reyrove/Triangulum-Generative-Art) ⭐ 1
 
-[See all 67 on VibeCruiser →](https://vibecruiser.com/t/digital-art?ref=picks)
+[See all 66 on VibeCruiser →](https://vibecruiser.com/t/digital-art?ref=picks)
 
 ## Godot games
 
@@ -2448,7 +2450,7 @@ Godot is a free, open source game engine, and it can export games to the web.
 - [freedom city](https://vibecruiser.com/v/netanel1010--freedom-city?ref=picks) - Your City. Your Choices. Your Future. A single-player 3D life sim on the coast. Head out from your apartment, share a berry with Pip and… · [source](https://github.com/Netanel1010/freedom-city) ⭐ 1
 - [one neuron](https://vibecruiser.com/v/avdh512--one-neuron?ref=picks) - A fake god with a miracle budget. Six villagers (and their children), one artificial neuron each, twenty days in a cold valley. Their faith… · [source](https://github.com/Avdh512/one-neuron)
 
-[See all 142 on VibeCruiser →](https://vibecruiser.com/t/godot?ref=picks)
+[See all 145 on VibeCruiser →](https://vibecruiser.com/t/godot?ref=picks)
 
 ## Visualization
 
@@ -2457,7 +2459,6 @@ Visualizations turn data or an idea into something you can see moving: sorting a
 - [event horizon](https://vibecruiser.com/v/kraionix--event-horizon?ref=picks) - A zero-dependency WebGL2 observatory that ray-traces a Schwarzschild black hole in real time. Every pixel of the main viewport is traced… · [source](https://github.com/Kraionix/event-horizon)
 - [brain.three.js](https://vibecruiser.com/v/hieudoanm--brain-three-js?ref=picks) - Interactive 3D brain visualizations for the web, built with Three.js. Particle brain (packages/landing) — a real GLB brain mesh exploded… · [source](https://github.com/hieudoanm/brain.three.js)
 - [inside the chain](https://vibecruiser.com/v/pratyushshivam--inside-the-chain?ref=picks) - Ethereum, live, as a place you can stand in. Every light is a real transaction, waiting. Every twelve seconds, a block is born. Open the… · [source](https://github.com/pratyushshivam/inside-the-chain)
-- [algorithm territory war](https://vibecruiser.com/v/myy114--algorithm-territory-war?ref=picks) - 把 泛洪填充、BFS、DFS、Dijkstra、A\\\*、贪心、双向 BFS、双向 A\\\* 放进同一张迷宫，让它们同时向外扩张、互相抢格，最后按占领面积排名。 一张 2D 迷宫，所有格子天然连通，墙只存在于格子之间。 2–8 个算法从不同出生点出发，每轮从自己的 frontier… · [source](https://github.com/MYY114/algorithm-territory-war)
 - [inside a 3nm cpu](https://vibecruiser.com/v/navidixstudio--inside-a-3nm-cpu?ref=picks) - Zoom 15,000,000× inside a flagship 3nm CPU — from an explodable Foveros 3D package down to a 4-bit silicon adder, a 3nm GAA nanosheet… · [source](https://github.com/NavidixStudio/inside-a-3nm-cpu)
 - [Maze Reinforcement Learning](https://vibecruiser.com/v/kshitijkasodkar--maze-reinforcement-learning?ref=picks) - MazeRL is an elegant, interactive web-based visualization tool that brings Q-Learning to life in a grid-based maze environment. Design… · [source](https://github.com/KshitijKasodkar/Maze-Reinforcement-Learning) ⭐ 1
 - [2D Segment Polyline](https://vibecruiser.com/v/klmtseng--2d-segment-polyline?ref=picks) - Interactive web demo for generating chained line segments with controllable parameters such as length D, point ratio p/D, segment count n… · [source](https://github.com/klmtseng/2D_Segment_Polyline)
@@ -2469,13 +2470,15 @@ Visualizations turn data or an idea into something you can see moving: sorting a
 - [maze graph algorithms visualizer](https://vibecruiser.com/v/epitomezied--maze-graph-algorithms-visualizer?ref=picks) - This project is an interactive web application designed to visually demonstrate key graph algorithms on a maze grid. Users can dynamically… · [source](https://github.com/EpitomeZied/maze-graph-algorithms-visualizer)
 - [Project repo 5](https://vibecruiser.com/v/kashmit53-gif--project-repo-5?ref=picks) - Interactive 3D particle-field visualization that morphs into geometric formations, reacting to user interaction and gesture controls · [source](https://github.com/Kashmit53-gif/Project-repo-5)
 - [webgl wind](https://vibecruiser.com/v/mapbox--webgl-wind?ref=picks) - A WebGL-powered visualization of wind power. Capable of rendering up to 1 million wind particles at 60fps. Cameron Beccario and his… · [source](https://github.com/mapbox/webgl-wind) ⭐ 1112
+- [maze race](https://vibecruiser.com/v/elijahmanlockedin112--maze-race?ref=picks) - Set a width and height, press Generate maze, then Race. Every selected algorithm solves the same maze simultaneously, each in its own… · [source](https://github.com/elijahmanlockedin112/maze-race)
 
-[See all 68 on VibeCruiser →](https://vibecruiser.com/t/visualization?ref=picks)
+[See all 67 on VibeCruiser →](https://vibecruiser.com/t/visualization?ref=picks)
 
 ## Fractal demos
 
 Fractal demos let you zoom into shapes that never run out of detail: the Mandelbrot set, Julia sets, fractal trees and flames.
 
+- [volume shader BM](https://vibecruiser.com/v/akif-ozkan--volume-shader-bm?ref=picks) - Single HTML file — zero dependencies, instant startup, works offline. Distance-estimator sphere tracing — faster and sharper than… · [source](https://github.com/akif-ozkan/volume-shader-BM) ⭐ 1
 - [lotus flame](https://vibecruiser.com/v/dougbristor--lotus-flame?ref=picks) - The Lotus nebula preset in full bloom (t = 1), as rendered by this page. Not retouched. A 4-D fractal flame you can watch bloom, in one… · [source](https://github.com/dougbristor/lotus_flame) ⭐ 1
 - [hyperform](https://vibecruiser.com/v/sathwikio--hyperform?ref=picks) - A fractal that scores its own soundtrack, then reacts to every note. One HTML file. Zero dependencies. No meshes, no samples, no build… · [source](https://github.com/sathwikio/hyperform)
 - [Relaxed Newton Fractals 3D](https://vibecruiser.com/v/zelaron--relaxed-newton-fractals-3d?ref=picks) - A 3D version of Relaxed-Newton-Fractals in a single HTML file, with no libraries and no build step. Every point of a block runs the relaxed… · [source](https://github.com/Zelaron/Relaxed-Newton-Fractals-3D)
@@ -2490,15 +2493,16 @@ Fractal demos let you zoom into shapes that never run out of detail: the Mandelb
 - [fractal frontier](https://vibecruiser.com/v/jadonsmith--fractal-frontier?ref=picks) - An infinite exploration roguelike built from mathematical worlds. Pilot a tiny ship through the Mandelbrot set. Zooming in is how you… · [source](https://github.com/jadonsmith/fractal-frontier)
 - [umbral vx](https://vibecruiser.com/v/hermannpr--umbral-vx?ref=picks) - Visual eXperiments — twelve real-time GPU simulations in your browser, each with its own generative sound. ▶ Open UMBRAL VX · Watch the 60… · [source](https://github.com/HermannPR/umbral-vx)
 - [fractal terrain](https://vibecruiser.com/v/jfblanchard--fractal-terrain?ref=picks) - Then open . Any static server works. Shareable links carry the scene state in the URL, e.g. ?algo=ridged&amp;seed=42&amp;land=0\: ui=0 hides the… · [source](https://github.com/jfblanchard/fractal-terrain)
-- [JuliaJs](https://vibecruiser.com/v/donkarlssonsan--juliajs?ref=picks) - Drawing a Julia fractal with JavaScript on Canvas · [source](https://github.com/DonKarlssonSan/JuliaJs) ⭐ 3
 
-[See all 114 on VibeCruiser →](https://vibecruiser.com/t/fractals?ref=picks)
+[See all 115 on VibeCruiser →](https://vibecruiser.com/t/fractals?ref=picks)
 
 ## Offline games
 
 Games and toys that keep working once loaded, even with no connection.
 
 - [JJK Mobile Game](https://vibecruiser.com/v/tamanegininja25--jjk-mobile-game?ref=picks) - 呪術年代記 — a Zenonia-style action RPG for Android, set in the world of Jujutsu Kaisen Play as Yuji, Megumi or Nobara and fight through the… · [source](https://github.com/TamanegiNinja25/JJK-Mobile-Game) ⭐ 1
+- [rubiks cube mobile v2](https://vibecruiser.com/v/musel67--rubiks-cube-mobile-v2?ref=picks) - Un cube interactif à explorer seul ou à deux. Un navigateur récent suffit pour jouer, même sans connexion. L’interface et les consignes… · [source](https://github.com/Musel67/rubiks-cube-mobile-v2)
+- [nocxur](https://vibecruiser.com/v/nekonaru--nocxur?ref=picks) - Survive a ten minute night of escalating waves, fuse elemental skills, and grow permanent power between runs. \[!NOTE\] Nocxur runs fully… · [source](https://github.com/nekonaru/nocxur)
 - [cyber zone](https://vibecruiser.com/v/anrans--cyber-zone?ref=picks) - Astra 制作 · 直接在线试玩 · 下载离线版 一款可以离线游玩的中文公路探险游戏。带上十万元预算，买车、装物资、选路，在天气变坏前赶到下一站。七章共 62 个结局、42 段路，每段有两条路线，沿途的选择、车况和收集到的线索都会影响结局。… · [source](https://github.com/AnranS/cyber-zone)
 - [wallpaper generator](https://vibecruiser.com/v/harmonicworks--wallpaper-generator?ref=picks) - Make your own wallpapers in the browser\: pick a topic, a size and some colours, and download a PNG. Every click gives you a new picture… · [source](https://github.com/harmonicworks/wallpaper-generator)
 - [car town](https://vibecruiser.com/v/superax23--car-town?ref=picks) - 一款为 4 岁左右孩子设计的中文汽车游戏。用手指点一点、拖一拖，就能给小车喷漆、开工程车修路，或驾驶消防车去救援。游戏使用 TypeScript、Three.js 和 Vite，无需游戏账号或后端服务。… · [source](https://github.com/superax23/car-town)
@@ -2511,10 +2515,8 @@ Games and toys that keep working once loaded, even with no connection.
 - [whiteout beyond the ridge](https://vibecruiser.com/v/apotheosys1982--whiteout-beyond-the-ridge?ref=picks) - BARROS SPATIAL / FIRST-PERSON CAMPAIGN The station is only the beginning. Restore power in the research wing and find the hidden route… · [source](https://github.com/Apotheosys1982/whiteout-beyond-the-ridge)
 - [word brawl](https://vibecruiser.com/v/wuxie888--word-brawl?ref=picks) - 单词大作战 是一款双人同屏英语词汇格斗游戏。左边刚认出菠萝，右边已经出拳。两个人各有一道题、四个选项和自己的倒计时，谁都不用等另一边。打完一局，两边可以各自复习错词，再慢放刚才那记 KO。 落日天台 · 铆钉 vs 跳线 / 看完整 12 秒对局，带游戏原声… · [source](https://github.com/wuxie888/word-brawl)
 - [signal lost](https://vibecruiser.com/v/fangchenantek--signal-lost?ref=picks) - Nine survivors. Ten heartbeats. One HTML file. A sci-fi first-person shooter aboard the research vessel New Earth. You play Fang, the CTO… · [source](https://github.com/fangchenantek/signal-lost) ⭐ 1
-- [copper vale](https://vibecruiser.com/v/jacobstephens2--copper-vale?ref=picks) - Play in your browser · Play offline · Design notebook Copper Vale is a 100-second real-time strategy duel. You command West’s two line… · [source](https://github.com/JacobStephens2/copper-vale)
-- [omarchy strike game](https://vibecruiser.com/v/qubnexlab--omarchy-strike-game?ref=picks) - Classic Graphics. Smooth Performance. Built for Low-End PCs. A lightweight, offline, first-person arcade shooter for Omarchy Game Vibes… · [source](https://github.com/QubnexLab/omarchy-strike-game)
 
-[See all 129 on VibeCruiser →](https://vibecruiser.com/t/offline?ref=picks)
+[See all 131 on VibeCruiser →](https://vibecruiser.com/t/offline?ref=picks)
 
 ## Fps games
 
@@ -2522,6 +2524,8 @@ First-person shooters you can play in a browser tab: arena shooters, retro corri
 
 - [spadefall](https://vibecruiser.com/v/brookskc--spadefall?ref=picks) - A browser shooter where every wall can become a doorway. Spadefall is a first-person arena shooter built around terrain that can be… · [source](https://github.com/brookskc/spadefall)
 - [meridian line](https://vibecruiser.com/v/albertoit-23--meridian-line?ref=picks) - A browser FPS set in a detailed 3D subway station, built with three.js. Hold the platform at Meridian St\: the first wave climbs up from the… · [source](https://github.com/AlbertoIT-23/meridian-line)
+- [gun](https://vibecruiser.com/v/zy2yyh--gun?ref=picks) - HELIOS HYDROELECTRIC FACILITY · SECTOR 07 · EST. 1986 100% Procedural &amp; Standalone Single-File Delivery\: Zero external .glb, .png, .hdr… · [source](https://github.com/zy2yyh/gun) ⭐ 1
+- [breach point](https://vibecruiser.com/v/t1048--breach-point?ref=picks) - SWAT 4 テイストのブラウザ完結型 3D CQB タクティカル FPS「BREACH POINT」（Babylon.js + TypeScript + Vite）。 ▶ インストール不要・ブラウザですぐ遊ぶ ドア脇にスタックした分隊。1… · [source](https://github.com/t1048/breach-point)
 - [disrupt zone](https://vibecruiser.com/v/nyxandro--disrupt-zone?ref=picks) - 31 декабря, 23\:59. ИИ уволил всех. Они пришли за зарплатой. Угарный браузерный 3D-шутер про нейросети, айти и офисный ад\: дедматч 5 на 5 и… · [source](https://github.com/nyxandro/disrupt-zone)
 - [horizonte cero](https://vibecruiser.com/v/samuel2552v--horizonte-cero?ref=picks) - Shooter 3D por oleadas para el navegador, sobre una plataforma que cae hacia un agujero negro. Hecho con JavaScript y WebGL2 puros\: sin… · [source](https://github.com/samuel2552v/horizonte-cero)
 - [ferrowind](https://vibecruiser.com/v/eddieland--ferrowind?ref=picks) - FERROWIND is an original single-player movement FPS prototype\: three.js for the picture, a headless deterministic simulation at 120 Hz… · [source](https://github.com/eddieland/ferrowind)
@@ -2533,10 +2537,8 @@ First-person shooters you can play in a browser tab: arena shooters, retro corri
 - [pubg fps demo](https://vibecruiser.com/v/czx1129--pubg-fps-demo?ref=picks) - 一个用 HTML + CSS + JavaScript（Three.js） 写的第一人称射击小游戏，玩法仿《绝地求生》： 跳伞落地 → 搜物资 → 躲缩圈 → 淘汰所有对手。 纯前端单文件，无后端、无构建步骤，打开网页就能玩。… · [source](https://github.com/czx1129/pubg-fps-demo)
 - [lastlight fps](https://vibecruiser.com/v/37fxm--lastlight-fps?ref=picks) - 最后一人，才是胜者。一款打开浏览器就能直接玩的单机战术竞技 FPS Demo。 LASTLIGHT · 暮光行动 是一个受战术竞技 / 大逃杀玩法启发的原创网页 FPS 试玩版。它没有使用 PUBG 的任何模型、贴图、音频或商标素材：整座暮光岛、角色、武器、界面、纹理和音效都由… · [source](https://github.com/37fxm/lastlight-fps)
 - [neon echo](https://vibecruiser.com/v/longze0812-cmyk--neon-echo?ref=picks) - 赛博雨夜单文件 3D 第一人称射击 Demo · Rain-Soaked Cyberpunk Single-File 3D FPS (v1.0.0) 100% 纯代码零外部素材：无任何外部图片、.glb/.obj 模型、音频文件或在线字体/CDN 依赖，所有几何体、材质、音效与… · [source](https://github.com/longze0812-cmyk/neon-echo) ⭐ 1
-- [signal lost](https://vibecruiser.com/v/fangchenantek--signal-lost?ref=picks) - Nine survivors. Ten heartbeats. One HTML file. A sci-fi first-person shooter aboard the research vessel New Earth. You play Fang, the CTO… · [source](https://github.com/fangchenantek/signal-lost) ⭐ 1
-- [omarchy strike game](https://vibecruiser.com/v/qubnexlab--omarchy-strike-game?ref=picks) - Classic Graphics. Smooth Performance. Built for Low-End PCs. A lightweight, offline, first-person arcade shooter for Omarchy Game Vibes… · [source](https://github.com/QubnexLab/omarchy-strike-game)
 
-[See all 136 on VibeCruiser →](https://vibecruiser.com/t/fps?ref=picks)
+[See all 139 on VibeCruiser →](https://vibecruiser.com/t/fps?ref=picks)
 
 ## React three fiber games
 
@@ -2586,6 +2588,8 @@ Generative design means setting rules and letting code produce the forms: patter
 
 Horror games you can play in the browser: dark corridors, things in the fog, jump scares, eerie puzzles and short creepy stories.
 
+- [HBD](https://vibecruiser.com/v/nerva0--hbd?ref=picks) - Проект в разработке\: версии 0.x — тестовые. Основной (стабильной) версии и основного сайта пока нет. Тестовый сайт обновляется… · [source](https://github.com/nerva0/HBD)
+- [HBD](https://vibecruiser.com/v/kirill-richard--hbd?ref=picks) - Проект в разработке\: версии 0.x — тестовые. Основной (стабильной) версии и основного сайта пока нет. Тестовый сайт обновляется… · [source](https://github.com/Kirill-Richard/HBD)
 - [son dolmus](https://vibecruiser.com/v/omerbberk--son-dolmus?ref=picks) - Oyna\: · tarayıcıda açılır, indirme ve üyelik yok Gece son seferin şoförüsün. İnsanları al, insan olmayanı alma. Aldıysan dikiz aynasından… · [source](https://github.com/omerbberk/son-dolmus)
 - [my room](https://vibecruiser.com/v/yan-xiangu--my-room?ref=picks) - 在浏览器里走进东京的一间公寓。白天，这里有晒进来的太阳、床上看书的妹妹和走廊尽头的邻居；到了晚上，有人敲门，声音和她一模一样。 ▶ 在线试玩，不用安装。请用电脑上最新版的 Chrome 或 Edge 打开，第一次要下载约 35… · [source](https://github.com/Yan-Xiangu/my-room)
 - [xilou archive](https://vibecruiser.com/v/linyiheng031008-cpu--xilou-archive?ref=picks) - 一个高二女生走进西楼四楼，没有出来。 二十年后，这份年度维护工单交到了你手里。 一个伪装成中学校园官网的恐怖解谜。 27 条路由、18 个子页，全站链接可点，无死链。 7 个结局 + 结局图鉴；结案后才解锁 12 页卷宗 PDF. 2019 年封楼当晚的微信聊天记录（4… · [source](https://github.com/linyiheng031008-cpu/xilou-archive) ⭐ 1
@@ -2599,16 +2603,16 @@ Horror games you can play in the browser: dark corridors, things in the fog, jum
 - [nursery fuse escape](https://vibecruiser.com/v/abhisheksinha1506--nursery-fuse-escape?ref=picks) - Horror maze crawler\: find the fuses, hide from haunted dolls and get out of the nursery. Inspired by an older game. It is not affiliated… · [source](https://github.com/Abhisheksinha1506/nursery-fuse-escape)
 - [ps1 disc](https://vibecruiser.com/v/its-mike-dev--ps1-disc?ref=picks) - PAWN DRIFT — 320×240 PS1 surreal chess roguelike (7 sectors, enemy bribery, dice tables, promotion altars, local tombstones &amp; leaderboard)… · [source](https://github.com/its-mike-dev/ps1-disc)
 - [Kiroween2026](https://vibecruiser.com/v/divyam2356--kiroween2026?ref=picks) - Steal the sounds. Wake the dead. Every sound exists once. Fully playable with the sound off. Every Halloween, the dead of the town get up… · [source](https://github.com/divyam2356/Kiroween2026)
-- [Midnight Hospital](https://vibecruiser.com/v/arjunselvakumar93--midnight-hospital?ref=picks) - You wake in an abandoned hospital at midnight with fragmented memories and no way out. The corridors are dark, the emergency systems are… · [source](https://github.com/arjunselvakumar93/Midnight-Hospital)
-- [Deadzone](https://vibecruiser.com/v/contatesteparawebsites-commits--deadzone?ref=picks) - Deadzone is a 3D first-person zombie survival shooter built with JavaScript and Three.js. Fight endless waves of zombies, survive, and… · [source](https://github.com/contatesteparawebsites-commits/Deadzone)
 
-[See all 85 on VibeCruiser →](https://vibecruiser.com/t/horror?ref=picks)
+[See all 87 on VibeCruiser →](https://vibecruiser.com/t/horror?ref=picks)
 
 ## Music
 
 Music projects to play with: synths, drum machines, sequencers, rhythm games and generative soundscapes that run in a browser tab.
 
 - [pamun ripple tank](https://vibecruiser.com/v/jeiel85--pamun-ripple-tank?ref=picks) - 물방울을 떨어뜨리면 물결이 퍼지고, 울림돌에 닿을 때마다 소리가 나요. 멀리 있는 돌일수록 늦게 울립니다. 거리가 박자, 높이가 음정입니다. \*\*▶ 바로 열기\: · English 설치 없이 링크 하나로 PC와 폰 브라우저에서 바로 됩니다. 만든… · [source](https://github.com/jeiel85/pamun-ripple-tank) ⭐ 1
+- [spotify poster generator](https://vibecruiser.com/v/kuldeep-psd--spotify-poster-generator?ref=picks) - Turn a song into a poster. Pick a track, and how loud, fast, acoustic or danceable it is decides what gets drawn. Search 114,000 track… · [source](https://github.com/Kuldeep-psd/spotify-poster-generator)
+- [contact](https://vibecruiser.com/v/kuldeep-psd--contact?ref=picks) - Seven instruments you play by touch, in your browser. Brush grass, rub ice, pull silk, drop beads, stir ink, turn gears, strum wire… · [source](https://github.com/Kuldeep-psd/contact)
 - [polymer](https://vibecruiser.com/v/plasticmind--polymer?ref=picks) - A lab for live-coded music and the pictures it draws. You write Strudel patterns on the left. A wall of small instruments reads the sound… · [source](https://github.com/plasticmind/polymer)
 - [euclidbloom](https://vibecruiser.com/v/yokelyaooooo--euclidbloom?ref=picks) - A hypnotic, tactile visual Euclidean polyrhythm &amp; beat instrument blending Teenage Engineering hardware precision with Apple iOS 26 Liquid… · [source](https://github.com/yokelyaooooo/euclidbloom)
 - [void](https://vibecruiser.com/v/gradetwo--void?ref=picks) - 一个生成式脉冲乐器：三层躯体解剖合成的 kick，加上随声音生长的视觉场景。 纯前端，没有后端、没有采样、没有第三方请求，可以离线运行。 打开页面，先点一次「进入虚空」——这一次点击同时完成音频解锁（iOS 只在手势完成时 授予播放权限，所以它被放在了最前面）。… · [source](https://github.com/gradetwo/void) ⭐ 1
@@ -2621,10 +2625,8 @@ Music projects to play with: synths, drum machines, sequencers, rhythm games and
 - [snake beats](https://vibecruiser.com/v/viniciusscholtze--snake-beats?ref=picks) - Snake Beats é o clássico jogo da cobrinha com uma trilha eletrônica que você monta enquanto joga. Cada comida coletada dispara um beat no… · [source](https://github.com/viniciusscholtze/snake-beats)
 - [saffron umbral](https://vibecruiser.com/v/ruslanfridenli--saffron-umbral?ref=picks) - A pixel-art space invaders\: 8 columns × 3 rows of marching invaders, dodge enemy fire, clear waves — with keyboard, touch and click… · [source](https://github.com/ruslanfridenli/saffron-umbral)
 - [fractal piano](https://vibecruiser.com/v/scarabelotdev--fractal-piano?ref=picks) - Click anywhere on an interactive Mandelbrot fractal to hear its mathematical orbit played back as music — a single 27 KB HTML file with… · [source](https://github.com/scarabelotdev/fractal-piano)
-- [conchordal](https://vibecruiser.com/v/ktakahashi74--conchordal?ref=picks) - A psychoacoustic instrument for generative composition v0.6.0 Alpha — December 2026. Alpha release\: listen live in your browser or script… · [source](https://github.com/ktakahashi74/conchordal) ⭐ 1
-- [air harp](https://vibecruiser.com/v/mahdy0000--air-harp?ref=picks) - Live\: (open it, press "Use camera", allow the webcam) Draw strings of light in mid-air with your fingers. Inspired by a reel by… · [source](https://github.com/Mahdy0000/air-harp)
 
-[See all 72 on VibeCruiser →](https://vibecruiser.com/t/music?ref=picks)
+[See all 74 on VibeCruiser →](https://vibecruiser.com/t/music?ref=picks)
 
 ## Python games
 
@@ -2632,7 +2634,6 @@ Python projects that run in a browser: games and toys written in Python and brou
 
 - [snake game python](https://vibecruiser.com/v/deuvarney--snake-game-python?ref=picks) - A classic Snake game built with pygame-ce. Steer the snake around a grid, eat the food to grow, and avoid the walls and your own body. Fill… · [source](https://github.com/deuvarney/snake_game_python)
 - [flappy dactyl neuroevolution](https://vibecruiser.com/v/filippintaric--flappy-dactyl-neuroevolution?ref=picks) - A Flappy Bird-style game in Python, and a small neural network that learned to play it through neuroevolution. The network, the training… · [source](https://github.com/filippintaric/flappy-dactyl-neuroevolution) ⭐ 1
-- [flappy dactyl neuroevolution](https://vibecruiser.com/v/filippintaricc-sketch--flappy-dactyl-neuroevolution?ref=picks) - A Flappy Bird-style game in Python, and a small neural network that learned to play it through neuroevolution. The network, the training… · [source](https://github.com/filippintaricc-sketch/flappy-dactyl-neuroevolution)
 - [ascii eyes](https://vibecruiser.com/v/uzairdeveloper223--ascii-eyes?ref=picks) - Turn any video into a living black-and-white ASCII particle field. Drop a clip, watch thousands of glyphs drift as particles, swirl… · [source](https://github.com/uzairdeveloper223/ascii-eyes)
 - [keycap gambit gui](https://vibecruiser.com/v/joeldin--keycap-gambit-gui?ref=picks) - A typing roguelike where your keyboard is the deck. Type hands against the clock, stack chips × mult, wire switches into your keys, buy… · [source](https://github.com/JoelDin/keycap-gambit-gui)
 - [christmas tree code](https://vibecruiser.com/v/luisrpavanello--christmas-tree-code?ref=picks) - A tree that runs on a little JavaScript and a lot of punctuation. The star is made of operators, the trunk shifts bits, and each blinking… · [source](https://github.com/luisrpavanello/christmas-tree-code) ⭐ 1
@@ -2645,13 +2646,16 @@ Python projects that run in a browser: games and toys written in Python and brou
 - [webb reforged](https://vibecruiser.com/v/deeptanshuu--webb-reforged?ref=picks) - Graphic desktop wallpapers from James Webb Space Telescope galaxy images. Six styles, seven galaxies, 4K. Plain NumPy, OpenCV, Pillow and… · [source](https://github.com/Deeptanshuu/webb-reforged)
 - [Flappy Bird Bot](https://vibecruiser.com/v/ichidera--flappy-bird-bot?ref=picks) - A Python bot that plays flappybird.io on its own. It plans every flap with a simulation that matches the game's own physics step for step… · [source](https://github.com/ichidera/Flappy-Bird-Bot)
 - [rogue](https://vibecruiser.com/v/kensashitsu--rogue?ref=picks) - Python implementation of Rogue 5.4 for the terminal, in English or Japanese. The same game seen in first person — drawn only with ASCII… · [source](https://github.com/kensashitsu/rogue)
+- [LUMENVALLEY](https://vibecruiser.com/v/iams1am--lumenvalley?ref=picks) - ▶ Play Lumenvalley in your browser — no install, no account. Lumenvalley is a painterly 2D platformer. You are the Wayfarer, a hooded… · [source](https://github.com/iams1am/LUMENVALLEY)
 
-[See all 132 on VibeCruiser →](https://vibecruiser.com/t/python?ref=picks)
+[See all 134 on VibeCruiser →](https://vibecruiser.com/t/python?ref=picks)
 
 ## Webassembly games
 
 WebAssembly lets code written in C, C++, Rust, Go and other languages run in a browser at close to native speed.
 
+- [boneyard](https://vibecruiser.com/v/muradhub--boneyard?ref=picks) - Dominoes in the browser against an AI that learned by playing itself. It never sees your tiles. Three rule sets (Draw, Block and Fives) at… · [source](https://github.com/muradhub/boneyard)
+- [firing order 3d](https://vibecruiser.com/v/arminkhaleghirod--firing-order-3d?ref=picks) - A 3D engine builder and tester that runs in your browser. Pick the parts, hear the engine they make, tune it, drive it, and find out what… · [source](https://github.com/arminkhaleghirod/firing-order-3d) ⭐ 1
 - [forma](https://vibecruiser.com/v/dzakiudin--forma?ref=picks) - FORMA is a research and game development project\: a strength training game built on a physiology model that can always answer "why?". Open… · [source](https://github.com/Dzakiudin/forma)
 - [FlyChip](https://vibecruiser.com/v/git-appu--flychip?ref=picks) - Plug in the motors, scan the code, fly. FlyChip is a design for a 26 × 26 mm drone board that needs no setup. Before anyone builds one, you… · [source](https://github.com/GIT-Appu/FlyChip) ⭐ 1
 - [snake game python](https://vibecruiser.com/v/deuvarney--snake-game-python?ref=picks) - A classic Snake game built with pygame-ce. Steer the snake around a grid, eat the food to grow, and avoid the walls and your own body. Fill… · [source](https://github.com/deuvarney/snake_game_python)
@@ -2665,15 +2669,14 @@ WebAssembly lets code written in C, C++, Rust, Go and other languages run in a b
 - [press it all](https://vibecruiser.com/v/saturndec--press-it-all?ref=picks) - Hold the press just as a soda can starts to buckle. Orbit around the crease, then finish the stroke at one-eighth speed. Try the same move… · [source](https://github.com/saturndec/press-it-all)
 - [xiaoyu](https://vibecruiser.com/v/gao1211287347--xiaoyu?ref=picks) - 一个 Rust 写的 2D 俯视角像素 ARPG，编译成单个 wasm 文件在浏览器里跑。 手机触屏和桌面键鼠走同一套输入。 没有游戏引擎，素材基本靠代码画。59,003 行 Rust，366 条单测，三个依赖。 俯视角即时战斗，核心循环是「进关清怪 → 按用时和击杀评星 →… · [source](https://github.com/gao1211287347/xiaoyu)
 - [pocket snake](https://vibecruiser.com/v/ticklect--pocket-snake?ref=picks) - Play in your browser · Download ZIP · Read the game code Pocket Snake is a pixel-art handheld that fits in a single 84 KB HTML file. You… · [source](https://github.com/Ticklect/pocket-snake)
-- [coin pusher](https://vibecruiser.com/v/ccraster--coin-pusher?ref=picks) - 浏览器里的实时 3D 物理推币机——看准摆头节奏投下金币，推倒币塔，接住专列送来的百币大奖。 实机演示 · 摆头投币 → PhysX 5.12 刚体堆叠推进 → A 奖表转盘开奖 → 专列前进与金币入袋 浏览器原生 PhysX 5.12 WASM 刚体物理：456… · [source](https://github.com/CCraster/coin-pusher)
-- [THE EMPIRE](https://vibecruiser.com/v/zhengcunyuan--the-empire?ref=picks) - Six fleets enter a star system. Only one can leave. Form a temporary alliance to share vision and abilities, then decide where to position… · [source](https://github.com/ZhengCunyuan/THE_EMPIRE)
 
-[See all 198 on VibeCruiser →](https://vibecruiser.com/t/webassembly?ref=picks)
+[See all 202 on VibeCruiser →](https://vibecruiser.com/t/webassembly?ref=picks)
 
 ## 3D graphics demos
 
 3D graphics experiments for the browser: rendered scenes, shaders, ray tracers, lighting tests and small 3D games, mostly built on WebGL or WebGPU.
 
+- [holoflux gesture engine](https://vibecruiser.com/v/ossamamehmood--holoflux-gesture-engine?ref=picks) - A Sonic &amp; Gesture-Controlled Holographic Core HoloFlux is a next-generation web experiment that creates a tangible digital interface. It… · [source](https://github.com/ossamamehmood/holoflux-gesture-engine) ⭐ 9
 - [hjb](https://vibecruiser.com/v/awergyhsdgs--hjb?ref=picks) - 拆开礼盒，长出一棵极光圣诞树。 礼盒开场：极光、雪山与冰湖之前，一只系着金色缎带的圣诞礼盒轻轻浮动；右上角「直接看树」可以跳过开场。 拆开礼物：盒盖飞起、光爆一闪，星尘先散成一团星云，再旋转汇聚成树形。… · [source](https://github.com/awergyhsdgs/hjb)
 - [Cosmic Love](https://vibecruiser.com/v/arupb4531--cosmic-love?ref=picks) - An interactive 3D WebGL experience built with Three.js, custom GLSL shaders, and Vite. It weaves "I love you" in 117 world languages into… · [source](https://github.com/arupb4531/Cosmic-Love)
 - [solar fold lab](https://vibecruiser.com/v/willycheng-dev--solar-fold-lab?ref=picks) - What would you see if Earth lost a dimension? Drag a plane through a planet. Turn it edge-on. Turn on the wireframe and follow a single… · [source](https://github.com/willycheng-dev/solar-fold-lab)
@@ -2688,9 +2691,8 @@ WebAssembly lets code written in C, C++, Rust, Go and other languages run in a b
 - [sunforge](https://vibecruiser.com/v/stas4000--sunforge?ref=picks) - An isometric action RPG of loot, light and descent, running in the browser on Three.js. Every window in the world has gone dark. Pick… · [source](https://github.com/stas4000/sunforge)
 - [carrier vector 1988](https://vibecruiser.com/v/bejranonda--carrier-vector-1988?ref=picks) - A retro CRT vector flight simulator and aircraft carrier deck management game — built in pure TypeScript with zero 3D engine dependencies… · [source](https://github.com/bejranonda/carrier-vector-1988)
 - [aircraft war simulation](https://vibecruiser.com/v/stas4000--aircraft-war-simulation?ref=picks) - A cinematic 5v5 browser air-combat game on Three.js. Command one aircraft inside a fully autonomous five-versus-five air battle. Choose the… · [source](https://github.com/stas4000/aircraft-war-simulation)
-- [kilnheart](https://vibecruiser.com/v/stas4000--kilnheart?ref=picks) - A clay-toy isometric action RPG that runs in the browser, plain ES modules on Three.js. You are a little clay hero. The Kiln is firing your… · [source](https://github.com/stas4000/kilnheart)
 
-[See all 46 on VibeCruiser →](https://vibecruiser.com/t/3d-graphics?ref=picks)
+[See all 47 on VibeCruiser →](https://vibecruiser.com/t/3d-graphics?ref=picks)
 
 ## Wordle games
 
@@ -2712,7 +2714,7 @@ Wordle is the word game everyone was sharing grids of: guess a hidden five-lette
 - [wordle clone](https://vibecruiser.com/v/stonedhawk--wordle-clone?ref=picks) - A high-performance, modular browser-based Wordle Clone featuring smooth micro-animations, comprehensive streaks and stats tracking, a… · [source](https://github.com/stonedhawk/wordle-clone)
 - [Yahyadle](https://vibecruiser.com/v/ylp-games--yahyadle?ref=picks) - Every "dle" guessing game Layla and Yahya play, in one page. Each game has a Daily puzzle (the same one for both of you) and an Unlimited… · [source](https://github.com/YLP-Games/Yahyadle)
 
-[See all 66 on VibeCruiser →](https://vibecruiser.com/t/wordle?ref=picks)
+[See all 67 on VibeCruiser →](https://vibecruiser.com/t/wordle?ref=picks)
 
 ## Solitaire games
 
@@ -2734,7 +2736,7 @@ Solitaire is the card game you play alone: Klondike with its columns to build do
 - [spider cards](https://vibecruiser.com/v/ellgree--spider-cards?ref=picks) - Spider solitaire in a single HTML file. No build step, no dependencies, no network. Play it here — or download the file and open it, which… · [source](https://github.com/EllGree/spider-cards)
 - [Solitaire](https://vibecruiser.com/v/jesuslovestyler--solitaire?ref=picks) - A free solitaire game you play in your browser\: the classic Klondike card game, one quiet honest deal at a time. One self-contained page… · [source](https://github.com/jesuslovestyler/Solitaire)
 
-[See all 22 on VibeCruiser →](https://vibecruiser.com/t/solitaire?ref=picks)
+[See all 23 on VibeCruiser →](https://vibecruiser.com/t/solitaire?ref=picks)
 
 ## Golf games
 
@@ -2859,6 +2861,7 @@ Match-3 games ask you to swap neighbouring gems, sweets or tiles until three or 
 
 Poker in a browser tab: Texas hold'em against computer players, video poker machines and the odd strange variant, all for fun with no money involved.
 
+- [Holographic Card](https://vibecruiser.com/v/raymondbuilt--holographic-card?ref=picks) - Zero-build WebGL studio for turning split artwork into interactive 2.5D holographic parallax cards—built for trading cards (TCG), Tarot… · [source](https://github.com/Raymondbuilt/Holographic-Card)
 - [luckyembergames site](https://vibecruiser.com/v/peterlingame-ux--luckyembergames-site?ref=picks) - Lucky Ember Games, an independent game studio. Home of Lucky Poker (free 3D Texas Hold'em practice), Mistvale and more. Source of… · [source](https://github.com/peterlingame-ux/luckyembergames-site)
 - [MirrorPoker](https://vibecruiser.com/v/azkian1--mirrorpoker?ref=picks) - HOLDEM\: aces are high and twos are low. MIRROR\: twos are high and aces are low. Hand categories keep their usual order. The world stays… · [source](https://github.com/azkian1/MirrorPoker)
 - [kicker](https://vibecruiser.com/v/sirkicker--kicker?ref=picks) - KICKER deals you a 52-card deck cut from the newest launches on vibe/vibe, the token launchpad on Robinhood Chain testnet. Every card is a… · [source](https://github.com/sirkicker/kicker) ⭐ 1
@@ -2869,7 +2872,7 @@ Poker in a browser tab: Texas hold'em against computer players, video poker mach
 - [tanking fire](https://vibecruiser.com/v/v0raonline--tanking-fire?ref=picks) - Tactical Card War Game. En el póker, tanking es pensarse mucho la mano antes de jugar; aquí, después de pensar, se dispara. Antes se… · [source](https://github.com/V0raOnline/tanking-fire)
 - [texas holdem trainer](https://vibecruiser.com/v/inorimutsumi--texas-holdem-trainer?ref=picks) - 一个开箱即玩的德州扑克练习器：6 人桌 / 9 人桌都能打，内置 GTO 翻前表、七种性格的 AI 对手、实时胜率估算和 GTO 学习面板。 纯前端，双击 index.html 就能玩，不需要联网、不需要安装、不需要构建。 双击 index.html（推荐 Chrome /… · [source](https://github.com/InoriMutsumi/texas-holdem-trainer)
 
-[See all 10 on VibeCruiser →](https://vibecruiser.com/t/poker?ref=picks)
+[See all 11 on VibeCruiser →](https://vibecruiser.com/t/poker?ref=picks)
 
 ## Dino games
 
@@ -2898,6 +2901,7 @@ The dino game is the one Chrome shows when the internet is down: a little dinosa
 Piano and synth demos turn a browser tab into an instrument: a keyboard you can play from your own keys or the mouse, drum machines, step sequencers and synthesizers with knobs to turn.
 
 - [StrumPad](https://vibecruiser.com/v/tagtthespellcaster--strumpad?ref=picks) - StrumPad v1.5.5 is a browser-based, vintage-style chord machine and analog-modeled synthesizer designed for playing chords, exploring… · [source](https://github.com/TagtTheSpellcaster/StrumPad)
+- [88 keys](https://vibecruiser.com/v/ephe-ai--88-keys?ref=picks) - You are a finger. The world is a piano with 88 keys, and each octave is an age of the Earth\: fire, water, giants, humans, machines, the… · [source](https://github.com/ephe-ai/88-keys)
 - [88 keys](https://vibecruiser.com/v/devolopereph--88-keys?ref=picks) - You are a finger. The world is a piano with 88 keys, and each octave is an age of the Earth\: fire, water, giants, humans, machines, the… · [source](https://github.com/devolopereph/88-keys)
 - [skyfield](https://vibecruiser.com/v/lewodro--skyfield?ref=picks) - An endless, procedurally generated field above the clouds. Walk enormous hills, sing to the grass, chase floating lights, listen to a soft… · [source](https://github.com/lewodro/skyfield)
 - [sine runner](https://vibecruiser.com/v/jessespencer--sine-runner?ref=picks) - The Hush stole the city's music. Milo, a kid with a perfect ear, can still hear it in the rooftops. Recover four cassette tapes across… · [source](https://github.com/jessespencer/sine-runner)
@@ -2911,15 +2915,18 @@ Piano and synth demos turn a browser tab into an instrument: a keyboard you can 
 - [monolith opx](https://vibecruiser.com/v/lilzieusrye--monolith-opx?ref=picks) - ▶ Launch Live Demo · More Projects An obsessively tactile, Dieter Rams Braun × Teenage Engineering OP-1 inspired hardware synthesizer… · [source](https://github.com/lilzieusrye/monolith-opx)
 - [ashen vigil](https://vibecruiser.com/v/ismailatilla--ashen-vigil?ref=picks) - Top-down action roguelite in a kingdom sealed mid-eclipse. Carry the last ember down the ash strata — or let the world stay hushed. Design… · [source](https://github.com/ismailatilla/ashen-vigil)
 - [keyring](https://vibecruiser.com/v/engincanklmci--keyring?ref=picks) - A piano you play by tapping a ring — six original pieces, one HTML file, no dependencies, no assets, no network. Four registers orbit a… · [source](https://github.com/engincanklmci/keyring)
-- [piano beat](https://vibecruiser.com/v/sangyv6--piano-beat?ref=picks) - 打开网页就能弹的下落式音乐游戏。零安装、零注册、零后端，1439 首曲目，4 / 6 / 8 轨，键盘与触屏都能玩。 三种轨数：4 轨 D F J K、6 轨 S D F J K L、8 轨 A S D F J K L ;，随时切换；触屏点按对应轨道。 1439… · [source](https://github.com/Sangyv6/piano-beat)
 
-[See all 68 on VibeCruiser →](https://vibecruiser.com/t/piano?ref=picks)
+[See all 69 on VibeCruiser →](https://vibecruiser.com/t/piano?ref=picks)
 
 ## Fluid simulations
 
 Fluid demos simulate water, ink and smoke in real time: drag through them and the colours swirl, curl and fade like dye dropped into a glass.
 
 - [WebGL Particle Sim](https://vibecruiser.com/v/xerogravitas--webgl-particle-sim?ref=picks) - (Mostly) vibe-coded interactive particle sim · [source](https://github.com/XeroGravitas/WebGL-Particle-Sim)
+- [physics simulation benchmark lab](https://vibecruiser.com/v/kumi0708--physics-simulation-benchmark-lab?ref=picks) - 剛体、破壊、水、煙、布の13シーンを、2D表現だけで動かすブラウザー向けの物理デモです。物理エンジンもレンダラーも自作で、ライブラリ、画像素材、ビルド手順はありません。 WebGL2が動くPCかスマートフォンで開いてください。インストールは不要です。 目次：13のシーン ・… · [source](https://github.com/kumi0708/physics-simulation-benchmark-lab)
+- [Physics Lab](https://vibecruiser.com/v/citromoseper--physics-lab?ref=picks) - Build mechanisms and watch them move, in the browser\: bars, wheels, gears, springs, dampers, ropes and motors, with graphs of anything they… · [source](https://github.com/CITROMOSEPER/Physics-Lab)
+- [taller](https://vibecruiser.com/v/fedehostel7-sudo--taller?ref=picks) - An oil and pastel studio that opens in the browser. Free, for anyone. Open the page on a phone or a computer and paint\: no account, no… · [source](https://github.com/fedehostel7-sudo/taller)
+- [neon stardust](https://vibecruiser.com/v/chenshiyi947-dotcom--neon-stardust?ref=picks) - 一款基于纯 HTML5 Canvas 与 Web Audio API 打造的零依赖、沉浸式交互粒子流体与万花筒光影画布。指尖轻触即可编织极光丝绸、绽放超新星，并伴随空灵水晶竖琴音色。 An interactive kaleidoscope fluid &amp; stardust… · [source](https://github.com/chenshiyi947-dotcom/neon-stardust)
 - [wet paper](https://vibecruiser.com/v/justinraver--wet-paper?ref=picks) - Real wet paint, simulated. It paints by itself, or hands you the brush. site/sim.js\: the water film, the pigment that floats in it, the… · [source](https://github.com/JustinRaver/wet-paper)
 - [painter](https://vibecruiser.com/v/nonahex-4--painter?ref=picks) - Gra przeglądarkowa\: biały pokój, kukła malarska i czerwona farba z symulacją cieczy. Ragdoll, którym rzuca się o ściany i maluje. Symulacja… · [source](https://github.com/Nonahex-4/painter)
 - [fluid paint](https://vibecruiser.com/v/rnsnwk-afk--fluid-paint?ref=picks) - Краски текут и смешиваются за пальцем, как настоящие. Три режима. «Свет» горит на тёмном, «Краска» мешается на бумаге, «Мрамор» повторяет… · [source](https://github.com/rnsnwk-afk/fluid-paint)
@@ -2930,12 +2937,8 @@ Fluid demos simulate water, ink and smoke in real time: drag through them and th
 - [aerotunnel](https://vibecruiser.com/v/grsimon815-ship-it--aerotunnel?ref=picks) - Real-time 2D incompressible Navier-Stokes wind tunnel &amp; CFD laboratory in the browser. Zero dependencies. No build step required. Powered… · [source](https://github.com/grsimon815-ship-it/aerotunnel)
 - [Fluid Dynamics Simulation](https://vibecruiser.com/v/itzsomnath--fluid-dynamics-simulation?ref=picks) - Real-time 2D fluid simulation with swirling, colourful dye. A grid-based fluid solver\: dye is injected at the centre and a velocity that… · [source](https://github.com/itzSomnath/Fluid-Dynamics-Simulation)
 - [ebru](https://vibecruiser.com/v/fethiyesari--ebru?ref=picks) - Turkish paper marbling, in your browser. Float paint on water, shape it with an awl and a comb, then lay a sheet of paper on the tank and… · [source](https://github.com/fethiyesari/ebru)
-- [Gossamer](https://vibecruiser.com/v/robinsongx--gossamer?ref=picks) - Real-Time 3D Soft-Matter Physics &amp; Physical Optics Lab in the Browser Zero external 3D models. Zero bitmap textures. 100% procedural WebGL2… · [source](https://github.com/RobinSongx/Gossamer) ⭐ 1
-- [gesture lab](https://vibecruiser.com/v/0xrichardlu--gesture-lab?ref=picks) - Play with water, fireflies, a living garden, ink, sand and shadow puppets using only your hands. Real-time hand and body tracking plus GPU… · [source](https://github.com/0xrichardlu/gesture-lab)
-- [materia experience](https://vibecruiser.com/v/israad1--materia-experience?ref=picks) - Nothing is static. Everything transforms. Crystallization\: a reversible phase change. Liquid state\: an interactive fluid. The laboratory… · [source](https://github.com/israad1/materia-experience)
-- [liquid cursor reveal](https://vibecruiser.com/v/philipnisevich--liquid-cursor-reveal?ref=picks) - A recreation of the hero effect on landonorris.com (built by OFF+BRAND)\: the pointer drives a real GPU fluid simulation, the fluid's… · [source](https://github.com/philipnisevich/liquid-cursor-reveal) ⭐ 3
 
-[See all 58 on VibeCruiser →](https://vibecruiser.com/t/fluid-sim?ref=picks)
+[See all 62 on VibeCruiser →](https://vibecruiser.com/t/fluid-sim?ref=picks)
 
 ## Contributing
 
